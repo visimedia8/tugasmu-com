@@ -24,9 +24,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/'],
       },
     ],
-    sitemap: [
-      'https://tugasmu.com/sitemap.xml',
-      'https://tugasmu.com/feed.xml',
-    ],
+    sitemap: 'https://tugasmu.com/sitemap.xml',
   };
 }
