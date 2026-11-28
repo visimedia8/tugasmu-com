@@ -40,7 +40,7 @@ export default function AdSenseSlot({
       {/* Actual AdSense Code (Uncomment and configure later) */}
       {/* <ins className="adsbygoogle"
            style={{ display: 'block', width: '100%' }}
-           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" // Replace with actual client ID
+           data-ad-client="ca-pub-4090835276472949" // Replace with actual client ID
            data-ad-slot={adSlot}
            data-ad-format={adFormat}
            data-full-width-responsive="true"></ins> */}

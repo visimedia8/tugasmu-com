@@ -37,7 +37,7 @@ export const metadata = {
     ],
   },
   other: {
-    'google-adsense-account': 'ca-pub-3593394789144229',
+    'google-adsense-account': 'ca-pub-4090835276472949',
   },
 };
 
@@ -61,6 +61,12 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        {/* Google AdSense */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4090835276472949"
+          crossOrigin="anonymous"
+        />
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
@@ -96,12 +102,6 @@ export default function RootLayout({
                   gaScript.async = true;
                   document.head.appendChild(gaScript);
 
-                  // 2. Load Google AdSense
-                  var adScript = document.createElement('script');
-                  adScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3593394789144229';
-                  adScript.crossOrigin = 'anonymous';
-                  adScript.async = true;
-                  document.head.appendChild(adScript);
                 }
 
                 var events = ['scroll', 'touchstart', 'mousemove', 'keydown', 'click'];

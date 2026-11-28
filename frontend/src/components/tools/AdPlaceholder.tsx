@@ -16,7 +16,7 @@ export default function AdPlaceholder({ variant = 'horizontal' }: { variant?: 'h
       {/* Insert real Google AdSense Ins code here */}
       <ins className="adsbygoogle"
            style={{ display: 'block' }}
-           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" // TODO: Add real publisher ID
+           data-ad-client="ca-pub-4090835276472949" // TODO: Add real publisher ID
            data-ad-slot="XXXXXXXXXX"
            data-ad-format="auto"
            data-full-width-responsive="true"></ins>
