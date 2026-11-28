@@ -4,13 +4,13 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 
 export default function CookieBanner() {
-  const [show, setShow] = useState(false);
+  const [show, setShow] = useState(true);
 
   useEffect(() => {
     try {
       const consent = localStorage.getItem('cookie_consent_given');
-      if (!consent) {
-        setShow(true);
+      if (consent) {
+        setShow(false);
       }
     } catch {
       // Ignore storage error
