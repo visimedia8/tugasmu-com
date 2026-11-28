@@ -1,4 +1,4 @@
-export const toolsSchemaData: Record<string, { name: string; description: string; faqs: { q: string; a: string }[] }> = {
+export const toolsSchemaData: Record<string, { name: string; alternateName?: string[]; description: string; faqs: { q: string; a: string }[] }> = {
   "akuntansi-solver": {
     name: "Akuntansi Solver AI",
     description: "Selesaikan soal akuntansi dan laporan keuangan dengan panduan langkah demi langkah menggunakan AI.",
@@ -32,11 +32,20 @@ export const toolsSchemaData: Record<string, { name: string; description: string
     ]
   },
   "generator-soal": {
-    name: "Generator Soal AI",
-    description: "Buat ribuan soal pilihan ganda dan esai beserta kunci jawabannya secara instan dari teks materi apa pun.",
+    name: "Generator Soal AI & Soal Generator Online",
+    alternateName: [
+      "Soal Generator AI",
+      "AI Pembuat Soal",
+      "Generator Soal Pilihan Ganda",
+      "Pembuat Soal Otomatis Kurikulum Merdeka",
+    ],
+    description: "Soal generator AI gratis untuk siswa dan guru di Indonesia. Buat soal pilihan ganda (A-E), essay, kisi-kisi Taksonomi Bloom, kunci jawaban, dan kuis interaktif dari topik atau teks materi.",
     faqs: [
-      { q: "Siapa yang cocok menggunakan alat ini?", a: "Sangat cocok untuk guru yang ingin membuat soal ujian, atau siswa yang ingin berlatih simulasi tes." },
-      { q: "Apakah kunci jawaban otomatis tersedia?", a: "Ya, setiap soal yang digenerate akan dilengkapi dengan kunci jawaban yang akurat." }
+      { q: "Bagaimana cara membuat soal HOTS untuk Kurikulum Merdeka?", a: "Pilih jenjang dan mata pelajaran, masukkan topik atau tempelkan teks materi, lalu pilih tingkat kesulitan Sulit / HOTS (C4-C6). AI akan menyusun soal penalaran kritis beserta kunci jawaban dan pembahasannya." },
+      { q: "Apakah guru bisa menggunakan soal generator AI ini untuk ulangan harian?", a: "Tentu. Gunakan Mode Guru untuk membuat naskah soal ulangan harian, PTS, atau PAS lengkap dengan kisi-kisi, kunci jawaban terpisah, dan export ke format Word (.doc) atau cetak PDF secara gratis (freemium)." },
+      { q: "Bisakah membuat soal langsung dari teks atau catatan materi?", a: "Ya. Pilih tab Dari Teks Materi pada form generator, tempelkan ringkasan bab atau artikel pelajaran, dan AI akan otomatis mengekstrak pertanyaan pilihan ganda maupun essay dari teks tersebut." },
+      { q: "Apakah siswa bisa langsung mengerjakan soal secara interaktif?", a: "Ya. Di Mode Siswa (Kuis Interaktif), kamu bisa langsung mengklik jawaban A-D atau A-E (untuk SMA/SMK), lalu melihat skor dan pembahasan langkah demi langkah." },
+      { q: "Apakah fitur Mode Guru dan Mode Siswa sama-sama gratis?", a: "Ya, keduanya menggunakan sistem freemium yang sama: bisa dicoba gratis tanpa login, mendapatkan kuota harian lebih besar dengan akun gratis, dan opsi Pro untuk kebutuhan intensif." }
     ]
   },
   "grammar-checker": {

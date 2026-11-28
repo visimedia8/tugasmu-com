@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import GeneratorSoalClient from './GeneratorSoalClient';
@@ -8,8 +9,9 @@ import ToolSchema from '@/components/seo/ToolSchema';
 import RelatedBlogArticles from '@/components/tools/RelatedBlogArticles';
 
 export const metadata = {
-  title: 'Generator Soal Latihan & Kunci Jawaban',
-  description: 'Buat soal latihan otomatis beserta kunci jawabannya untuk SD, SMP, dan SMA.',
+  title: 'Generator Soal AI & Soal Generator Online Gratis (Siswa & Guru)',
+  description:
+    'Soal generator AI gratis untuk belajar dan mengajar: buat soal pilihan ganda (A-E), essay, kisi-kisi HOTS Kurikulum Merdeka, kuis interaktif, dan export Word.',
   alternates: { canonical: '/tools/generator-soal' },
 };
 
@@ -19,84 +21,160 @@ export default function GeneratorSoalPage() {
       <ToolSchema toolId="generator-soal" />
       <div className="mb-8">
         <h1 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-4">
-          Generator Soal Latihan
+          Generator Soal AI &amp; Soal Generator Online
         </h1>
-        <p className="text-slate-600 text-lg">
-          Buat 10 soal latihan (Pilihan Ganda / Essay) lengkap dengan kunci jawabannya dalam hitungan detik.
+        <p className="text-slate-600 text-lg leading-relaxed">
+          Soal generator AI TugasMu membantu siswa berlatih kuis interaktif dan membantu guru menyusun naskah soal Pilihan Ganda (A–E), Essay, hingga kisi-kisi HOTS Kurikulum Merdeka dalam hitungan detik.
         </p>
-      </div>
-      
-      
+
         {/* Trust Badges */}
-        <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-600 mb-8 mt-6">
+        <div className="flex flex-wrap items-center gap-3 text-sm font-medium text-slate-600 mb-6 mt-6">
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <CheckCircle className="w-4 h-4 text-emerald-600" /> 100% Gratis
+            <CheckCircle className="w-4 h-4 text-emerald-600" /> Freemium Siswa &amp; Guru
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Zap className="w-4 h-4 text-amber-500" /> AI Super Cepat
+            <Zap className="w-4 h-4 text-amber-500" /> Dari Topik / Teks Materi
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
+            <ShieldCheck className="w-4 h-4 text-slate-700" /> Level HOTS (C1–C6)
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar &amp; Pendidik
           </span>
         </div>
+      </div>
 
       <GeneratorSoalClient />
 
-      <SiblingSpokes toolId="generator-soal" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+      {/* Server-Rendered Semantic SEO Section (Thick Content & Dual-Intent Coverage) */}
+      <section className="mt-12 bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600">
+        <h2>Cara Kerja Soal Generator AI untuk Belajar &amp; Mengajar</h2>
+        <p>
+          <strong>Soal generator</strong> berbasis AI di TugasMu dirancang untuk dua kebutuhan sekaligus tanpa membedakan biaya akses (freemium setara): siswa yang ingin menguji pemahaman lewat latihan soal mandiri, serta guru atau tutor yang perlu menyusun draf asesmen ulangan harian, PTS, dan PAS dengan cepat. Cukup pilih jenjang (SD, SMP, SMA, SMK, atau Madrasah), masukkan topik atau tempelkan teks materi pelajaran, lalu atur tingkat kesulitan dari C1–C2 hingga{' '}
+          <Link href="/kamus/taksonomi-bloom" className="text-primary font-medium hover:underline">
+            Taksonomi Bloom
+          </Link>{' '}
+          level HOTS (C4–C6).
+        </p>
 
-      <RelatedTools toolIds={["rangkuman","math-solver","simulasi-utbk"]} />
+        <div className="not-prose grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <h3 className="font-heading font-bold text-slate-900 text-base mb-2">
+              Mode Siswa: Kuis Interaktif &amp; Pembahasan
+            </h3>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Cocok untuk persiapan ulangan harian, AKM, dan UTBK. Kamu bisa langsung menjawab pilihan ganda di layar, melihat skor otomatis, dan mempelajari alasan jawaban yang benar langkah demi langkah.
+            </p>
+          </div>
+          <div className="p-5 rounded-2xl bg-sky-50/70 border border-sky-200/70">
+            <h3 className="font-heading font-bold text-slate-900 text-base mb-2">
+              Mode Guru: Naskah Siap Cetak &amp; Kisi-Kisi
+            </h3>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Butuh membuat soal kelas dengan cepat? Aktifkan Mode Guru atau kunjungi{' '}
+              <Link href="/guru" className="text-sky-700 font-semibold hover:underline">
+                halaman Guru TugasMu
+              </Link>{' '}
+              untuk mendapatkan tabel kisi-kisi indikator, naskah soal bersih terpisah dari kunci jawaban, dan tombol unduh Word (.doc).
+            </p>
+          </div>
+        </div>
 
-      
+        <h2>Perbandingan Menyusun Soal Manual vs Soal Generator AI</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Aspek</th>
+                <th className="p-3.5 border-b font-bold">Cara Manual</th>
+                <th className="p-3.5 border-b font-bold">Soal Generator AI TugasMu</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Waktu Penyusunan 10 Soal</td>
+                <td className="p-3.5">45–90 menit mencari referensi &amp; pengecoh</td>
+                <td className="p-3.5">Sekitar 10–15 detik siap review</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Sumber Materi</td>
+                <td className="p-3.5">Terbatas pada buku paket cetak</td>
+                <td className="p-3.5">Bisa dari topik bebas atau tempel teks materi sendiri</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Opsi Pilihan Ganda</td>
+                <td className="p-3.5">Memikirkan pengecoh (distractor) satu per satu</td>
+                <td className="p-3.5">Otomatis 4 opsi (SD/SMP) atau 5 opsi A–E (SMA/SMK)</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">Kisi-Kisi &amp; Pembahasan</td>
+                <td className="p-3.5">Harus disusun terpisah di dokumen lain</td>
+                <td className="p-3.5">Otomatis disertai indikator Bloom &amp; pembahasan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <SiblingSpokes
+        toolId="generator-soal"
+        title="Panduan Soal Generator & Bank Soal Populer"
+        description="Pilih mode pembuatan soal spesifik atau latihan ujian per jenjang berikut ini:"
+      />
+
+      <RelatedTools toolIds={["rangkuman", "math-solver", "simulasi-utbk"]} />
+
       <RelatedBlogArticles kategori="kurikulum-merdeka" categoryLabel="Kurikulum Merdeka" />
-      <RelatedKamusTerms toolId="generator-soal" title="Glosarium Kurikulum Merdeka & Asesmen" description="Pahami istilah capaian pembelajaran (CP), alur tujuan pembelajaran (ATP), dan taksonomi Bloom:" />
+      <RelatedKamusTerms
+        toolId="generator-soal"
+        title="Glosarium Kurikulum Merdeka & Asesmen"
+        description="Pahami istilah capaian pembelajaran (CP), alur tujuan pembelajaran (ATP), dan taksonomi Bloom:"
+      />
 
-      <FAQAccordion 
-        title="Panduan & FAQ: Generator Soal AI"
+      <FAQAccordion
+        title="Panduan & FAQ: Generator Soal AI & Soal Generator"
         description="Pertanyaan seputar pembuatan soal otomatis untuk latihan siswa maupun ulangan harian guru tingkat SD-SMA."
         faqs={[
           {
             question: "Bagaimana cara membuat soal HOTS untuk Kurikulum Merdeka?",
             answer: (
-              <>
-                <p>Cukup masukkan topik materi spesifik pada kolom teks, lalu pilih tingkat kesulitan <strong>Sulit / HOTS</strong>. AI kami yang telah disesuaikan dengan standar Kurikulum Merdeka akan otomatis menyusun pertanyaan yang menguji nalar kritis, kemampuan analisis, dan evaluasi siswa, bukan sekadar hafalan biasa.</p>
-              </>
-            )
+              <p>
+                Pilih jenjang dan mata pelajaran, masukkan topik atau tempelkan teks materi, lalu pilih tingkat kesulitan <strong>Sulit / HOTS (C4–C6)</strong>. AI akan menyusun pertanyaan penalaran kritis yang selaras dengan standar Kurikulum Merdeka.
+              </p>
+            ),
           },
           {
-            question: "Apakah guru bisa menggunakan AI pembuat soal ini untuk ulangan harian?",
+            question: "Apakah guru bisa menggunakan soal generator AI ini untuk ulangan harian?",
             answer: (
-              <>
-                <p>Tentu saja! Banyak guru di Indonesia telah menggunakan Generator Soal TugasMu untuk menyusun bank soal ulangan harian, penilaian tengah semester (PTS), atau kuis dadakan. Setiap set soal yang dihasilkan sudah dilengkapi dengan kunci jawaban dan pembahasan singkat yang bisa langsung disalin ke Microsoft Word atau Google Forms.</p>
-              </>
-            )
+              <p>
+                Tentu. Aktifkan <strong>Mode Guru (Mengajar)</strong> untuk membuat naskah soal ulangan harian, PTS, atau PAS lengkap dengan tabel kisi-kisi, kunci jawaban terpisah, serta tombol salin soal bersih dan unduh format Word (.doc).
+              </p>
+            ),
           },
           {
-            question: "Mata pelajaran apa saja yang didukung oleh Generator Soal AI TugasMu?",
+            question: "Bisakah membuat soal langsung dari teks atau catatan materi?",
             answer: (
-              <>
-                <p>Generator soal kami mendukung hampir seluruh mata pelajaran umum, termasuk Matematika, IPA (Fisika, Kimia, Biologi), IPS (Sejarah, Geografi, Ekonomi), Bahasa Indonesia, Bahasa Inggris, PKn, hingga Pendidikan Agama. Pastikan untuk memilih <strong>Mata Pelajaran</strong> yang tepat pada menu dropdown (atau ketik spesifik di teks) agar konteks soalnya akurat.</p>
-              </>
-            )
+              <p>
+                Ya. Klik tombol <strong>Dari Teks Materi</strong> pada form di atas, tempelkan ringkasan bab atau artikel pelajaran, dan soal generator kami akan menyusun pertanyaan pilihan ganda maupun essay langsung dari teks tersebut.
+              </p>
+            ),
           },
           {
-            question: "Bisakah saya membuat soal pilihan ganda lengkap dengan kunci jawaban dan pembahasannya?",
+            question: "Apakah siswa bisa langsung mengerjakan soal secara interaktif?",
             answer: (
-              <>
-                <p>Ya. Anda bisa memilih jenis soal <strong>Pilihan Ganda</strong> atau <strong>Essay</strong>. Sistem kami secara bawaan akan mencantumkan opsi A, B, C, D (atau E untuk tingkat SMA), beserta kunci jawaban yang ditebalkan (bold) di akhir setiap soal atau di bagian khusus, sehingga Anda tidak perlu memikirkan pengecoh (distractor) sendiri.</p>
-              </>
-            )
+              <p>
+                Ya. Di <strong>Mode Siswa (Kuis Interaktif)</strong>, kamu bisa langsung mengklik jawaban A–D (SD/SMP) atau A–E (SMA/SMK), lalu memeriksa skor dan membaca pembahasan langkah demi langkah.
+              </p>
+            ),
           },
           {
-            question: "Apakah tool ini cocok untuk latihan persiapan SNBT/UTBK siswa SMA?",
+            question: "Apakah fitur Mode Guru dan Mode Siswa sama-sama gratis?",
             answer: (
-              <>
-                <p>Sangat cocok. Bagi siswa kelas 12 yang sedang bersiap menghadapi ujian masuk perguruan tinggi (SNBT/UTBK), gunakan tool ini dengan mengetikkan materi spesifik (misal: &quot;Soal Penalaran Matematika atau Literasi Bahasa Indonesia UTBK&quot;) dan atur tingkat kesulitan ke tingkat yang paling menantang. AI akan mensimulasikan model soal analitis standar nasional.</p>
-              </>
-            )
-          }
+              <p>
+                Ya, keduanya menggunakan skema freemium yang sama persis: bisa dicoba langsung tanpa login, mendapatkan kuota harian lebih besar setelah daftar akun gratis, dan opsi Pro untuk kebutuhan intensif.
+              </p>
+            ),
+          },
         ]}
       />
     </div>

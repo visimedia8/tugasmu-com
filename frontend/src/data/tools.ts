@@ -18,7 +18,7 @@ export const TOOLS: Tool[] = [
   {
     id: 'generator-soal',
     name: 'Generator Soal & Kuis',
-    description: 'Buat paket soal pilihan ganda atau esai materi SD hingga SMA lengkap dengan kunci jawaban dan pembahasan rinci.',
+    description: 'Soal generator AI gratis untuk belajar & mengajar: buat paket soal pilihan ganda (A-E), essay, kisi-kisi HOTS, kuis interaktif, dan export Word.',
     categories: ['umum'],
     isMerdeka: true,
     isPopular: true,

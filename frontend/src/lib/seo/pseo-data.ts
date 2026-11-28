@@ -9302,5 +9302,145 @@ export const PSEO_DATA: PseoPageData[] = [
       "result": "Penyelesaian tugas untuk topik \"Buatkan tabel panduan tanda-tanda waqaf dalam Al-Qur'an standar Kemenag / Madinah: (1) Huruf Mim kecil (Waqaf Lazim / Wajib Berhenti), (2) Huruf Laa (Waqaf Mamnu' / Dilarang Berhenti), (3) Huruf Jim (Waqaf Jaiz / Boleh Berhenti atau Terus), (4) Tanda Qaf-Lam (Al-Waqfu Ula / Lebih Baik Berhenti), (5) Tanda Shad-Lam (Al-Washlu Ula / Lebih Baik Terus), (6) Tanda Titik Tiga (Waqaf Mu'anaqah / Muraqabah).\" berhasil disusun secara lengkap dan terstruktur.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
+  },
+  {
+    "slug": "soal-generator-pilihan-ganda-ai",
+    "toolId": "generator-soal",
+    "title": "Soal Generator Pilihan Ganda AI (Opsi A-E) & Kunci Jawaban | TugasMu",
+    "description": "Buat soal pilihan ganda otomatis dengan opsi pengecoh (distractor) logis untuk SD, SMP, SMA/SMK. Soal generator AI gratis dengan kuis interaktif & export Word.",
+    "h1": "Soal Generator Pilihan Ganda AI Otomatis",
+    "subtitle": "Susun 5 hingga 20 butir soal pilihan ganda (4 opsi SD/SMP, 5 opsi A–E SMA/SMK) lengkap dengan pengecoh berkualitas dan kunci jawaban.",
+    "initialPrompt": "Buatkan 5 soal pilihan ganda (A-E) tingkat sedang tentang Ekosistem dan Rantai Makanan untuk kelas 10 SMA lengkap dengan pengecoh logis dan pembahasannya.",
+    "explanation": "<h2>Cara Menyusun Soal Pilihan Ganda Berkualitas dengan Soal Generator AI</h2><p>Menyusun soal pilihan ganda (PG) yang baik bukan sekadar menulis pertanyaan lalu menambahkan tiga atau empat pilihan acak. Tantangan terbesar bagi guru maupun siswa yang membuat latihan mandiri adalah merancang <strong>pengecoh (distractor)</strong> yang masuk akal dan memiliki tingkat kesukaran seimbang. Jika pengecoh terlalu mudah ditebak, soal tidak mampu mengukur pemahaman konsep secara akurat.</p><p>Melalui <strong>soal generator pilihan ganda</strong> TugasMu, AI secara otomatis menyesuaikan struktur opsi: 4 pilihan (A–D) untuk jenjang SD, SMP, dan Madrasah, serta 5 pilihan (A–E) untuk jenjang SMA dan SMK. Setiap butir soal diuji agar terhindar dari petunjuk jawaban tidak sengaja, panjang opsi yang timpang, atau kalimat negatif ganda. Siswa dapat langsung menguji diri lewat Mode Kuis Interaktif, sementara guru dapat menyalin naskah soal bersih atau mengunduhnya ke format Word (.doc) untuk <a class=\"text-primary hover:underline font-medium\" href=\"/kamus/asesmen-sumatif\">asesmen sumatif</a> di kelas.</p><h3>Kaidah Penulisan Pengecoh Pilihan Ganda yang Efektif</h3><ul><li><strong>Homogenitas Opsi:</strong> Semua pilihan jawaban harus memiliki panjang kalimat dan kategori konsep yang setara agar siswa tidak menebak jawaban terpanjang.</li><li><strong>Berbasis Miskonsepsi Nyata:</strong> Pengecoh terbaik diambil dari kesalahan konsep atau salah hitung yang paling sering dilakukan siswa saat belajar di kelas.</li><li><strong>Hindari Pilihan &quot;Semua Benar&quot;:</strong> Fokuskan setiap opsi pada satu argumen spesifik sehingga daya pembeda soal (<a class=\"text-primary hover:underline font-medium\" href=\"/kamus/daya-pembeda\">item discrimination</a>) tetap terjaga.</li></ul>",
+    "solution": {
+      "steps": [
+        {
+          "name": "Pilih Jenjang & Tipe Pilihan Ganda",
+          "text": "Tentukan jenjang (SD/SMP untuk opsi A–D, SMA/SMK untuk opsi A–E) agar jumlah pilihan jawaban sesuai standar ujian."
+        },
+        {
+          "name": "Tentukan Topik & Level Kognitif",
+          "text": "Masukkan topik spesifik dan pilih tingkat kesulitan Sedang atau HOTS agar AI menghasilkan pengecoh berbasis penalaran."
+        },
+        {
+          "name": "Uji Lewat Kuis Interaktif atau Export",
+          "text": "Siswa bisa langsung mengerjakan kuis di layar untuk melihat skor, sedangkan guru bisa menyalin naskah soal tanpa kunci jawaban."
+        }
+      ],
+      "result": "Paket soal pilihan ganda A–E dengan distractor homogen, kunci jawaban valid, dan pembahasan per nomor siap digunakan.",
+      "tips": "Aktifkan Mode Guru jika kamu ingin langsung mendapatkan tabel kisi-kisi indikator soal bersama naskah pilihan gandanya."
+    }
+  },
+  {
+    "slug": "soal-generator-dari-teks-materi",
+    "toolId": "generator-soal",
+    "title": "Soal Generator dari Teks Materi & Ringkasan Bab Otomatis | TugasMu",
+    "description": "Ubah teks bacaan, catatan sekolah, atau ringkasan bab buku menjadi paket soal latihan dan kunci jawaban secara instan menggunakan soal generator AI.",
+    "h1": "Soal Generator dari Teks Materi & Catatan Pelajaran",
+    "subtitle": "Tempelkan paragraf buku cetak, artikel, atau rangkuman materi belajarmu, dan biarkan AI mengubahnya menjadi kuis pilihan ganda atau essay.",
+    "initialPrompt": "Ekstrak 5 butir soal pemahaman bacaan dan analisis konsep langsung dari teks materi tentang proses fotosintesis dan respirasi sel tumbuhan.",
+    "explanation": "<h2>Mengubah Catatan &amp; Teks Materi Menjadi Soal Latihan Aktif</h2><p>Membaca ulang catatan berulang kali sering menciptakan ilusi bahwa kamu sudah menguasai materi, padahal otak belum terlatih memanggil informasi saat ujian. Dalam ilmu kognitif, metode paling efektif untuk mengunci ingatan adalah <em>active recall</em>—menguji diri sendiri dengan pertanyaan yang bersumber langsung dari bahan bacaan yang baru saja dipelajari.</p><p>Fitur <strong>Dari Teks Materi</strong> pada soal generator TugasMu memungkinkan kamu menempelkan hingga 8.000 karakter teks pelajaran, rangkuman PDF, atau artikel berita edukasi. AI tidak akan mengarang fakta di luar konteks, melainkan memetakan ide pokok, hubungan sebab-akibat, serta istilah kunci di dalam teksmu menjadi pertanyaan terstruktur. Bagi guru, fitur ini sangat membantu saat ingin membuat kuis pemahaman bacaan (<a class=\"text-primary hover:underline font-medium\" href=\"/kamus/asesmen-formatif\">asesmen formatif</a>) yang 100% selaras dengan modul ajar yang baru dibagikan di kelas.</p><h3>Tips Agar Hasil Soal dari Teks Lebih Akurat</h3><ul><li><strong>Bersihkan Teks dari Header/Footer:</strong> Hapus nomor halaman atau catatan kaki yang tidak relevan sebelum menempelkan teks ke kolom input.</li><li><strong>Sertakan 1–3 Subbab Terkait:</strong> Teks dengan alur topik yang fokus menghasilkan soal yang lebih tajam dibandingkan campuran banyak bab sekaligus.</li><li><strong>Kombinasikan dengan Rangkuman AI:</strong> Jika materi aslimu terlalu panjang, ringkas terlebih dahulu menggunakan <a class=\"text-primary hover:underline font-medium\" href=\"/tools/rangkuman\">tool Rangkuman Materi</a> lalu olah hasilnya menjadi soal.</li></ul>",
+    "solution": {
+      "steps": [
+        {
+          "name": "Beralih ke Tab Dari Teks Materi",
+          "text": "Klik tombol Dari Teks Materi pada form Generator Soal lalu tempelkan ringkasan bab atau teks bacaan."
+        },
+        {
+          "name": "Pilih Format & Tingkat Pemahaman",
+          "text": "Pilih tipe soal Pilihan Ganda, Essay, atau Campuran serta atur tingkat kesulitan sesuai target evaluasi."
+        },
+        {
+          "name": "Verifikasi Kesesuaian dengan Teks Sumber",
+          "text": "Periksa kunci jawaban dan pembahasan yang menyertakan alasan logis berdasarkan teks yang kamu berikan."
+        }
+      ],
+      "result": "Soal pemahaman teks dan analisis konsep yang 100% merujuk pada bahan bacaan yang ditempelkan.",
+      "tips": "Gunakan teks sepanjang 300–1.500 kata untuk mendapatkan 10 butir soal yang variatif dan tidak berulang."
+    }
+  },
+  {
+    "slug": "soal-generator-essay-dan-rubrik",
+    "toolId": "generator-soal",
+    "title": "Soal Generator Essay & Rubrik Penilaian Otomatis | TugasMu",
+    "description": "Buat soal essay (uraian) tingkat SD, SMP, SMA/SMK lengkap dengan poin kunci jawaban dan panduan rubrik penilaian menggunakan soal generator AI.",
+    "h1": "Soal Generator Essay & Kunci Jawaban Uraian",
+    "subtitle": "Susun pertanyaan uraian terbuka yang menguji kedalaman argumen siswa lengkap dengan poin-poin rubrik jawaban yang diharapkan.",
+    "initialPrompt": "Buatkan 5 soal essay analisis tentang dampak kebijakan moneter dan inflasi terhadap daya beli masyarakat beserta poin kunci jawabannya.",
+    "explanation": "<h2>Merancang Soal Uraian (Essay) dengan Panduan Skor yang Objektif</h2><p>Soal essay atau uraian sangat efektif untuk mengukur kemampuan siswa mengorganisasi gagasan, menjelaskan proses, dan menyusun argumen berbasis bukti—sesuatu yang tidak selalu terlihat dari pilihan ganda. Namun, kendala klasik soal essay adalah penyusunan pedoman penskoran agar penilaian tetap objektif dan konsisten antar siswa.</p><p>Dengan <strong>soal generator essay</strong> TugasMu, setiap pertanyaan uraian yang dibuat otomatis disertai poin kunci jawaban inti serta penjelasan ringkas sebagai acuan rubrik penilaian. Di Mode Siswa, soal uraian mendorong kamu menuliskan alur berpikir secara runtut di buku catatan sebelum mengecek poin kunci jawaban yang seharusnya muncul. Sementara di Mode Guru, naskah soal uraian dapat langsung diunduh ke format Word dengan ruang jawaban terpisah, selaras dengan standar <a class=\"text-primary hover:underline font-medium\" href=\"/kamus/kriteria-ketercapaian-tujuan-pembelajaran\">KKTP Kurikulum Merdeka</a>.</p><h3>Jenis Kata Kerja Operasional untuk Soal Essay</h3><ul><li><strong>Level Pemahaman (C2):</strong> Jelaskan kembali, bandingkan, berikan contoh nyata dalam kehidupan sehari-hari.</li><li><strong>Level Aplikasi (C3):</strong> Hitunglah langkah demi langkah, terapkan konsep pada studi kasus baru.</li><li><strong>Level Analisis &amp; Evaluasi (C4–C5):</strong> Analisislah faktor penyebab, evaluasi kelebihan dan kekurangan suatu kebijakan atau metode.</li></ul>",
+    "solution": {
+      "steps": [
+        {
+          "name": "Pilih Tipe Soal Essay atau Campuran",
+          "text": "Pilih Essay / Uraian pada dropdown Tipe Soal dan tentukan jumlah butir (5 hingga 20 soal)."
+        },
+        {
+          "name": "Sesuaikan Kedalaman Pertanyaan",
+          "text": "Pilih tingkat Mudah untuk definisi/penjelasan dasar, atau Sulit/HOTS untuk studi kasus uraian panjang."
+        },
+        {
+          "name": "Gunakan Poin Kunci sebagai Rubrik",
+          "text": "Salin bagian Kunci & Pembahasan atau unduh dokumen Word untuk dijadikan pedoman koreksi jawaban siswa."
+        }
+      ],
+      "result": "Paket soal essay terstruktur lengkap dengan poin jawaban kunci yang memudahkan penilaian objektif.",
+      "tips": "Untuk ujian kelas, pilih tipe Campuran (PG + Essay) agar pengukuran mencakup keluasan materi sekaligus kedalaman nalar."
+    }
+  },
+  {
+    "slug": "soal-generator-hots-kurikulum-merdeka",
+    "toolId": "generator-soal",
+    "title": "Soal Generator HOTS Kurikulum Merdeka (Taksonomi Bloom C4-C6) | TugasMu",
+    "description": "Hasilkan soal HOTS (Higher Order Thinking Skills) level C4-C6 sesuai Capaian Pembelajaran Kurikulum Merdeka untuk latihan siswa dan asesmen guru.",
+    "h1": "Soal Generator HOTS Kurikulum Merdeka (C4–C6)",
+    "subtitle": "Buat soal penalaran kritis berbasis studi kasus, analisis data, dan evaluasi konsep yang selaras dengan Taksonomi Bloom dan AKM.",
+    "initialPrompt": "Buatkan 5 soal HOTS level C4-C6 Kurikulum Merdeka mata pelajaran IPA SMP tentang perubahan iklim dan efek rumah kaca lengkap dengan pembahasan.",
+    "explanation": "<h2>Memahami Standar Soal HOTS dalam Kurikulum Merdeka</h2><p>Dalam <a class=\"text-primary hover:underline font-medium\" href=\"/kamus/capaian-pembelajaran\">Capaian Pembelajaran (CP)</a> Kurikulum Merdeka dan Asesmen Kompetensi Minimum (AKM), siswa tidak lagi cukup hanya menghafal definisi atau rumus jadi. Soal <em>Higher Order Thinking Skills</em> (HOTS) menguji tiga level kognitif teratas dalam Taksonomi Bloom: <strong>Menganalisis (C4)</strong>, <strong>Mengevaluasi (C5)</strong>, dan <strong>Mencipta (C6)</strong>.</p><p>Ciri khas soal HOTS bukanlah soal yang rumit secara hitungan semata, melainkan soal yang menggunakan <strong>stimulus kontekstual</strong> (kasus nyata, perbandingan dua kondisi, atau fenomena sehari-hari) sehingga siswa harus menghubungkan beberapa konsep sekaligus sebelum menemukan kesimpulan. <strong>Soal generator HOTS</strong> TugasMu secara otomatis menyematkan stimulus kasus pada setiap pertanyaan saat kamu memilih tingkat kesulitan <em>Sulit / HOTS</em>, sekaligus memetakan indikatornya jika kamu mencentang opsi Kisi-Kisi.</p><h3>Kesalahan Umum Saat Membuat Soal HOTS</h3><ul><li><strong>Menganggap Soal Sulit = HOTS:</strong> Soal hafalan tanggal sejarah yang sangat jarang diketahui tetap berada di level C1 (Mengingat), bukan HOTS.</li><li><strong>Tanpa Stimulus Konteks:</strong> Soal HOTS seharusnya memberi data, cerita kasus, atau premis baru agar siswa bernalar, bukan sekadar menebak definisi.</li><li><strong>Pembahasan Tidak Menjelaskan Alur Nalar:</strong> Siswa perlu melihat langkah eliminasi argumen agar terbiasa berpikir kritis.</li></ul>",
+    "solution": {
+      "steps": [
+        {
+          "name": "Set Tingkat Kesulitan ke Sulit / HOTS",
+          "text": "Pilih opsi Sulit / HOTS (C4–C6 Analisis) pada form Generator Soal TugasMu."
+        },
+        {
+          "name": "Centang Opsi Kisi-Kisi Taksonomi Bloom",
+          "text": "Aktifkan checklist kisi-kisi agar setiap butir soal dilengkapi indikator dan tag level kognitif (C4, C5, atau C6)."
+        },
+        {
+          "name": "Review Stimulus & Pembahasan",
+          "text": "Pastikan konteks kasus relevan dengan jenjang kelas siswa sebelum digunakan untuk latihan atau ulangan."
+        }
+      ],
+      "result": "Paket soal HOTS C4–C6 berbasis stimulus kontekstual lengkap dengan kisi-kisi level kognitif dan pembahasan analitis.",
+      "tips": "Gabungkan materi dari Alur Tujuan Pembelajaran (ATP) ke kolom topik untuk menghasilkan soal HOTS yang presisi per pertemuan."
+    }
+  },
+  {
+    "slug": "soal-generator-ulangan-harian-guru",
+    "toolId": "generator-soal",
+    "title": "Soal Generator Ulangan Harian, PTS & PAS untuk Guru | TugasMu",
+    "description": "Asisten AI gratis (freemium) untuk guru menyusun naskah soal ulangan harian, PTS, PAS, lengkap dengan kisi-kisi, kunci terpisah, dan export Word (.doc).",
+    "h1": "Soal Generator Ulangan Harian & Asesmen untuk Guru",
+    "subtitle": "Susun naskah soal siap bagikan lengkap dengan tabel kisi-kisi indikator, kunci jawaban terpisah, dan unduh langsung ke format Word (.doc).",
+    "initialPrompt": "Buatkan paket naskah soal ulangan harian kelas 8 SMP mata pelajaran IPS materi Mobilitas Sosial lengkap dengan kisi-kisi dan kunci jawaban terpisah.",
+    "explanation": "<h2>Efisiensi Penyusunan Naskah Ujian Guru Tanpa Ribet</h2><p>Menyusun naskah ulangan harian, Penilaian Tengah Semester (PTS), atau Penilaian Akhir Semester (PAS) sering menyita waktu guru di luar jam mengajar—mulai dari merumuskan indikator kisi-kisi, menulis variasi butir soal, menyusun pengecoh pilihan ganda, hingga memisahkan halaman kunci jawaban agar siap dicetak.</p><p>Dengan mengaktifkan <strong>Mode Guru (Mengajar)</strong> di soal generator TugasMu, seluruh proses draf awal tersebut dapat diselesaikan dalam hitungan detik dengan skema <strong>freemium yang sama terjangkaunya dengan akun siswa</strong>. Hasil output di tab <em>Naskah &amp; Export</em> otomatis memisahkan tabel kisi-kisi, naskah soal bersih (tanpa bocoran kunci di tengah pertanyaan), serta lembar kunci jawaban dan pembahasan di bagian bawah. Guru cukup melakukan kurasi cepat, lalu klik tombol <strong>Download Word (.doc)</strong> atau <strong>Cetak / PDF</strong> untuk langsung dibagikan di kelas maupun diunggah ke <a class=\"text-primary hover:underline font-medium\" href=\"/kamus/asesmen-diagnostik\">platform asesmen sekolah</a>.</p><h3>Alur Kerja Kurasi Cepat untuk Pendidik</h3><ul><li><strong>Gunakan Mode Teks Materi dari Modul Ajar:</strong> Tempelkan ringkasan materi ajar yang benar-benar sudah diajarkan di kelas agar tidak ada soal yang melenceng dari cakupan pertemuan.</li><li><strong>Review Akhir Sebelum Cetak:</strong> Pastikan angka, satuan, dan konteks lokal kelas sudah sesuai sebelum naskah dibagikan kepada peserta didik.</li><li><strong>Bagikan Mode Kuis ke Siswa:</strong> Setelah ulangan selesai, siswa dapat berlatih mandiri di TugasMu dengan topik remedial yang sama.</li></ul>",
+    "solution": {
+      "steps": [
+        {
+          "name": "Aktifkan Mode Guru (Mengajar)",
+          "text": "Pilih toggle Mode Guru di bagian atas tool atau masuk melalui halaman Guru TugasMu."
+        },
+        {
+          "name": "Atur Paket Soal & Centang Kisi-Kisi",
+          "text": "Pilih jumlah soal (10–20 butir), tingkat kesulitan yang proporsional, dan pastikan opsi kisi-kisi aktif."
+        },
+        {
+          "name": "Export ke Word (.doc) atau Cetak PDF",
+          "text": "Buka tab Naskah & Export untuk menyalin soal bersih tanpa kunci atau mengunduh dokumen Word siap edit."
+        }
+      ],
+      "result": "Dokumen naskah ulangan harian lengkap dengan tabel kisi-kisi, soal bersih, dan kunci jawaban terpisah siap edit di Microsoft Word.",
+      "tips": "Gunakan tombol Salin Soal Saja untuk memindahkan butir pertanyaan ke Google Forms dengan cepat tanpa ikut menyalin kunci jawabannya."
+    }
   }
 ];

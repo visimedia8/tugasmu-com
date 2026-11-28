@@ -1,56 +1,144 @@
+import Link from 'next/link';
 
 export const metadata = {
-  title: 'Program Guru Kontributor',
-  description: 'Bergabunglah menjadi Guru Kontributor di TugasMu dan bantu ribuan siswa Indonesia belajar dengan konten yang kredibel.',
+  title: 'Workspace Guru & Pendidik AI Gratis (Freemium)',
+  description:
+    'Buat soal ulangan harian, PTS, kisi-kisi Taksonomi Bloom, dan rangkuman materi ajar dengan soal generator AI TugasMu. Kuota freemium setara siswa, siap export Word (.doc).',
   alternates: { canonical: '/guru' },
 };
 
 export default function GuruHubPage() {
+  const guruTools = [
+    {
+      title: 'Soal Generator & Kisi-Kisi (Mode Guru)',
+      desc: 'Susun 5–20 soal Pilihan Ganda (A–E) atau Essay dari topik maupun teks modul ajar, lengkap dengan kisi-kisi Bloom C1–C6 dan export Word (.doc).',
+      href: '/tools/generator-soal?mode=guru',
+      badge: 'Paling Populer',
+    },
+    {
+      title: 'Rangkuman Materi & Bab Ajar',
+      desc: 'Ubah bahan bacaan panjang atau draf materi menjadi poin ringkas siap presentasi dan bahan review sebelum kelas dimulai.',
+      href: '/tools/rangkuman',
+      badge: 'Hemat Waktu',
+    },
+    {
+      title: 'Generator Materi PAI (Fikih/SKI)',
+      desc: 'Susun bahan ajar Pendidikan Agama Islam beserta dalil rujukan dan studi kasus kontekstual untuk tingkat SD hingga Madrasah/SMA.',
+      href: '/tools/materi-pai',
+      badge: 'PAI & Madrasah',
+    },
+    {
+      title: 'Penjelas Materi Kejuruan SMK',
+      desc: 'Sederhanakan konsep teknis jurusan RPL, TKJ, Akuntansi, atau Otomotif menjadi penjelasan praktis yang mudah dipahami siswa.',
+      href: '/tools/penjelas-kejuruan',
+      badge: 'Khusus SMK',
+    },
+  ];
+
   return (
-    <div className="container py-12 md:py-20 max-w-4xl">
-      <div className="text-center mb-16">
-        <span className="bg-sky-100 text-sky-800 text-sm font-semibold px-4 py-1.5 rounded-full inline-block mb-4">
-          Segera Hadir
+    <div className="container py-12 md:py-20 max-w-5xl">
+      <div className="text-center mb-14">
+        <span className="bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full inline-block mb-4">
+          AI untuk Belajar &amp; Mengajar · Freemium Gratis
         </span>
-        <h1 className="text-4xl md:text-5xl font-heading font-bold text-slate-900 mb-6">
-          Bantu Ribuan Siswa Belajar,<br className="hidden md:block" /> Jadilah Guru Kontributor
+        <h1 className="text-3xl md:text-5xl font-heading font-bold text-slate-900 mb-5 leading-tight">
+          Asisten AI Guru untuk Menyusun Soal &amp; Bahan Ajar Lebih Cepat
         </h1>
-        <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-          TugasMu sedang membangun ekosistem di mana konten pendidikan divalidasi langsung oleh ahlinya. Bagikan soal latihan, modul, dan tips belajar buatan Anda sendiri.
+        <p className="text-lg text-slate-600 max-w-2xl mx-auto mb-8 leading-relaxed">
+          Gunakan akun dan kuota freemium yang sama dengan siswa—tanpa biaya khusus di awal. Susun draf naskah ulangan harian, kisi-kisi HOTS, hingga kunci jawaban terpisah siap unduh ke Microsoft Word.
         </p>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-        <div className="bg-white border rounded-2xl p-6 text-center shadow-sm">
-          <div className="text-4xl mb-4">🌟</div>
-          <h3 className="font-heading font-bold text-lg mb-2">Dampak Luas</h3>
-          <p className="text-sm text-slate-600">Konten Anda akan diakses oleh ribuan siswa dari seluruh Indonesia yang membutuhkan bahan belajar berkualitas.</p>
-        </div>
-        <div className="bg-white border rounded-2xl p-6 text-center shadow-sm">
-          <div className="text-4xl mb-4">🏅</div>
-          <h3 className="font-heading font-bold text-lg mb-2">Profil Terverifikasi</h3>
-          <p className="text-sm text-slate-600">Dapatkan halaman profil publik khusus yang menampilkan karya dan dedikasi Anda sebagai pendidik.</p>
-        </div>
-        <div className="bg-white border rounded-2xl p-6 text-center shadow-sm">
-          <div className="text-4xl mb-4">🎁</div>
-          <h3 className="font-heading font-bold text-lg mb-2">Akses Premium</h3>
-          <p className="text-sm text-slate-600">Guru kontributor aktif akan mendapatkan akses gratis ke semua fitur premium TugasMu selamanya.</p>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <Link
+            href="/tools/generator-soal?mode=guru"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-navy hover:bg-slate-800 text-white font-semibold text-base shadow-md transition-all"
+          >
+            Buka Soal Generator (Mode Guru) →
+          </Link>
+          <Link
+            href="/tools/generator-soal/soal-generator-ulangan-harian-guru"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-base transition-all"
+          >
+            Lihat Panduan Ulangan Harian
+          </Link>
         </div>
       </div>
 
+      {/* Active Teaching Tools Grid */}
+      <div className="mb-16">
+        <h2 className="text-2xl font-heading font-bold text-slate-900 mb-6 text-center">
+          Tools Siap Pakai untuk Pendidik &amp; Tutor
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {guruTools.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="group bg-white border border-slate-200 hover:border-brand-navy/40 rounded-2xl p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+            >
+              <div>
+                <span className="inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 mb-3">
+                  {item.badge}
+                </span>
+                <h3 className="font-heading font-bold text-lg text-slate-900 group-hover:text-brand-navy mb-2">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-slate-600 leading-relaxed mb-4">{item.desc}</p>
+              </div>
+              <span className="text-sm font-semibold text-brand-navy group-hover:translate-x-1 transition-transform inline-block">
+                Gunakan Sekarang →
+              </span>
+            </Link>
+          ))}
+        </div>
+      </div>
+
+      {/* Value Props */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div className="bg-white border rounded-2xl p-6 text-center shadow-xs">
+          <div className="text-3xl mb-3">📋</div>
+          <h3 className="font-heading font-bold text-lg mb-2">Kisi-Kisi &amp; Naskah Terpisah</h3>
+          <p className="text-sm text-slate-600">
+            Salin naskah soal bersih tanpa kunci jawaban tercampur, atau unduh file Word (.doc) lengkap dengan tabel kisi-kisi.
+          </p>
+        </div>
+        <div className="bg-white border rounded-2xl p-6 text-center shadow-xs">
+          <div className="text-3xl mb-3">⚖️</div>
+          <h3 className="font-heading font-bold text-lg mb-2">Freemium Setara Siswa</h3>
+          <p className="text-sm text-slate-600">
+            Tidak ada paywall khusus guru. Coba gratis langsung, atau daftar akun gratis untuk kuota harian lebih besar.
+          </p>
+        </div>
+        <div className="bg-white border rounded-2xl p-6 text-center shadow-xs">
+          <div className="text-3xl mb-3">🎯</div>
+          <h3 className="font-heading font-bold text-lg mb-2">Dukung Kuis Siswa</h3>
+          <p className="text-sm text-slate-600">
+            Rekomendasikan Mode Siswa ke peserta didik untuk latihan remedial mandiri dengan pembahasan langkah demi langkah.
+          </p>
+        </div>
+      </div>
+
+      {/* Waitlist Program Guru Kontributor */}
       <div className="bg-sky-50 border border-sky-100 rounded-2xl p-8 text-center max-w-2xl mx-auto">
-        <h2 className="text-2xl font-heading font-bold text-slate-900 mb-4">Tertarik Bergabung?</h2>
-        <p className="text-slate-600 mb-6">
-          Program Guru Kontributor saat ini sedang dalam tahap pengembangan. Tinggalkan email Anda, dan kami akan menghubungi Anda saat program ini resmi dibuka.
+        <span className="bg-sky-100 text-sky-800 text-xs font-semibold px-3 py-1 rounded-full inline-block mb-3">
+          Komunitas Kontributor
+        </span>
+        <h2 className="text-2xl font-heading font-bold text-slate-900 mb-3">
+          Gabung Program Guru Kontributor
+        </h2>
+        <p className="text-slate-600 text-sm mb-6 leading-relaxed">
+          Ingin ikut memvalidasi bank soal dan modul ajar TugasMu agar semakin akurat untuk sekolah di seluruh Indonesia? Tinggalkan email Anda untuk undangan gelombang berikutnya.
         </p>
         <form className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto">
-          <input 
-            type="email" 
-            placeholder="Alamat Email Anda" 
-            className="flex-1 rounded-lg border-slate-300 border p-3 focus:ring-sky-500 focus:border-sky-500"
+          <input
+            type="email"
+            placeholder="Alamat Email Anda"
+            className="flex-1 rounded-lg border-slate-300 border p-3 bg-white focus:ring-sky-500 focus:border-sky-500"
             required
           />
-          <button type="submit" className="bg-sky-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-sky-700 transition-colors whitespace-nowrap">
+          <button
+            type="submit"
+            className="bg-sky-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-sky-700 transition-colors whitespace-nowrap"
+          >
             Kabari Saya
           </button>
         </form>

@@ -6,3 +6,5 @@ node_modules
 scratch/
 graphify-out/
 halo@tugasmu.com.txt
+output/
+.trash/

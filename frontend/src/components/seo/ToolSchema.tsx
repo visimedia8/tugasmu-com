@@ -30,6 +30,7 @@ export default function ToolSchema({ toolId, name, description, slug, faqs }: To
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": appName,
+    ...(toolData.alternateName && !slug ? { "alternateName": toolData.alternateName } : {}),
     "description": appDesc,
     "url": appUrl,
     "applicationCategory": "EducationalApplication",
