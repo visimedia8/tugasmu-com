@@ -46,7 +46,7 @@ const TOOL_KAMUS_MAP: Record<string, string[]> = {
     'paragraf-deduktif',
     'paragraf-induktif',
     'integritas-akademik',
-    'turnitin',
+    'daftar-pustaka',
     'makalah',
     'abstrak'
   ],
@@ -216,7 +216,7 @@ const CATEGORY_KAMUS_MAP: Record<string, string[]> = {
     'paragraf-deduktif',
     'paragraf-induktif',
     'integritas-akademik',
-    'turnitin',
+    'daftar-pustaka',
     'tokoh-protagonis',
     'pantun',
     'puisi'
@@ -235,7 +235,7 @@ const CATEGORY_KAMUS_MAP: Record<string, string[]> = {
     'item-response-theory',
     'taksonomi-bloom',
     'integritas-akademik',
-    'turnitin',
+    'plagiarisme',
     'tingkat-kesukaran'
   ],
   'sejarah': [

@@ -82,6 +82,7 @@ export function Footer() {
             {/* Editorial & Standar */}
             <div className="flex flex-col space-y-2.5">
               <span className="font-semibold text-slate-900 text-xs tracking-wider uppercase font-heading">Editorial</span>
+              <Link href="/tentang" className="hover:text-slate-900 transition-colors">Tentang Kami</Link>
               <Link href="/redaksi" className="hover:text-slate-900 transition-colors">Tim Redaksi</Link>
               <Link href="/kebijakan-editorial" className="hover:text-slate-900 transition-colors">Kebijakan Editorial</Link>
               <Link href="/peta-situs" className="hover:text-slate-900 transition-colors">Peta Situs</Link>

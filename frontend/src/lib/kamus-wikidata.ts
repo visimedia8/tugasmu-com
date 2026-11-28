@@ -397,10 +397,6 @@ export const KAMUS_WIKIDATA_MAP: Record<string, string[]> = {
     'https://www.wikidata.org/wiki/Q4671445',
     'https://id.wikipedia.org/wiki/Integritas_akademik'
   ],
-  'turnitin': [
-    'https://www.wikidata.org/wiki/Q1751147',
-    'https://id.wikipedia.org/wiki/Turnitin'
-  ],
   'rata-rata-gabungan': [
     'https://www.wikidata.org/wiki/Q19033',
     'https://id.wikipedia.org/wiki/Rata-rata'

@@ -72,7 +72,7 @@ export default function PricingClient() {
           <div className="text-4xl font-black text-slate-900 mb-8">Rp 0<span className="text-base font-normal text-slate-500">/bulan</span></div>
           
           <ul className="space-y-4 mb-8 flex-1">
-            <li className="flex gap-3 text-slate-700 text-sm"><span className="text-sky-500">✓</span> 20x generate per hari</li>
+            <li className="flex gap-3 text-slate-700 text-sm"><span className="text-sky-500">✓</span> 20x generate/hari (akun gratis) • 3x/hari tanpa login</li>
             <li className="flex gap-3 text-slate-700 text-sm"><span className="text-sky-500">✓</span> Input teks s/d 2.000 karakter</li>
             <li className="flex gap-3 text-slate-700 text-sm"><span className="text-sky-500">✓</span> Semua mode bahasa</li>
           </ul>

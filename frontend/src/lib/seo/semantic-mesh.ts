@@ -211,7 +211,7 @@ export const KAMUS_TO_PSEO_SPOKES: Record<string, SpokeLink[]> = {
   ],
   "parafrase": [
     { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Parafrase Jurnal Ilmiah Bebas Plagiat" },
-    { toolId: "parafrase", slug: "parafrase-jurnal-nasional-sinta-turnitin", badge: "Parafrase AI", title: "Parafrase Jurnal Nasional Sinta & Standar Sitasi" },
+    { toolId: "parafrase", slug: "parafrase-jurnal-nasional-sinta-akademik", badge: "Parafrase AI", title: "Parafrase Jurnal Nasional Sinta & Standar Sitasi" },
   ],
   "pecahan-campuran": [
     { toolId: "math-solver", slug: "persamaan-linear-satu-variabel", badge: "Math Solver", title: "Operasi Pecahan & Persamaan Linear" },
@@ -231,7 +231,7 @@ export const KAMUS_TO_PSEO_SPOKES: Record<string, SpokeLink[]> = {
   ],
   "plagiarisme": [
     { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Teknik Menghindari Plagiarisme pada Skripsi" },
-    { toolId: "parafrase", slug: "parafrase-jurnal-nasional-sinta-turnitin", badge: "Parafrase AI", title: "Parafrase Jurnal Nasional Sinta & Standar Sitasi" },
+    { toolId: "parafrase", slug: "parafrase-jurnal-nasional-sinta-akademik", badge: "Parafrase AI", title: "Parafrase Jurnal Nasional Sinta & Standar Sitasi" },
   ],
   "produk-domestik-bruto": [
     { toolId: "proposal-usaha", slug: "contoh-analisis-swot-proposal-usaha-kewirausahaan", badge: "Proposal Usaha", title: "Analisis Makroekonomi & PDB Bisnis" },
@@ -429,7 +429,7 @@ export const TOOL_TO_KAMUS_CONCEPTS: Record<string, KamusConceptLink[]> = {
     { slug: "paragraf-deduktif", title: "Paragraf Deduktif" },
     { slug: "paragraf-induktif", title: "Paragraf Induktif" },
     { slug: "integritas-akademik", title: "Integritas Akademik" },
-    { slug: "turnitin", title: "Uji Similaritas Turnitin" },
+    { slug: "daftar-pustaka", title: "Pedoman Daftar Pustaka" },
     { slug: "parafrase", title: "Metode Parafrase Kalimat" },
     { slug: "plagiarisme", title: "Pencegahan Plagiarisme" },
     { slug: "sinonim", title: "Variasi Diksi & Sinonim" },

@@ -178,8 +178,10 @@ export default function RedaksiPage() {
       {/* Editorial Policy Link CTA */}
       <section className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <h3 className="font-heading font-bold text-slate-900 text-base">Ingin mempelajari standar penyusunan konten kami?</h3>
-          <p className="text-xs text-slate-600 mt-1">Baca pedoman etika penggunaan AI dan standar integritas akademik TugasMu.</p>
+          <h3 className="font-heading font-bold text-slate-900 text-base">Korespondensi & Koreksi Redaksi</h3>
+          <p className="text-xs text-slate-600 mt-1">
+            Hubungi tim kurasi melalui <a href="mailto:halo@tugasmu.com" className="text-sky-600 underline">halo@tugasmu.com</a> atau <Link href="/kontak" className="text-sky-600 underline">formulir kontak</Link> untuk masukan materi dan verifikasi fakta.
+          </p>
         </div>
         <Link
           href="/kebijakan-editorial"

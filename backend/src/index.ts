@@ -38,6 +38,7 @@ import { referral } from './routes/referral'
 import { share } from './routes/share'
 import { admin } from './routes/admin'
 import { auth } from './routes/auth'
+import { publicForms } from './routes/public-forms'
 
 
 export type Bindings = {
@@ -104,6 +105,7 @@ app.route('/api/referral', referral)
 app.route('/api/share', share)
 app.route('/api/admin', admin)
 app.route('/api/auth', auth)
+app.route('/api/public', publicForms)
 
 export default {
   fetch: app.fetch,

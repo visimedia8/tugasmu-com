@@ -2,24 +2,42 @@
 
 import React, { useState } from 'react';
 
+const apiBase = process.env.NEXT_PUBLIC_API_URL || 'https://api.tugasmu.com';
+
 export default function ContactForm() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [subject, setSubject] = useState('Pertanyaan Umum');
   const [message, setMessage] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!name || !email || !message) return;
+    if (!name.trim() || !email.trim() || message.trim().length < 5) {
+      setError('Mohon lengkapi nama, email valid, dan isi pesan minimal 5 karakter.');
+      return;
+    }
 
-    // Direct to mailto for instant zero-loss communication
-    const mailtoUrl = `mailto:halo@tugasmu.com?subject=${encodeURIComponent(`[${subject}] Dari ${name}`)}&body=${encodeURIComponent(
-      `Nama: ${name}\nEmail: ${email}\nSubjek: ${subject}\n\nPesan:\n${message}`
-    )}`;
-
-    window.location.href = mailtoUrl;
-    setSubmitted(true);
+    setError('');
+    setIsSubmitting(true);
+    try {
+      const res = await fetch(`${apiBase}/api/public/contact`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, subject, message }),
+      });
+      const data = await res.json() as { success?: boolean; message?: string };
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Gagal mengirim pesan.');
+      }
+      setSubmitted(true);
+    } catch (err: unknown) {
+      setError((err as Error).message || 'Terjadi kesalahan. Silakan kirim langsung ke halo@tugasmu.com.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (submitted) {
@@ -30,9 +48,9 @@ export default function ContactForm() {
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <h3 className="font-heading font-bold text-lg text-emerald-900 mb-1">Pesan Sedang Disiapkan</h3>
+        <h3 className="font-heading font-bold text-lg text-emerald-900 mb-1">Pesan Berhasil Terkirim</h3>
         <p className="text-sm text-emerald-800 leading-relaxed mb-4">
-          Aplikasi email Anda telah dibuka dengan draf pesan siap kirim ke <strong>halo@tugasmu.com</strong>. Tim redaksi kami akan membalas dalam 1–2 hari kerja.
+          Terima kasih, <strong>{name}</strong>. Pesan Anda telah diterima tim redaksi TugasMu dan akan dibalas melalui email <strong>{email}</strong> dalam 1–2 hari kerja.
         </p>
         <button
           onClick={() => {
@@ -49,6 +67,11 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
+      {error && (
+        <div className="p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-red-700">
+          {error}
+        </div>
+      )}
       <div>
         <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1">
           Nama Lengkap
@@ -109,9 +132,10 @@ export default function ContactForm() {
       </div>
       <button
         type="submit"
-        className="w-full bg-sky-600 text-white font-medium py-3 px-4 rounded-lg hover:bg-sky-700 transition-colors shadow-sm"
+        disabled={isSubmitting}
+        className="w-full bg-sky-600 text-white font-medium py-3 px-4 rounded-lg hover:bg-sky-700 disabled:opacity-60 transition-colors shadow-sm"
       >
-        Kirim Pesan ke Redaksi
+        {isSubmitting ? 'Mengirim Pesan...' : 'Kirim Pesan ke Redaksi'}
       </button>
     </form>
   );

@@ -138,7 +138,6 @@ const KAMUS_TOOL_BRIDGE: Record<string, { toolName: string; toolHref: string; ct
   'paragraf-deduktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Kembangkan Paragraf Deduktif yang Kuat', ctaDesc: 'Rangkai kalimat tesis pembuka yang tajam diikuti argumen pendukung logis.' },
   'paragraf-induktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Susun Kesimpulan Induktif Menarik', ctaDesc: 'Satukan data dan bukti observasi menjadi paragraf simpulan yang meyakinkan.' },
   'integritas-akademik': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Jaga Integritas Karyamu Bebas Plagiat', ctaDesc: 'Tulis ulang rujukan literatur menggunakan teknik parafrase mendalam yang sah secara ilmiah.' },
-  'turnitin': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Perbaiki Struktur Kalimat & Sitasi Ilmiah', ctaDesc: 'Pelajari teknik penyusunan ulang kalimat yang efektif serta biasakan mencantumkan sitasi sumber rujukan asli secara tepat.' },
 };
 
 export async function generateMetadata({ params }: Props) {
