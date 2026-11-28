@@ -56,8 +56,8 @@ const NAV_CATEGORIES: NavCategory[] = [
       {
         name: 'Parafrase Teks & Makalah',
         href: '/tools/parafrase',
-        desc: 'Tulis ulang teks tugas agar natural & lolos Turnitin',
-        badge: 'Turnitin',
+        desc: 'Sempurnakan gaya bahasa & tata kalimat akademik',
+        badge: 'Akademik',
       },
       {
         name: 'Cek Grammar & EYD',
@@ -196,7 +196,7 @@ const BENTO_QUICK_TOOLS = [
   {
     name: 'Parafrase Teks',
     href: '/tools/parafrase',
-    desc: 'Lolos Turnitin',
+    desc: 'Gaya Bahasa Baku',
     badge: 'Tulis',
     icon: Sparkles,
   },

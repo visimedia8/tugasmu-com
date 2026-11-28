@@ -162,9 +162,9 @@ export const toolsSchemaData: Record<string, { name: string; alternateName?: str
   },
   "parafrase": {
     name: "Parafrase Teks AI",
-    description: "Tulis ulang kalimat, paragraf, atau artikel untuk menghindari plagiarisme tanpa mengubah makna.",
+    description: "Susun ulang kalimat dan paragraf agar lebih efektif, runtut, dan sesuai kaidah penulisan akademik.",
     faqs: [
-      { q: "Apakah hasil parafrase bisa lolos Turnitin?", a: "Ya, AI mengubah struktur kalimat dan sinonim secara menyeluruh sehingga aman dari deteksi plagiarisme akademik." },
+      { q: "Apakah alat ini mendukung gaya bahasa formal akademik?", a: "Ya, AI mampu menyesuaikan ragam bahasa formal untuk makalah dan jurnal sesuai pedoman EYD V." },
       { q: "Apakah gaya bahasanya bisa diubah?", a: "Bisa, kamu bisa memilih gaya formal (untuk makalah) atau kasual (untuk blog)." }
     ]
   },

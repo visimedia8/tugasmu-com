@@ -282,12 +282,12 @@ export const PSEO_DATA: PseoPageData[] = [
   {
     "slug": "parafrase-jurnal-ilmiah",
     "toolId": "parafrase",
-    "title": "Parafrase Jurnal Ilmiah (Anti Plagiarisme Turnitin) | TugasMu",
-    "description": "Ubah struktur kalimat dari jurnal ilmiah orang lain tanpa mengubah makna aslinya. Solusi aman menghindari deteksi plagiarisme Turnitin.",
+    "title": "Parafrase Jurnal Ilmiah (Kaidah EYD & Sitasi Resmi) | TugasMu",
+    "description": "Ubah struktur kalimat dari jurnal ilmiah orang lain tanpa mengubah makna aslinya. Solusi aman menyusun referensi ilmiah sesuai standar etika penulisan akademik.",
     "h1": "Parafrase Jurnal & Karya Ilmiah",
     "subtitle": "Paste potongan jurnal di sini. AI akan merombak strukturnya menggunakan gaya bahasa akademis yang baru.",
     "initialPrompt": "Penelitian ini bertujuan untuk menguji pengaruh media sosial terhadap tingkat stres mahasiswa tingkat akhir dalam menyusun skripsi.",
-    "explanation": "<h2>Teknik Sintaksis Penghindar Deteksi Similarity</h2><p>Plagiarisme adalah kejahatan akademis fatal yang dimonitor ketat oleh sistem perangkat lunak seperti Turnitin dan iThenticate. Mesin deteksi ini tidak hanya mencari salinan kata demi kata (copy-paste), tetapi juga memindai kesamaan pola struktur kalimat. Oleh karena itu, mengganti satu atau dua kata dengan sinonim tidak lagi cukup untuk menurunkan persentase similarity. Diperlukan perombakan sintaksis total, yang secara akademis dikenal sebagai teknik parafrase mendalam.</p><p>Parafrase tingkat lanjut mengharuskan penulis untuk menyerap makna teks orisinal, menutup sumber tersebut, dan memformulasikan ulang idenya menggunakan kerangka kalimat yang sepenuhnya baru. Algoritma kami dirancang untuk melakukan tugas ini secara instan: membalik urutan klausa aktif menjadi pasif, mensubstitusi leksikon dengan terminologi akademis tingkat tinggi, namun mengamankan keutuhan data dan variabel penelitian Anda.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
+    "explanation": "<h2>Teknik Sintaksis Penulisan Kalimat Ilmiah Efektif</h2><p>Plagiarisme adalah kejahatan akademis fatal yang dimonitor ketat oleh sistem perangkat lunak seperti Turnitin dan iThenticate. Mesin deteksi ini tidak hanya mencari salinan kata demi kata (copy-paste), tetapi juga memindai kesamaan pola struktur kalimat. Oleh karena itu, mengganti satu atau dua kata dengan sinonim tidak lagi cukup untuk menurunkan persentase similarity. Diperlukan perombakan sintaksis total, yang secara akademis dikenal sebagai teknik parafrase mendalam.</p><p>Parafrase tingkat lanjut mengharuskan penulis untuk menyerap makna teks orisinal, menutup sumber tersebut, dan memformulasikan ulang idenya menggunakan kerangka kalimat yang sepenuhnya baru. Algoritma kami dirancang untuk melakukan tugas ini secara instan: membalik urutan klausa aktif menjadi pasif, mensubstitusi leksikon dengan terminologi akademis tingkat tinggi, namun mengamankan keutuhan data dan variabel penelitian Anda.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
     "solution": {
       "steps": [
         {
@@ -304,7 +304,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -336,7 +336,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -579,23 +579,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Materi Biologi Sel & Jaringan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Materi Biologi Sel & Jaringan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Materi Biologi Sel & Jaringan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Materi Biologi Sel & Jaringan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkumkan perbedaan sel prokariotik dan eukariotik, fungsi mitokondria, serta fungsi jaringan xilem dan floem pada tumbuhan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkumkan perbedaan sel prokariotik dan eukariotik, fungsi mitokon...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -611,23 +611,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Hukum Gerak Newton I, II, dan III)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Hukum Gerak Newton I, II, dan III)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Hukum Gerak Newton I, II, dan III)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Hukum Gerak Newton I, II, dan III)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum konsep Hukum Newton 1, 2, dan 3 lengkap dengan rumus dan contoh peristiwanya dalam kehidupan sehari-hari.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkum konsep Hukum Newton 1, 2, dan 3 lengkap dengan rumus dan co...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -643,23 +643,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Kronologi Sejarah Perang Dunia II)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Kronologi Sejarah Perang Dunia II)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Kronologi Sejarah Perang Dunia II)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Kronologi Sejarah Perang Dunia II)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkumkan kronologi sebab khusus terjadinya Perang Dunia 2, negara blok poros vs sekutu, peristiwa Pearl Harbor, hingga bom atom Hiroshima Nagasaki.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkumkan kronologi sebab khusus terjadinya Perang Dunia 2, negara...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -675,23 +675,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Siklus Akuntansi Perusahaan Jasa)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Siklus Akuntansi Perusahaan Jasa)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Siklus Akuntansi Perusahaan Jasa)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Siklus Akuntansi Perusahaan Jasa)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum tahapan siklus akuntansi perusahaan jasa dari tahap pencatatan, pengikhtisaran, sampai tahap pelaporan keuangan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkum tahapan siklus akuntansi perusahaan jasa dari tahap pencata...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -995,23 +995,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Pembuat Latar Belakang Makalah Pancasila)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Pembuat Latar Belakang Makalah Pancasila)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Pembuat Latar Belakang Makalah Pancasila)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Pembuat Latar Belakang Makalah Pancasila)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rancangan Latar Belakang Makalah bertema \"Penerapan Nilai Sila Ketiga Pancasila dalam Menangkal Polarisasi Media Sosial di Kalangan Remaja\" dengan alur piramida terbalik.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan rancangan Latar Belakang Makalah bertema \"Penerapan Nilai S...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1027,23 +1027,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Generator Rumusan Masalah Makalah Ekonomi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Generator Rumusan Masalah Makalah Ekonomi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Generator Rumusan Masalah Makalah Ekonomi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Generator Rumusan Masalah Makalah Ekonomi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 3 butir rumusan masalah dan tujuan penulisan makalah ekonomi tentang dampak digitalisasi pembayaran QRIS terhadap omzet UMKM kuliner.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan 3 butir rumusan masalah dan tujuan penulisan makalah ekonom...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1059,23 +1059,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Format Struktur Makalah Kurikulum Merdeka)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Format Struktur Makalah Kurikulum Merdeka)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Format Struktur Makalah Kurikulum Merdeka)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Format Struktur Makalah Kurikulum Merdeka)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan draf struktur makalah lengkap tema pengelolaan sampah sekolah berbasis Projek P5 Kurikulum Merdeka dari Bab 1 hingga Bab 3.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan draf struktur makalah lengkap tema pengelolaan sampah sekol...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1091,23 +1091,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Generator Kata Pengantar Makalah Kelompok)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Generator Kata Pengantar Makalah Kelompok)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Generator Kata Pengantar Makalah Kelompok)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Generator Kata Pengantar Makalah Kelompok)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks Kata Pengantar makalah tugas kelompok mata pelajaran Sosiologi SMA yang santun dengan ucapan terima kasih kepada guru pembimbing dan rekan kelompok.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan teks Kata Pengantar makalah tugas kelompok mata pelajaran S...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1123,23 +1123,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Pembuat Kesimpulan & Saran Makalah Biologi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Pembuat Kesimpulan & Saran Makalah Biologi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Pembuat Kesimpulan & Saran Makalah Biologi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Pembuat Kesimpulan & Saran Makalah Biologi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan Bab III Penutup (Kesimpulan dan Saran) untuk makalah biologi tentang pengaruh intensitas cahaya matahari terhadap laju perkecambahan biji kacang hijau.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan Bab III Penutup (Kesimpulan dan Saran) untuk makalah biolog...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1155,23 +1155,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Perpisahan Kelas 9 SMP)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Perpisahan Kelas 9 SMP)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Perpisahan Kelas 9 SMP)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Perpisahan Kelas 9 SMP)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan naskah pidato perpisahan kelulusan siswa kelas 9 SMP berdurasi 5 menit yang mengharukan dengan salam pembuka, ungkapan terima kasih guru, dan harapan masa depan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan naskah pidato perpisahan kelulusan siswa kelas 9 SMP berdur...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1187,23 +1187,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Teks Pidato Hari Guru Nasional)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Teks Pidato Hari Guru Nasional)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Teks Pidato Hari Guru Nasional)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Teks Pidato Hari Guru Nasional)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks pidato singkat bertema apresiasi perjuangan guru sebagai pahlawan tanpa tanda jasa untuk upacara Hari Guru Nasional durasi 4 menit.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan teks pidato singkat bertema apresiasi perjuangan guru sebag...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1219,23 +1219,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Kebersihan Lingkungan Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Kebersihan Lingkungan Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Kebersihan Lingkungan Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Kebersihan Lingkungan Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan naskah pidato persuasif tentang pentingnya menjaga kebersihan lingkungan sekolah dan pengurangan sampah plastik sekali pakai untuk siswa SMP/SMA.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan naskah pidato persuasif tentang pentingnya menjaga kebersih...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1251,23 +1251,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Bahaya Narkoba Remaja)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Bahaya Narkoba Remaja)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Bahaya Narkoba Remaja)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Bahaya Narkoba Remaja)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks pidato formal penyuluhan bahaya penyalahgunaan narkoba bagi pelajar remaja dengan retorika kuat dan ajakan hidup sehat.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan teks pidato formal penyuluhan bahaya penyalahgunaan narkoba...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1283,23 +1283,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Amanat Upacara Hari Senin: Kedisiplinan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Amanat Upacara Hari Senin: Kedisiplinan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Amanat Upacara Hari Senin: Kedisiplinan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Amanat Upacara Hari Senin: Kedisiplinan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan naskah amanat pembina upacara bendera hari Senin tentang membangun karakter disiplin dan integritas waktu bagi siswa sekolah menengah.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan naskah amanat pembina upacara bendera hari Senin tentang me...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1315,23 +1315,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Generator Pantun Nasihat Pendidikan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Generator Pantun Nasihat Pendidikan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Generator Pantun Nasihat Pendidikan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Generator Pantun Nasihat Pendidikan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 4 bait pantun nasihat bertema pentingnya membaca buku dan belajar mandiri dengan struktur sampiran dan isi berima a-b-a-b.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan 4 bait pantun nasihat bertema pentingnya membaca buku dan b...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1347,23 +1347,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Pembuat Puisi Terima Kasih Guru)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Pembuat Puisi Terima Kasih Guru)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Pembuat Puisi Terima Kasih Guru)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Pembuat Puisi Terima Kasih Guru)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan puisi 3 bait menyentuh hati bertema ungkapan terima kasih seorang murid kepada gurunya yang sabar mengajar dengan gaya bahasa puitis.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan puisi 3 bait menyentuh hati bertema ungkapan terima kasih s...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1379,23 +1379,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Pantun Pembuka Presentasi Tugas Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Pantun Pembuka Presentasi Tugas Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Pantun Pembuka Presentasi Tugas Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Pantun Pembuka Presentasi Tugas Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 3 pasang pantun pembuka dan penutup presentasi tugas kelompok yang lucu, santun, dan memikat perhatian teman sekelas.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan 3 pasang pantun pembuka dan penutup presentasi tugas kelomp...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1411,23 +1411,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Generator Pantun Jenaka Anak Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Generator Pantun Jenaka Anak Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Generator Pantun Jenaka Anak Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Generator Pantun Jenaka Anak Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 4 bait pantun jenaka anak sekolah tentang kehidupan lucu mengerjakan PR di pagi hari dengan rima yang pas.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan 4 bait pantun jenaka anak sekolah tentang kehidupan lucu me...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1443,23 +1443,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Pembuat Puisi Lingkungan Hidup)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Pembuat Puisi Lingkungan Hidup)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Pembuat Puisi Lingkungan Hidup)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Pembuat Puisi Lingkungan Hidup)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan puisi pendek 3 bait bertema kelestarian alam dan keprihatinan polusi udara dengan pilihan diksi metafora yang kaya.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan puisi pendek 3 bait bertema kelestarian alam dan keprihatin...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1475,23 +1475,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Proposal Usaha Makanan Ringan PKK SMK)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Proposal Usaha Makanan Ringan PKK SMK)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Proposal Usaha Makanan Ringan PKK SMK)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Proposal Usaha Makanan Ringan PKK SMK)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan draf proposal usaha makanan ringan keripik pisang cokelat aneka rasa untuk tugas PKK kelas 11 SMK lengkap dengan latar belakang, profil usaha, dan target pasar.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan draf proposal usaha makanan ringan keripik pisang cokelat a...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1507,23 +1507,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Proposal Bisnis Minuman Kekinian)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Proposal Bisnis Minuman Kekinian)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Proposal Bisnis Minuman Kekinian)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Proposal Bisnis Minuman Kekinian)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan outline proposal bisnis minuman teh susu kekinian modal awal 1 juta rupiah mencakup keunggulan produk dan strategi pemasaran media sosial.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan outline proposal bisnis minuman teh susu kekinian modal awa...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1539,23 +1539,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Generator Analisis SWOT Usaha Pelajar)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Generator Analisis SWOT Usaha Pelajar)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Generator Analisis SWOT Usaha Pelajar)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Generator Analisis SWOT Usaha Pelajar)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel analisis SWOT komprehensif untuk produk usaha sabun organik ramah lingkungan karya siswa SMA/SMK beserta strategi SO, WO, ST, dan WT.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan tabel analisis SWOT komprehensif untuk produk usaha sabun o...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1571,23 +1571,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Proposal Usaha Jasa Desain Grafis DKV)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Proposal Usaha Jasa Desain Grafis DKV)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Proposal Usaha Jasa Desain Grafis DKV)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Proposal Usaha Jasa Desain Grafis DKV)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan proposal penawaran jasa desain grafis dan branding UMKM untuk kelompok siswa jurusan Multimedia / DKV SMK lengkap dengan paket harga layanan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan proposal penawaran jasa desain grafis dan branding UMKM unt...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1603,23 +1603,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Rencana Anggaran Biaya (RAB) Usaha Kerajinan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Rencana Anggaran Biaya (RAB) Usaha Kerajinan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Rencana Anggaran Biaya (RAB) Usaha Kerajinan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Rencana Anggaran Biaya (RAB) Usaha Kerajinan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel rincian Rencana Anggaran Biaya (RAB), penentuan Harga Pokok Penjualan (HPP), dan estimasi Break Even Point (BEP) untuk usaha kerajinan tote bag lukis tangan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan tabel rincian Rencana Anggaran Biaya (RAB), penentuan Harga...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1635,23 +1635,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Kalkulator & Generator Jurnal Umum Perusahaan Jasa)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Kalkulator & Generator Jurnal Umum Perusahaan Jasa)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Kalkulator & Generator Jurnal Umum Perusahaan Jasa)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Kalkulator & Generator Jurnal Umum Perusahaan Jasa)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Pada 5 Maret 2026, Salon Jelita membeli perlengkapan salon seharga Rp3.500.000 secara tunai, dan membayar sewa ruko Rp12.000.000 untuk 1 tahun. Buatlah tabel jurnal umumnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Pada 5 Maret 2026, Salon Jelita membeli perlengkapan salon seharga ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1667,23 +1667,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Panduan Posting Jurnal ke Buku Besar Bentuk T & Skontro)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Panduan Posting Jurnal ke Buku Besar Bentuk T & Skontro)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Panduan Posting Jurnal ke Buku Besar Bentuk T & Skontro)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Panduan Posting Jurnal ke Buku Besar Bentuk T & Skontro)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Posting akun Kas, Piutang Usaha, dan Pendapatan Jasa dari transaksi salon berikut ke dalam buku besar bentuk T lengkap dengan saldo akhirnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Posting akun Kas, Piutang Usaha, dan Pendapatan Jasa dari transaksi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1699,23 +1699,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Kalkulator Neraca Saldo Setelah Penutupan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Kalkulator Neraca Saldo Setelah Penutupan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Kalkulator Neraca Saldo Setelah Penutupan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Kalkulator Neraca Saldo Setelah Penutupan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Susun neraca saldo setelah penutupan untuk Bengkel Motor Maju dengan akun: Kas Rp15.000.000, Perlengkapan Rp4.000.000, Peralatan Rp25.000.000, Utang Usaha Rp8.000.000, Modal Akhir Rp36.000.000.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Susun neraca saldo setelah penutupan untuk Bengkel Motor Maju denga...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1731,23 +1731,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Kalkulator Jurnal Penyesuaian (AJP) Beban Dibayar di Muka)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Kalkulator Jurnal Penyesuaian (AJP) Beban Dibayar di Muka)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Kalkulator Jurnal Penyesuaian (AJP) Beban Dibayar di Muka)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Kalkulator Jurnal Penyesuaian (AJP) Beban Dibayar di Muka)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Pada tanggal 1 Agustus 2025 dibayar asuransi untuk masa 1 tahun sebesar Rp24.000.000 dan dicatat sebagai harta (Asuransi Dibayar di Muka). Buat jurnal penyesuaian per 31 Desember 2025!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Pada tanggal 1 Agustus 2025 dibayar asuransi untuk masa 1 tahun seb...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1763,23 +1763,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Penyusun Laporan Laba Rugi Perusahaan Jasa (Income Statement))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Penyusun Laporan Laba Rugi Perusahaan Jasa (Income Statement))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Penyusun Laporan Laba Rugi Perusahaan Jasa (Income Statement))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Penyusun Laporan Laba Rugi Perusahaan Jasa (Income Statement))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Hitung laba bersih dan susun laporan laba rugi untuk CV Karya Mandiri: Pendapatan Jasa Rp85.000.000, Beban Gaji Rp22.000.000, Beban Sewa Rp10.000.000, Beban Listrik & Air Rp3.500.000, Beban Perlengkapan Rp4.500.000.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Hitung laba bersih dan susun laporan laba rugi untuk CV Karya Mandi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1795,23 +1795,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Generator Latar Belakang KTI SMA (Struktur Piramida Terbalik))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Generator Latar Belakang KTI SMA (Struktur Piramida Terbalik))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Generator Latar Belakang KTI SMA (Struktur Piramida Terbalik))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Generator Latar Belakang KTI SMA (Struktur Piramida Terbalik))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Pengaruh Penggunaan Media Sosial TikTok terhadap Konsentrasi Belajar dan Prestasi Akademik Siswa Kelas 11 SMA Negeri 1\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Pengaruh Penggunaan Media Sosial TikTok terhadap Konsentrasi Belaja...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1827,23 +1827,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Generator Rumusan Masalah & Tujuan Penelitian KTI)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Generator Rumusan Masalah & Tujuan Penelitian KTI)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Generator Rumusan Masalah & Tujuan Penelitian KTI)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Generator Rumusan Masalah & Tujuan Penelitian KTI)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Pemanfaatan Limbah Kulit Pisang sebagai Bahan Dasar Pembuatan Plastik Biodegradable Ramah Lingkungan\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Pemanfaatan Limbah Kulit Pisang sebagai Bahan Dasar Pembuatan Plast...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1859,23 +1859,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Penyusun Bab 3 Metodologi Penelitian Kualitatif KTI)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Penyusun Bab 3 Metodologi Penelitian Kualitatif KTI)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Penyusun Bab 3 Metodologi Penelitian Kualitatif KTI)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Penyusun Bab 3 Metodologi Penelitian Kualitatif KTI)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Analisis Efektivitas Program Bank Sampah Sekolah dalam Membangun Karakter Peduli Lingkungan Siswa SMA\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Analisis Efektivitas Program Bank Sampah Sekolah dalam Membangun Ka...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1891,23 +1891,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Format Standar Lembar Pengesahan Karya Tulis Ilmiah SMA)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Format Standar Lembar Pengesahan Karya Tulis Ilmiah SMA)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Format Standar Lembar Pengesahan Karya Tulis Ilmiah SMA)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Format Standar Lembar Pengesahan Karya Tulis Ilmiah SMA)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Karya Tulis Ilmiah: Efektivitas Penggunaan Filter Karbon Aktif dari Tempurung Kelapa dalam Menjernihkan Air Sumur Bor Sekolah\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Karya Tulis Ilmiah: Efektivitas Penggunaan Filter Karbon Aktif dari...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1923,23 +1923,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Penyusun Bab Kesimpulan dan Saran Karya Tulis Ilmiah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Penyusun Bab Kesimpulan dan Saran Karya Tulis Ilmiah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Penyusun Bab Kesimpulan dan Saran Karya Tulis Ilmiah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Penyusun Bab Kesimpulan dan Saran Karya Tulis Ilmiah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Penelitian tentang Pengaruh Konsumsi Kafein terhadap Pola Tidur dan Skor Ujian Siswa Menjelang Ujian Akhir Semester\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Penelitian tentang Pengaruh Konsumsi Kafein terhadap Pola Tidur dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1955,23 +1955,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Generator Outline Presentasi Tugas Kelompok SMA)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Generator Outline Presentasi Tugas Kelompok SMA)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Generator Outline Presentasi Tugas Kelompok SMA)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Generator Outline Presentasi Tugas Kelompok SMA)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Dampak Pemanasan Global terhadap Ekosistem Terumbu Karang di Wilayah Perairan Indonesia\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Dampak Pemanasan Global terhadap Ekosistem Terumbu Karang di Wilaya...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -1987,23 +1987,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Penyusun Outline Slide Sidang Laporan PKL SMK)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Penyusun Outline Slide Sidang Laporan PKL SMK)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Penyusun Outline Slide Sidang Laporan PKL SMK)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Penyusun Outline Slide Sidang Laporan PKL SMK)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Laporan Praktik Kerja Lapangan Jurusan Rekayasa Perangkat Lunak di PT Cipta Solusi Digital: Pembuatan Modul Rest API dengan Node.js\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Laporan Praktik Kerja Lapangan Jurusan Rekayasa Perangkat Lunak di ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2019,23 +2019,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Generator Pitch Deck Proposal Usaha & Bisnis Siswa (10 Slide))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Generator Pitch Deck Proposal Usaha & Bisnis Siswa (10 Slide))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Generator Pitch Deck Proposal Usaha & Bisnis Siswa (10 Slide))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Generator Pitch Deck Proposal Usaha & Bisnis Siswa (10 Slide))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Bisnis Rintisan Keripik Jamur Tiram 'Crispy Mushroom' Aneka Rasa untuk Projek Penguatan Profil Pelajar Pancasila (P5)\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Bisnis Rintisan Keripik Jamur Tiram 'Crispy Mushroom' Aneka Rasa un...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2051,23 +2051,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Penyusun Slide Sidang Karya Tulis Ilmiah (KTI) 8-12 Slide)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Penyusun Slide Sidang Karya Tulis Ilmiah (KTI) 8-12 Slide)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Penyusun Slide Sidang Karya Tulis Ilmiah (KTI) 8-12 Slide)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Penyusun Slide Sidang Karya Tulis Ilmiah (KTI) 8-12 Slide)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Uji Daya Hambat Ekstrak Daun Sirih Hijau terhadap Pertumbuhan Bakteri Staphylococcus Aureus pada Luka Kulit\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Uji Daya Hambat Ekstrak Daun Sirih Hijau terhadap Pertumbuhan Bakte...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2083,23 +2083,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Generator Outline Slide Presentasi Sejarah Indonesia)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Generator Outline Slide Presentasi Sejarah Indonesia)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Generator Outline Slide Presentasi Sejarah Indonesia)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Generator Outline Slide Presentasi Sejarah Indonesia)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Kronologi Peristiwa Rengasdengklok dan Detik-detik Proklamasi Kemerdekaan Indonesia 17 Agustus 1945\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Kronologi Peristiwa Rengasdengklok dan Detik-detik Proklamasi Kemer...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2115,23 +2115,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Analisis Hukum Nun Mati dan Tanwin Beserta Contoh Ayat)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Analisis Hukum Nun Mati dan Tanwin Beserta Contoh Ayat)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Analisis Hukum Nun Mati dan Tanwin Beserta Contoh Ayat)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Analisis Hukum Nun Mati dan Tanwin Beserta Contoh Ayat)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"مِنْ خَوْفٍ - أَنْعَمْتَ - مَنْ يَقُولُ - مِنْ مَسَدٍ - مِنْ بَعْدِ - أَنْفُسَهُمْ\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"مِنْ خَوْفٍ - أَنْعَمْتَ - مَنْ يَقُولُ - مِنْ مَسَدٍ - مِنْ بَعْدِ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2147,23 +2147,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Pembeda Hukum Idgham Bighunnah dan Bilaghunnah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Pembeda Hukum Idgham Bighunnah dan Bilaghunnah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Pembeda Hukum Idgham Bighunnah dan Bilaghunnah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Pembeda Hukum Idgham Bighunnah dan Bilaghunnah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"مَنْ يَعْمَلْ - مِنْ وَرَائِهِمْ - مِنْ رَبِّهِمْ - هُدًى لِلْمُتَّقِينَ\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"مَنْ يَعْمَلْ - مِنْ وَرَائِهِمْ - مِنْ رَبِّهِمْ - هُدًى لِلْمُتَّ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2179,23 +2179,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Panduan Hukum Bacaan Ikhfa Haqiqi (15 Huruf Hijaiyah))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Panduan Hukum Bacaan Ikhfa Haqiqi (15 Huruf Hijaiyah))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Panduan Hukum Bacaan Ikhfa Haqiqi (15 Huruf Hijaiyah))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Panduan Hukum Bacaan Ikhfa Haqiqi (15 Huruf Hijaiyah))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"مِنْ دُونِ - كُنْتُمْ - مَنْ ثَقُلَتْ - فَانْصَبْ - عَنْ طَبَقٍ\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"مِنْ دُونِ - كُنْتُمْ - مَنْ ثَقُلَتْ - فَانْصَبْ - عَنْ طَبَقٍ\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2211,23 +2211,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Analisis Hukum Mad Thabi'i (Mad Asli) dan Mad Far'i)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Analisis Hukum Mad Thabi'i (Mad Asli) dan Mad Far'i)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Analisis Hukum Mad Thabi'i (Mad Asli) dan Mad Far'i)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Analisis Hukum Mad Thabi'i (Mad Asli) dan Mad Far'i)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"قَالَ - يَقُولُ - قِيلَ - جَاءَ - السَّمَاءِ - يَا أَيُّهَا\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"قَالَ - يَقُولُ - قِيلَ - جَاءَ - السَّمَاءِ - يَا أَيُّهَا\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2243,23 +2243,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Pembeda Hukum Alif Lam Syamsiyah dan Alif Lam Qamariyah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Pembeda Hukum Alif Lam Syamsiyah dan Alif Lam Qamariyah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Pembeda Hukum Alif Lam Syamsiyah dan Alif Lam Qamariyah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Pembeda Hukum Alif Lam Syamsiyah dan Alif Lam Qamariyah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"الشَّمْسُ - النَّاسُ - الرَّحْمَنُ - الْقَمَرُ - الْحَمْدُ - الْكِتَابُ\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"الشَّمْسُ - النَّاسُ - الرَّحْمَنُ - الْقَمَرُ - الْحَمْدُ - الْكِت...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2275,23 +2275,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kalkulator Tashrif Fi'il Madhi, Mudhari, dan Amr)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kalkulator Tashrif Fi'il Madhi, Mudhari, dan Amr)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kalkulator Tashrif Fi'il Madhi, Mudhari, dan Amr)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kalkulator Tashrif Fi'il Madhi, Mudhari, dan Amr)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"كَتَبَ - يَكْتُبُ - اُكْتُبْ (Perubahan bentuk kata kerja menulis untuk 14 dhomir)\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"كَتَبَ - يَكْتُبُ - اُكْتُبْ (Perubahan bentuk kata kerja menulis u...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2307,23 +2307,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Pembeda Wazan Isim Fa'il (Pelaku) dan Isim Maf'ul (Objek))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Pembeda Wazan Isim Fa'il (Pelaku) dan Isim Maf'ul (Objek))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Pembeda Wazan Isim Fa'il (Pelaku) dan Isim Maf'ul (Objek))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Pembeda Wazan Isim Fa'il (Pelaku) dan Isim Maf'ul (Objek))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"نَصَرَ -> نَاصِرٌ (penolong) dan مَنْصُورٌ (yang ditolong). Jelaskan kaidah wazan tsulatsi mujarrad!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"نَصَرَ -> نَاصِرٌ (penolong) dan مَنْصُورٌ (yang ditolong). Jelaska...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2339,23 +2339,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Tabel 4 Macam Tanda I'rab (Rafa, Nashab, Khafadh/Jer, Jazm))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Tabel 4 Macam Tanda I'rab (Rafa, Nashab, Khafadh/Jer, Jazm))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Tabel 4 Macam Tanda I'rab (Rafa, Nashab, Khafadh/Jer, Jazm))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Tabel 4 Macam Tanda I'rab (Rafa, Nashab, Khafadh/Jer, Jazm))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"جَاءَ زَيْدٌ - رَأَيْتُ زَيْدًا - مَرَرْتُ بِزَيْدٍ. Tentukan kedudukan i'rab dan harakatnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"جَاءَ زَيْدٌ - رَأَيْتُ زَيْدًا - مَرَرْتُ بِزَيْدٍ. Tentukan kedud...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2371,23 +2371,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Bedah Kaidah Mubtada dan Khabar (Jumlah Ismiyyah))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Bedah Kaidah Mubtada dan Khabar (Jumlah Ismiyyah))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Bedah Kaidah Mubtada dan Khabar (Jumlah Ismiyyah))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Bedah Kaidah Mubtada dan Khabar (Jumlah Ismiyyah))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"الْعِلْمُ نُورٌ - الطَّالِبُ مُجْتَهِدٌ. Tentukan mana mubtada', mana khabar, dan tanda i'rab keduanya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"الْعِلْمُ نُورٌ - الطَّالِبُ مُجْتَهِدٌ. Tentukan mana mubtada', ma...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2403,23 +2403,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Analisis 14 Isim Dhomir (Kata Ganti) dalam Kaidah Nahwu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Analisis 14 Isim Dhomir (Kata Ganti) dalam Kaidah Nahwu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Analisis 14 Isim Dhomir (Kata Ganti) dalam Kaidah Nahwu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Analisis 14 Isim Dhomir (Kata Ganti) dalam Kaidah Nahwu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"هُوَ هُمَا هُمْ - هِيَ هُمَا هُنَّ - أَنْتَ أَنْتُمَا أَنْتُمْ - أَنْتِ أَنْتُمَا أَنْتُنَّ - أَنَا نَحْنُ\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"هُوَ هُمَا هُمْ - هِيَ هُمَا هُنَّ - أَنْتَ أَنْتُمَا أَنْتُمْ - أَ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2435,23 +2435,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Persahabatan Sejati di Sekolah SMP dan Strukturnya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Persahabatan Sejati di Sekolah SMP dan Strukturnya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Persahabatan Sejati di Sekolah SMP dan Strukturnya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Persahabatan Sejati di Sekolah SMP dan Strukturnya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan cerpen persahabatan dua sahabat bernama Dimas dan Rizky di SMP Negeri 2. Konflik terjadi saat ulangan harian matematika di mana salah satu tergoda berbuat curang, namun disadarkan oleh sahabatnya demi menjaga integritas pertemanan. Panjang sekitar 800 kata dengan gaya bahasa orang pertama (Aku).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buatkan cerpen persahabatan dua sahabat bernama Dimas dan Rizky di ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2467,23 +2467,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Singkat Tema Kebersihan dan Lingkungan Hidup Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Singkat Tema Kebersihan dan Lingkungan Hidup Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Singkat Tema Kebersihan dan Lingkungan Hidup Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Singkat Tema Kebersihan dan Lingkungan Hidup Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buat cerpen singkat tema lingkungan sekolah berfokus pada gerakan mengurangi botol plastik sekali pakai di kantin. Tokoh utama bernama Naura, siswi anggota ekstrakurikuler Adiwiyata yang menginisiasi program sedekah sampah botol. Alur runtut orientasi, komplikasi, dan resolusi.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buat cerpen singkat tema lingkungan sekolah berfokus pada gerakan m...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2499,23 +2499,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Teks Cerpen Pengalaman Liburan Sekolah di Rumah Nenek)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Teks Cerpen Pengalaman Liburan Sekolah di Rumah Nenek)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Teks Cerpen Pengalaman Liburan Sekolah di Rumah Nenek)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Teks Cerpen Pengalaman Liburan Sekolah di Rumah Nenek)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tuliskan cerpen pengalaman liburan semester sekolah ke rumah nenek di lereng Gunung Slamet Banyumas. Kisahkan pengalaman menyusuri pematang sawah, belajar memasak getuk goreng, dan melepaskan ketergantungan gawai selama dua pekan. Gaya bahasa hangat sudut pandang Aku.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Tuliskan cerpen pengalaman liburan semester sekolah ke rumah nenek ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2531,23 +2531,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Fabel Hewan Singkat dengan Pesan Moral Kebaikan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Fabel Hewan Singkat dengan Pesan Moral Kebaikan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Fabel Hewan Singkat dengan Pesan Moral Kebaikan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Fabel Hewan Singkat dengan Pesan Moral Kebaikan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan cerita fabel hewan singkat antara Kancil yang cerdik namun rendah hati dengan Burung Bangau yang kesulitan mencari makan saat musim kemarau di hutan Kalimantan. Panjang 500-600 kata, bahasa mudah dipahami siswa, sertakan 3 poin pesan moral di akhir cerita.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buatkan cerita fabel hewan singkat antara Kancil yang cerdik namun ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2563,23 +2563,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Tema Pendidikan: Semangat Belajar Meraih Cita-Cita)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Tema Pendidikan: Semangat Belajar Meraih Cita-Cita)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Tema Pendidikan: Semangat Belajar Meraih Cita-Cita)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Tema Pendidikan: Semangat Belajar Meraih Cita-Cita)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan cerpen inspiratif tema perjuangan pendidikan seorang anak penjual koran bernama Fajar yang berhasil lolos seleksi Olimpiade Sains Nasional (OSN) bidang Fisika. Gambarkan perjuangannya belajar di bawah lampu jalanan dan bimbingan sabar guru wali kelasnya. Panjang 900 kata.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buatkan cerpen inspiratif tema perjuangan pendidikan seorang anak p...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2595,23 +2595,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Analytical Exposition Essay About Climate Change and Global Warming)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Analytical Exposition Essay About Climate Change and Global Warming)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Analytical Exposition Essay About Climate Change and Global Warming)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Analytical Exposition Essay About Climate Change and Global Warming)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a 5-paragraph analytical exposition essay discussing why immediate action against climate change is urgently required worldwide. Include thesis statement, 3 topic sentences with supporting environmental evidence (rising sea levels, extreme heatwaves, biodiversity loss), and a restated conclusion.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write a 5-paragraph analytical exposition essay discussing why imme...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2627,23 +2627,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Argumentative Essay: The Impact of Social Media on Teen Mental Health)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Argumentative Essay: The Impact of Social Media on Teen Mental Health)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Argumentative Essay: The Impact of Social Media on Teen Mental Health)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Argumentative Essay: The Impact of Social Media on Teen Mental Health)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Compose a comprehensive argumentative essay evaluating whether social media does more harm than good to adolescent mental health. Discuss digital addiction, cyberbullying, peer pressure versus educational connectivity. Include a counter-argument and strong refutation paragraph.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Compose a comprehensive argumentative essay evaluating whether soci...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2659,23 +2659,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Hortatory Exposition Text: Why Students Should Adopt a Healthy Lifestyle)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Hortatory Exposition Text: Why Students Should Adopt a Healthy Lifestyle)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Hortatory Exposition Text: Why Students Should Adopt a Healthy Lifestyle)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Hortatory Exposition Text: Why Students Should Adopt a Healthy Lifestyle)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a hortatory exposition text persuading high school students to maintain a balanced lifestyle by eating nutritious food and sleeping at least 8 hours daily. Structure: Thesis, Arguments, and Recommendation with modal verbs like 'should', 'must', and 'ought to'.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write a hortatory exposition text persuading high school students t...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2691,23 +2691,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Descriptive Essay About Famous Indonesian Tourism Destinations)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Descriptive Essay About Famous Indonesian Tourism Destinations)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Descriptive Essay About Famous Indonesian Tourism Destinations)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Descriptive Essay About Famous Indonesian Tourism Destinations)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a descriptive text about Borobudur Temple in Magelang, Central Java. Outline its historical Buddhist architecture, stone relief carvings, stupa arrangements, and breathtaking sunrise panorama. Structure: Identification and Detailed Description.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write a descriptive text about Borobudur Temple in Magelang, Centra...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2723,23 +2723,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Personal Narrative Essay: An Unforgettable Experience in Childhood)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Personal Narrative Essay: An Unforgettable Experience in Childhood)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Personal Narrative Essay: An Unforgettable Experience in Childhood)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Personal Narrative Essay: An Unforgettable Experience in Childhood)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a narrative essay about an unforgettable childhood experience of learning to ride a bicycle with my father in a small village. Capture the initial fear, the physical scrape on the knee, the perseverance, and the final exhilaration of balance. Use simple past and past continuous tenses.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write a narrative essay about an unforgettable childhood experience...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2755,23 +2755,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Cara Cek dan Koreksi Kesalahan Subject-Verb Agreement dalam Esai)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Cara Cek dan Koreksi Kesalahan Subject-Verb Agreement dalam Esai)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Cara Cek dan Koreksi Kesalahan Subject-Verb Agreement dalam Esai)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Cara Cek dan Koreksi Kesalahan Subject-Verb Agreement dalam Esai)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Analisis dan koreksi kalimat berikut: 'The list of new books in the library are very interesting, and neither of the students have submitted their assignment.' Jelaskan kaidah subject-verb agreement yang berlaku!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Analisis dan koreksi kalimat berikut: 'The list of new books in the...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2787,23 +2787,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Korektor Kalimat Passive Voice Otomatis untuk Semua Rumus Tenses)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Korektor Kalimat Passive Voice Otomatis untuk Semua Rumus Tenses)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Korektor Kalimat Passive Voice Otomatis untuk Semua Rumus Tenses)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Korektor Kalimat Passive Voice Otomatis untuk Semua Rumus Tenses)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Ubahlah kalimat aktif berikut ke dalam bentuk passive voice: (1) 'The committee has approved the school budget', (2) 'Scientists were developing a new vaccine'. Jelaskan rumus perubahan to be dan kata kerja past participle (V3)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Ubahlah kalimat aktif berikut ke dalam bentuk passive voice: (1) 'T...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2819,23 +2819,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Panduan Penggunaan Preposisi In, On, dan At yang Tepat dalam Kalimat)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Panduan Penggunaan Preposisi In, On, dan At yang Tepat dalam Kalimat)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Panduan Penggunaan Preposisi In, On, dan At yang Tepat dalam Kalimat)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Panduan Penggunaan Preposisi In, On, dan At yang Tepat dalam Kalimat)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Periksa kalimat berikut dan berikan koreksi penggunaan in, on, at: 'The final exam will be held in Monday morning at July, and the meeting is at the second floor on Jakarta.' Jelaskan kaidah piramida waktu dan lokasi!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Periksa kalimat berikut dan berikan koreksi penggunaan in, on, at: ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2851,23 +2851,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Cara Memperbaiki Kalimat Run-On Sentence dan Comma Splice Bahasa Inggris)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Cara Memperbaiki Kalimat Run-On Sentence dan Comma Splice Bahasa Inggris)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Cara Memperbaiki Kalimat Run-On Sentence dan Comma Splice Bahasa Inggris)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Cara Memperbaiki Kalimat Run-On Sentence dan Comma Splice Bahasa Inggris)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Koreksi kesalahan comma splice dan run-on pada kalimat ini: 'The internet provides vast educational resources students often get distracted by social media feeds however they must learn self-discipline.' Berikan alternatif perbaikan dengan semicolon dan konjungsi!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Koreksi kesalahan comma splice dan run-on pada kalimat ini: 'The in...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2883,23 +2883,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Pengecekan Kesalahan Past Tense pada Teks Recount dan Naratif)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Pengecekan Kesalahan Past Tense pada Teks Recount dan Naratif)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Pengecekan Kesalahan Past Tense pada Teks Recount dan Naratif)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Pengecekan Kesalahan Past Tense pada Teks Recount dan Naratif)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Koreksi kesalahan grammar pada recount text berikut: 'Last week, my family go to Pangandaran beach. We leave our house at 6 AM. The weather is sunny, and my brother catches a small crab near the shoreline.' Jelaskan perubahan verb 1 ke verb 2!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Koreksi kesalahan grammar pada recount text berikut: 'Last week, my...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2915,23 +2915,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Terjemah dan Penjelasan Kitab Fathul Qorib Bab Thaharah (Bersuci))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Terjemah dan Penjelasan Kitab Fathul Qorib Bab Thaharah (Bersuci))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Terjemah dan Penjelasan Kitab Fathul Qorib Bab Thaharah (Bersuci))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Terjemah dan Penjelasan Kitab Fathul Qorib Bab Thaharah (Bersuci))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan dan jelaskan teks matan Fathul Qorib berikut: 'كِتَابُ أَحْكَامِ الطَّهَارَةِ. الْمِيَاهُ الَّتِي يَجُوزُ التَّطْهِيرُ بِهَا سَبْعُ مِيَاهٍ...'. Rincikan 7 macam air suci mensucikan dan 4 pembagian hukum air!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Terjemahkan dan jelaskan teks matan Fathul Qorib berikut: 'كِتَابُ ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2947,23 +2947,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Teks dan Makna Kitab Safinatun Najah Fasal Rukun Islam dan Rukun Iman)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Teks dan Makna Kitab Safinatun Najah Fasal Rukun Islam dan Rukun Iman)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Teks dan Makna Kitab Safinatun Najah Fasal Rukun Islam dan Rukun Iman)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Teks dan Makna Kitab Safinatun Najah Fasal Rukun Islam dan Rukun Iman)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks Arab berharakat, terjemahan, dan syarah fasal pertama Kitab Safinatun Najah: 'فَصْلٌ: أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ...'. Jelaskan rincian kelima rukun dan kaitan amaliahnya bagi seorang muslim!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Tampilkan teks Arab berharakat, terjemahan, dan syarah fasal pertam...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -2979,23 +2979,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Makna Gandul Pegon Kitab Al-Jurumiyah Bab Kalam dan Tanda Isim)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Makna Gandul Pegon Kitab Al-Jurumiyah Bab Kalam dan Tanda Isim)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Makna Gandul Pegon Kitab Al-Jurumiyah Bab Kalam dan Tanda Isim)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Makna Gandul Pegon Kitab Al-Jurumiyah Bab Kalam dan Tanda Isim)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan matan Al-Jurumiyah bab kalam: 'الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ'. Berikan terjemahan makna gandul pegon Jawa (utawi, iku), arti bahasa Indonesia, dan 4 tanda isim (tanwin, alif lam, khofadh, huruf jer)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Jelaskan matan Al-Jurumiyah bab kalam: 'الْكَلَامُ هُوَ اللَّفْظُ ا...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3011,23 +3011,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Rangkuman Kitab Ta'lim Muta'allim: Fasal Adab dan Niat Mencari Ilmu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Rangkuman Kitab Ta'lim Muta'allim: Fasal Adab dan Niat Mencari Ilmu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Rangkuman Kitab Ta'lim Muta'allim: Fasal Adab dan Niat Mencari Ilmu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Rangkuman Kitab Ta'lim Muta'allim: Fasal Adab dan Niat Mencari Ilmu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum dan syarah fasal kedua Kitab Ta'lim Muta'allim tentang niat dalam mencari ilmu: 'فَصْلٌ فِي النِّيَّةِ فِي حَالِ التَّعَلُّمِ'. Jelaskan niat yang benar menurut Syaikh Az-Zarnuji dan adab menghormati kitab dan guru!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Rangkum dan syarah fasal kedua Kitab Ta'lim Muta'allim tentang niat...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3043,23 +3043,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Terjemahan Kitab Bidayatul Hidayah Imam Al-Ghazali: Adab Bangun dan Tidur)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Terjemahan Kitab Bidayatul Hidayah Imam Al-Ghazali: Adab Bangun dan Tidur)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Terjemahan Kitab Bidayatul Hidayah Imam Al-Ghazali: Adab Bangun dan Tidur)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Terjemahan Kitab Bidayatul Hidayah Imam Al-Ghazali: Adab Bangun dan Tidur)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan dan jelaskan adab sebelum tidur dan bangun tidur dari Kitab Bidayatul Hidayah karya Imam Al-Ghazali. Masukkan doa-doa ma'tsur dan anjuran posisi tidur menghadap kiblat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Terjemahkan dan jelaskan adab sebelum tidur dan bangun tidur dari K...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3075,23 +3075,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks dan Makna Nadhom Alfiyah Ibnu Malik Bait 1-10 Lengkap I'rab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks dan Makna Nadhom Alfiyah Ibnu Malik Bait 1-10 Lengkap I'rab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks dan Makna Nadhom Alfiyah Ibnu Malik Bait 1-10 Lengkap I'rab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks dan Makna Nadhom Alfiyah Ibnu Malik Bait 1-10 Lengkap I'rab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks Arab berharakat bait 1 sampai 10 Nadhom Alfiyah Ibnu Malik (dimulai dari 'قَالَ مُحَمَّدٌ هُوَ ابْنُ مَالِكِ'). Berikan terjemahan bahasa Indonesia per bait dan analisis bahar rajaz-nya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan teks Arab berharakat bait 1 sampai 10 Nadhom Alfiyah Ibnu...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3107,23 +3107,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks Nadhom Aqidatul Awam Lengkap 57 Bait dengan Terjemahan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks Nadhom Aqidatul Awam Lengkap 57 Bait dengan Terjemahan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks Nadhom Aqidatul Awam Lengkap 57 Bait dengan Terjemahan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks Nadhom Aqidatul Awam Lengkap 57 Bait dengan Terjemahan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait 1 sampai 15 Nadhom Aqidatul Awam: 'أَبْدَأُ بِاسْمِ اللهِ وَالرَّحْمَنِ...'. Berikan harakat lengkap, terjemahan bahasa Indonesia, dan penjelasan sifat 20 yang terkandung di dalamnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait 1 sampai 15 Nadhom Aqidatul Awam: 'أَبْدَأُ بِاسْمِ ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3139,23 +3139,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Bait Nadhom Imrithi Bab Al-Kalam dan Pengantar Tanda I'rab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Bait Nadhom Imrithi Bab Al-Kalam dan Pengantar Tanda I'rab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Bait Nadhom Imrithi Bab Al-Kalam dan Pengantar Tanda I'rab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Bait Nadhom Imrithi Bab Al-Kalam dan Pengantar Tanda I'rab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait Nadhom Imrithi bab Kalam: 'كَلَامُهُمْ لَفْظٌ مُفِيدٌ مُسْنَدُ...'. Jelaskan perbedaan redaksi antara matan Jurumiyah dan nazham Imrithi beserta makna gramatikalnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait Nadhom Imrithi bab Kalam: 'كَلَامُهُمْ لَفْظٌ مُفِيد...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3171,23 +3171,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Panduan Hafalan Tashrif Istilahi 6 Bab Fi'il Tsulatsi Mujarrad)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Panduan Hafalan Tashrif Istilahi 6 Bab Fi'il Tsulatsi Mujarrad)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Panduan Hafalan Tashrif Istilahi 6 Bab Fi'il Tsulatsi Mujarrad)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Panduan Hafalan Tashrif Istilahi 6 Bab Fi'il Tsulatsi Mujarrad)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel hafalan tashrif istilahi bab 1 (فَعَلَ يَفْعُلُ - نَصَرَ يَنْصُرُ) dan bab 2 (فَعَلَ يَفْعِلُ - ضَرَبَ يَضْرِبُ) lengkap dengan masdar, isim fail, isim maf'ul, fi'il amr, nahyi, zaman, makan, dan alat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Sajikan tabel hafalan tashrif istilahi bab 1 (فَعَلَ يَفْعُلُ - نَص...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3203,23 +3203,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks Nadhom Hidayatus Shibyan: Kaidah Tajwid Praktis 40 Bait)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks Nadhom Hidayatus Shibyan: Kaidah Tajwid Praktis 40 Bait)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks Nadhom Hidayatus Shibyan: Kaidah Tajwid Praktis 40 Bait)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks Nadhom Hidayatus Shibyan: Kaidah Tajwid Praktis 40 Bait)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait Nadhom Hidayatus Shibyan tentang hukum nun sukun dan tanwin: 'أَحْكَامُ تَنْوِينٍ وَنُونٍ تَسْكُنُ...'. Berikan terjemahan per bait dan contoh ayat Al-Qur'an untuk izhar, idgham, iqlab, dan ikhfa!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait Nadhom Hidayatus Shibyan tentang hukum nun sukun dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3235,23 +3235,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Rangkuman Fiqih Zakat Fitrah dan Zakat Mal: Ketentuan, Nisab, dan Mustahik)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Rangkuman Fiqih Zakat Fitrah dan Zakat Mal: Ketentuan, Nisab, dan Mustahik)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Rangkuman Fiqih Zakat Fitrah dan Zakat Mal: Ketentuan, Nisab, dan Mustahik)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Rangkuman Fiqih Zakat Fitrah dan Zakat Mal: Ketentuan, Nisab, dan Mustahik)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rangkuman lengkap materi PAI kelas 8 bab Zakat Fitrah dan Zakat Mal. Rincikan: pengertian, dasar hukum Surat At-Taubah ayat 60 dan 103, nisab dan haul zakat mal, kadar 2.5%, serta 8 golongan penerima (asnaf) zakat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Buatkan rangkuman lengkap materi PAI kelas 8 bab Zakat Fitrah dan Z...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3267,23 +3267,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Rukun dan Wajib Haji serta Umrah: Tata Cara dan Perbedaan Lengkap)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Rukun dan Wajib Haji serta Umrah: Tata Cara dan Perbedaan Lengkap)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Rukun dan Wajib Haji serta Umrah: Tata Cara dan Perbedaan Lengkap)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Rukun dan Wajib Haji serta Umrah: Tata Cara dan Perbedaan Lengkap)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi PAI bab Haji dan Umrah kelas 9: (1) Pengertian haji dan umrah, (2) Tabel perbedaan rukun dan wajib haji, (3) Urutan rukun haji (ihram, wukuf di Arafah, thawaf ifadhah, sa'i, tahallul, tertib), (4) Konsekuensi jika meninggalkan rukun vs wajib haji.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Jelaskan materi PAI bab Haji dan Umrah kelas 9: (1) Pengertian haji...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3299,23 +3299,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Sejarah Peradaban Islam Masa Khulafaur Rasyidin: Biografi dan Kebijakan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Sejarah Peradaban Islam Masa Khulafaur Rasyidin: Biografi dan Kebijakan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Sejarah Peradaban Islam Masa Khulafaur Rasyidin: Biografi dan Kebijakan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Sejarah Peradaban Islam Masa Khulafaur Rasyidin: Biografi dan Kebijakan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rangkuman materi SKI/PAI tentang Sejarah 4 Khulafaur Rasyidin: (1) Khalifah Abu Bakar Ash-Shiddiq (pemberantasan nabi palsu dan inisiasi kodifikasi mushaf), (2) Umar bin Khattab (perluasan wilayah dan penetapan kalender Hijriah), (3) Utsman bin Affan (standarisasi Mushaf Usmani), (4) Ali bin Abi Thalib (penertiban administrasi negara).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Buatkan rangkuman materi SKI/PAI tentang Sejarah 4 Khulafaur Rasyid...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3331,23 +3331,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: 20 Sifat Wajib, 20 Sifat Mustahil, dan 1 Sifat Ja'iz bagi Allah SWT)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: 20 Sifat Wajib, 20 Sifat Mustahil, dan 1 Sifat Ja'iz bagi Allah SWT)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: 20 Sifat Wajib, 20 Sifat Mustahil, dan 1 Sifat Ja'iz bagi Allah SWT)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: 20 Sifat Wajib, 20 Sifat Mustahil, dan 1 Sifat Ja'iz bagi Allah SWT)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel 20 sifat wajib dan mustahil bagi Allah SWT lengkap dengan: artinya, pembagian 4 kategori (Nafsiyah, Salbiyah, Ma'ani, Ma'nawiyah), dan contoh dalil naqli Al-Qur'an untuk tugas PAI bab Akidah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Buatkan tabel 20 sifat wajib dan mustahil bagi Allah SWT lengkap de...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3363,23 +3363,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Rangkuman Materi Fiqih Munakahat: Rukun, Syarat Sah, dan Hukum Pernikahan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Rangkuman Materi Fiqih Munakahat: Rukun, Syarat Sah, dan Hukum Pernikahan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Rangkuman Materi Fiqih Munakahat: Rukun, Syarat Sah, dan Hukum Pernikahan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Rangkuman Materi Fiqih Munakahat: Rukun, Syarat Sah, dan Hukum Pernikahan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum materi PAI kelas 12 bab Fiqih Munakahat: (1) Pengertian dan dalil Surat Ar-Rum ayat 21, (2) 5 variasi hukum pernikahan sesuai kondisi calon mempelai, (3) 5 rukun nikah yang sah, (4) Macam-macam talak dan masa iddah wanita.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Rangkum materi PAI kelas 12 bab Fiqih Munakahat: (1) Pengertian dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3395,23 +3395,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Penjelasan Hadits Arba'in ke-1: Innamal A'malu Binniyat dan Ikhlas)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Penjelasan Hadits Arba'in ke-1: Innamal A'malu Binniyat dan Ikhlas)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Penjelasan Hadits Arba'in ke-1: Innamal A'malu Binniyat dan Ikhlas)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Penjelasan Hadits Arba'in ke-1: Innamal A'malu Binniyat dan Ikhlas)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks Arab berharakat, terjemahan resmi, dan syarah Hadits Pertama Arbain Nawawi: 'إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ...'. Jelaskan asbabun wurud kisah seorang pria yang berhijrah demi menikahi wanita (Muhajir Ummi Qais) dan kaidah fiqih tentang kedudukan niat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Tampilkan teks Arab berharakat, terjemahan resmi, dan syarah Hadits...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3427,23 +3427,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Hadits Menuntut Ilmu Itu Wajib bagi Setiap Muslim: Teks Arab dan Maknanya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Hadits Menuntut Ilmu Itu Wajib bagi Setiap Muslim: Teks Arab dan Maknanya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Hadits Menuntut Ilmu Itu Wajib bagi Setiap Muslim: Teks Arab dan Maknanya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Hadits Menuntut Ilmu Itu Wajib bagi Setiap Muslim: Teks Arab dan Maknanya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan hadits kewajiban menuntut ilmu: 'طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ'. Tampilkan teks Arab berharakat, rawi hadits, derajat keshahihan, serta penjelasan ulama tentang ilmu mana yang berstatus fardhu 'ain dan fardhu kifayah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Jelaskan hadits kewajiban menuntut ilmu: 'طَلَبُ الْعِلْمِ فَرِيضَة...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3459,23 +3459,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Kumpulan Hadits Birrul Walidain: Keutamaan Berbakti kepada Ibu dan Ayah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Kumpulan Hadits Birrul Walidain: Keutamaan Berbakti kepada Ibu dan Ayah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Kumpulan Hadits Birrul Walidain: Keutamaan Berbakti kepada Ibu dan Ayah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Kumpulan Hadits Birrul Walidain: Keutamaan Berbakti kepada Ibu dan Ayah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Kumpulkan hadits shahih tentang berbakti kepada orang tua (Birrul Walidain): (1) Hadits Abu Hurairah 'Man ahaqqun nasi bihusni shahabati? Qala: Ummuka 3x tsumma abuka', (2) Hadits 'Ridhallahi fi ridhal walidain'. Lengkapi dengan teks Arab, arti, dan syarah hikmahnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Kumpulkan hadits shahih tentang berbakti kepada orang tua (Birrul W...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3491,23 +3491,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Penjelasan Hadits La Taghdhob Walakal Jannah: Manajemen Emosi Islam)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Penjelasan Hadits La Taghdhob Walakal Jannah: Manajemen Emosi Islam)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Penjelasan Hadits La Taghdhob Walakal Jannah: Manajemen Emosi Islam)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Penjelasan Hadits La Taghdhob Walakal Jannah: Manajemen Emosi Islam)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan hadits Shahih Bukhari tentang larangan marah: 'عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ أَنَّ رَجُلًا قَالَ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَوْصِنِي، قَالَ: لَا تَغْضَبْ...'. Uraikan makna larangan tersebut dan langkah praktis profetik saat emosi muncul!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Jelaskan hadits Shahih Bukhari tentang larangan marah: 'عَنْ أَبِي ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3523,23 +3523,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Hadits Berkata Baik atau Diam: Adab Menjaga Lisan dan Etika Bermedia Sosial)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Hadits Berkata Baik atau Diam: Adab Menjaga Lisan dan Etika Bermedia Sosial)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Hadits Berkata Baik atau Diam: Adab Menjaga Lisan dan Etika Bermedia Sosial)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Hadits Berkata Baik atau Diam: Adab Menjaga Lisan dan Etika Bermedia Sosial)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Uraikan hadits riwayat Bukhari dan Muslim: 'مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ...'. Jelaskan kaitan antara keimanan dengan etika berkomunikasi, adab berbicara sopan, dan relevansinya dalam menghindari hoaks di internet!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Uraikan hadits riwayat Bukhari dan Muslim: 'مَنْ كَانَ يُؤْمِنُ بِا...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3555,23 +3555,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-'Alaq Ayat 1-5: Perintah Iqra dan Fondasi Literasi Islam)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-'Alaq Ayat 1-5: Perintah Iqra dan Fondasi Literasi Islam)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-'Alaq Ayat 1-5: Perintah Iqra dan Fondasi Literasi Islam)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-'Alaq Ayat 1-5: Perintah Iqra dan Fondasi Literasi Islam)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks Arab berharakat, terjemahan resmi Kemenag, dan tafsir tuntas Surat Al-'Alaq ayat 1-5: 'اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ...'. Jelaskan latar belakang peristiwa di Gua Hira bersama Malaikat Jibril dan makna filosofis perintah literasi (Iqra)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Tampilkan teks Arab berharakat, terjemahan resmi Kemenag, dan tafsi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3587,23 +3587,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 13: Konsep Keberagaman, Bangsa, dan Ketakwaan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 13: Konsep Keberagaman, Bangsa, dan Ketakwaan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 13: Konsep Keberagaman, Bangsa, dan Ketakwaan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 13: Konsep Keberagaman, Bangsa, dan Ketakwaan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Berikan penjelasan tafsir Surat Al-Hujurat ayat 13: 'يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا...'. Jelaskan asbabun nuzul saat penaklukan Makkah (Fathu Makkah) dan prinsip anti-rasisme dalam Islam!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Berikan penjelasan tafsir Surat Al-Hujurat ayat 13: 'يَا أَيُّهَا ا...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3619,23 +3619,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Luqman Ayat 12-19: 7 Nasihat Emas Pendidikan Akhlak dan Akidah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Luqman Ayat 12-19: 7 Nasihat Emas Pendidikan Akhlak dan Akidah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Luqman Ayat 12-19: 7 Nasihat Emas Pendidikan Akhlak dan Akidah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Luqman Ayat 12-19: 7 Nasihat Emas Pendidikan Akhlak dan Akidah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Susun tafsir tematik Surat Luqman ayat 12-19 tentang metode pendidikan anak menurut Luqman Al-Hakim: (1) Wasiat tauhid dan larangan syirik, (2) Berbakti kepada orang tua, (3) Keyakinan bahwa amal sekecil biji sawi akan dibalas Allah, (4) Perintah sholat dan sabar, (5) Larangan sombong dan adab berbicara.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Susun tafsir tematik Surat Luqman ayat 12-19 tentang metode pendidi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3651,23 +3651,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-'Ashr: Makna Kerugian Manusia dan Disiplin Waktu Belajar)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-'Ashr: Makna Kerugian Manusia dan Disiplin Waktu Belajar)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-'Ashr: Makna Kerugian Manusia dan Disiplin Waktu Belajar)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-'Ashr: Makna Kerugian Manusia dan Disiplin Waktu Belajar)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Berikan kajian tafsir Surat Al-'Ashr: 'وَالْعَصْرِ (1) إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ (2) إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ...'. Jelaskan perkataan Imam Syafi'i tentang surat ini, makna sumpah Allah demi waktu, serta 4 kriteria manusia yang terbebas dari kerugian!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Berikan kajian tafsir Surat Al-'Ashr: 'وَالْعَصْرِ (1) إِنَّ الْإِن...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3683,23 +3683,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Ali 'Imran Ayat 190-191: Ciri-Ciri Berpikir Kritis Ulil Albab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Ali 'Imran Ayat 190-191: Ciri-Ciri Berpikir Kritis Ulil Albab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Ali 'Imran Ayat 190-191: Ciri-Ciri Berpikir Kritis Ulil Albab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Ali 'Imran Ayat 190-191: Ciri-Ciri Berpikir Kritis Ulil Albab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Susun tafsir tematik materi PAI kelas 12 Surat Ali 'Imran ayat 190-191: 'إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ...'. Rincikan asbabun nuzul tangisan Rasulullah saat tahajud, makna Ulil Albab, serta sinergi antara dzikir dan berpikir kritis ilmiah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Susun tafsir tematik materi PAI kelas 12 Surat Ali 'Imran ayat 190-...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3715,23 +3715,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Terjemahan Kalimat Bahasa Arab ke Indonesia Berharakat Lengkap dan Tepat)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Terjemahan Kalimat Bahasa Arab ke Indonesia Berharakat Lengkap dan Tepat)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Terjemahan Kalimat Bahasa Arab ke Indonesia Berharakat Lengkap dan Tepat)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Terjemahan Kalimat Bahasa Arab ke Indonesia Berharakat Lengkap dan Tepat)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan paragraf bahasa Arab berikut ke dalam bahasa Indonesia resmi dan berikan harakat syakal lengkap pada teks Arabnya: 'العلم سلاح ذو حدين، فإذا استخدم في الخير نفع البشرية، وإذا استخدم في الشر دمر المجتمعات'. Jelaskan makna kiasan سلاح ذو حدين!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Terjemahkan paragraf bahasa Arab berikut ke dalam bahasa Indonesia ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3747,23 +3747,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Daftar Kosakata Bahasa Arab Peralatan Sekolah dan Ruang Kelas Lengkap)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Daftar Kosakata Bahasa Arab Peralatan Sekolah dan Ruang Kelas Lengkap)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Daftar Kosakata Bahasa Arab Peralatan Sekolah dan Ruang Kelas Lengkap)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Daftar Kosakata Bahasa Arab Peralatan Sekolah dan Ruang Kelas Lengkap)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel 30 kosakata bahasa Arab tentang peralatan sekolah dan benda-benda di dalam ruang kelas (seperti buku, pulpen, penghapus, papan tulis, meja, tas, lemari). Lengkapi dengan tulisan Arab berharakat, tulisan latin, arti bahasa Indonesia, dan contoh kalimat sederhananya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan tabel 30 kosakata bahasa Arab tentang peralatan sekolah dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3779,23 +3779,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Teks Percakapan Bahasa Arab (Hiwar) Perkenalan Diri untuk Siswa dan Santri)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Teks Percakapan Bahasa Arab (Hiwar) Perkenalan Diri untuk Siswa dan Santri)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Teks Percakapan Bahasa Arab (Hiwar) Perkenalan Diri untuk Siswa dan Santri)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Teks Percakapan Bahasa Arab (Hiwar) Perkenalan Diri untuk Siswa dan Santri)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan dialog percakapan bahasa Arab (Hiwar) tentang ta'aruf (perkenalan diri) antara dua siswa baru bernama Ahmad dan Farhan di asrama pesantren. Masukkan pertanyaan nama, asal kota, hobi, dan cita-cita lengkap dengan harakat dan terjemahan bahasa Indonesianya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan dialog percakapan bahasa Arab (Hiwar) tentang ta'aruf (perk...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3811,23 +3811,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: 50 Kata Sifat Bahasa Arab Populer: Bentuk Mudzakkar dan Muannats)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: 50 Kata Sifat Bahasa Arab Populer: Bentuk Mudzakkar dan Muannats)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: 50 Kata Sifat Bahasa Arab Populer: Bentuk Mudzakkar dan Muannats)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: 50 Kata Sifat Bahasa Arab Populer: Bentuk Mudzakkar dan Muannats)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel 25 pasang kata sifat bahasa Arab populer beserta lawan katanya (contoh: besar vs kecil, pandai vs bodoh, rajin vs malas, bersih vs kotor). Tampilkan bentuk mudzakkar dan bentuk muannats-nya lengkap dengan harakat dan artinya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Sajikan tabel 25 pasang kata sifat bahasa Arab populer beserta lawa...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3843,23 +3843,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Daftar Kata Kerja Fi'il Madhi, Mudhari, dan Amr yang Sering Keluar di Ujian)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Daftar Kata Kerja Fi'il Madhi, Mudhari, dan Amr yang Sering Keluar di Ujian)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Daftar Kata Kerja Fi'il Madhi, Mudhari, dan Amr yang Sering Keluar di Ujian)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Daftar Kata Kerja Fi'il Madhi, Mudhari, dan Amr yang Sering Keluar di Ujian)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel 30 kata kerja bahasa Arab frekuensi tinggi yang sering muncul di ujian sekolah (seperti membaca, menulis, pergi, pulang, makan, minum, duduk, berdiri). Tampilkan bentuk fi'il madhi, fi'il mudhari', dan fi'il amr-nya lengkap dengan harakat dan arti!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan tabel 30 kata kerja bahasa Arab frekuensi tinggi yang serin...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3875,23 +3875,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Translate Bahasa Jawa Ngoko ke Krama Alus dan Krama Inggil Tugas Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Translate Bahasa Jawa Ngoko ke Krama Alus dan Krama Inggil Tugas Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Translate Bahasa Jawa Ngoko ke Krama Alus dan Krama Inggil Tugas Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Translate Bahasa Jawa Ngoko ke Krama Alus dan Krama Inggil Tugas Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan kalimat bahasa Jawa ngoko berikut ke dalam krama alus (inggil) untuk berbicara kepada bapak guru: 'Pak guru, kulo wingi ora mlebu sekolah amarga wetenge lara, saiki wis mari lan arep takon tugas pr basa Jawa.' Berikan penjelasan kosakata krama-nya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Terjemahkan kalimat bahasa Jawa ngoko berikut ke dalam krama alus (...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3907,23 +3907,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Translate Bahasa Sunda Loma ke Basa Sunda Lemes untuk Tugas Pidato & Percakapan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Translate Bahasa Sunda Loma ke Basa Sunda Lemes untuk Tugas Pidato & Percakapan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Translate Bahasa Sunda Loma ke Basa Sunda Lemes untuk Tugas Pidato & Percakapan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Translate Bahasa Sunda Loma ke Basa Sunda Lemes untuk Tugas Pidato & Percakapan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan kalimat basa Sunda loma ini ke basa Sunda lemes: 'Kuring kamari indit ka Bandung jeung babaturan rek meuli buku pelajaran.' Jelaskan perbedaan kata indit (angkat/mios) dan meuli (meser/ngagaleuh) untuk diri sendiri vs orang lain!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Terjemahkan kalimat basa Sunda loma ini ke basa Sunda lemes: 'Kurin...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3939,23 +3939,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Tabel Aksara Jawa Lengkap: 20 Huruf Legena, Pasangan, dan Sandhangan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Tabel Aksara Jawa Lengkap: 20 Huruf Legena, Pasangan, dan Sandhangan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Tabel Aksara Jawa Lengkap: 20 Huruf Legena, Pasangan, dan Sandhangan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Tabel Aksara Jawa Lengkap: 20 Huruf Legena, Pasangan, dan Sandhangan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel lengkap 20 Aksara Jawa Hanacaraka (aksara legena) beserta bentuk pasangannya, serta macam-macam sandhangan: sandhangan swara (wulu, suku, taling, taling tarung, pepet) dan sandhangan panyigeg wanda (layar, wignyan, cecak, pangkon) untuk tugas muatan lokal!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Sajikan tabel lengkap 20 Aksara Jawa Hanacaraka (aksara legena) bes...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -3971,23 +3971,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Contoh Percakapan Bahasa Bali Sehari-hari Menggunakan Basa Bali Madya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Contoh Percakapan Bahasa Bali Sehari-hari Menggunakan Basa Bali Madya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Contoh Percakapan Bahasa Bali Sehari-hari Menggunakan Basa Bali Madya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Contoh Percakapan Bahasa Bali Sehari-hari Menggunakan Basa Bali Madya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan contoh dialog percakapan bahasa Bali tingkat madya antara dua siswa yang baru saling mengenal di sekolah (ta'aruf/perkenalan). Masukkan salam pembuka Om Swastyastu, tanya nama, alamat rumah, dan sekolah asal lengkap dengan teks bahasa Bali dan terjemahan bahasa Indonesianya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Buatkan contoh dialog percakapan bahasa Bali tingkat madya antara d...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4003,23 +4003,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Kamus Bahasa Minang (Padang) ke Indonesia: Kosakata Dasar Sehari-hari)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Kamus Bahasa Minang (Padang) ke Indonesia: Kosakata Dasar Sehari-hari)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Kamus Bahasa Minang (Padang) ke Indonesia: Kosakata Dasar Sehari-hari)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Kamus Bahasa Minang (Padang) ke Indonesia: Kosakata Dasar Sehari-hari)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan daftar 35 kosakata bahasa Minangkabau (Padang) yang paling sering digunakan sehari-hari beserta artinya dalam bahasa Indonesia (kata ganti, angka, kata tanya, kata kerja, dan ungkapan percakapan di pasar). Buatkan pula 3 contoh kalimat percakapan sederhana!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Sajikan daftar 35 kosakata bahasa Minangkabau (Padang) yang paling ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4035,23 +4035,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Rangkuman Materi K3LH dan SOP Standar Keselamatan Kerja Bengkel Otomotif SMK)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Rangkuman Materi K3LH dan SOP Standar Keselamatan Kerja Bengkel Otomotif SMK)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Rangkuman Materi K3LH dan SOP Standar Keselamatan Kerja Bengkel Otomotif SMK)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Rangkuman Materi K3LH dan SOP Standar Keselamatan Kerja Bengkel Otomotif SMK)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rangkuman modul K3LH (Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup) untuk siswa SMK Teknik Kendaraan Ringan (TKR) kelas 10. Rincikan: APD wajib mekanik bengkel, SOP penggunaan dongkrak hidrolik & car lift, penanganan limbah B3 oli bekas, serta budaya kerja 5S/5R!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Buatkan rangkuman modul K3LH (Kesehatan, Keselamatan Kerja, dan Lin...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4067,23 +4067,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Panduan Cara Membaca Wiring Diagram Kelistrikan Sepeda Motor Siswa TBSM)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Panduan Cara Membaca Wiring Diagram Kelistrikan Sepeda Motor Siswa TBSM)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Panduan Cara Membaca Wiring Diagram Kelistrikan Sepeda Motor Siswa TBSM)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Panduan Cara Membaca Wiring Diagram Kelistrikan Sepeda Motor Siswa TBSM)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan langkah-langkah membaca wiring diagram kelistrikan sepeda motor untuk siswa SMK TBSM: (1) Kode singkatan warna kabel standar Honda (G, R, Bl, W, Br, Y), (2) Simbol kelistrikan fuse, relay, ignition coil, baterai, dan saklar, (3) Jalur aliran arus dari aki menuju kunci kontak hingga sistem starter listrik.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Jelaskan langkah-langkah membaca wiring diagram kelistrikan sepeda ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4099,23 +4099,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Modul Dasar Pemrograman Web HTML dan CSS untuk Siswa SMK Jurusan RPL)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Modul Dasar Pemrograman Web HTML dan CSS untuk Siswa SMK Jurusan RPL)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Modul Dasar Pemrograman Web HTML dan CSS untuk Siswa SMK Jurusan RPL)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Modul Dasar Pemrograman Web HTML dan CSS untuk Siswa SMK Jurusan RPL)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan panduan modul praktikum dasar pemrograman web untuk siswa SMK RPL kelas 10: (1) Struktur dasar dokumen HTML5 (doctype, html, head, body), (2) Tag semantik modern (header, nav, main, section, article, footer), (3) Konsep CSS Box Model (content, padding, border, margin), (4) Contoh kode membuat kartu profil sederhana!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Buatkan panduan modul praktikum dasar pemrograman web untuk siswa S...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4131,23 +4131,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Fungsi 4 Komponen Utama Sistem Refrigerasi dan AC: Kompresor, Kondensor, Ekspansi, Evaporator)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Fungsi 4 Komponen Utama Sistem Refrigerasi dan AC: Kompresor, Kondensor, Ekspansi, Evaporator)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Fungsi 4 Komponen Utama Sistem Refrigerasi dan AC: Kompresor, Kondensor, Ekspansi, Evaporator)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Fungsi 4 Komponen Utama Sistem Refrigerasi dan AC: Kompresor, Kondensor, Ekspansi, Evaporator)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan prinsip kerja dan siklus refrigerasi tertutup pada mesin pendingin AC untuk siswa SMK: (1) Fungsi 4 komponen utama (kompresor, kondensor, pipa kapiler, evaporator), (2) Perubahan wujud refrigerant dari gas bertekanan tinggi menjadi cair dan menguap kembali, (3) Diagram tekanan dan suhu pada siklus pendinginan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Jelaskan prinsip kerja dan siklus refrigerasi tertutup pada mesin p...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4163,23 +4163,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Cara Membuat Jurnal Umum Akuntansi Perusahaan Jasa untuk Siswa SMK AKL)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Cara Membuat Jurnal Umum Akuntansi Perusahaan Jasa untuk Siswa SMK AKL)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Cara Membuat Jurnal Umum Akuntansi Perusahaan Jasa untuk Siswa SMK AKL)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Cara Membuat Jurnal Umum Akuntansi Perusahaan Jasa untuk Siswa SMK AKL)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Ajarkan langkah membuat jurnal umum akuntansi perusahaan jasa (Salon Cantik) untuk siswa SMK AKL kelas 10 berdasarkan 4 bukti transaksi: (1) Investasi modal tunai Rp 20.000.000, (2) Pembelian perlengkapan salon kredit Rp 3.000.000, (3) Penerimaan pendapatan jasa tunai Rp 1.500.000, (4) Pembayaran beban sewa Rp 2.000.000. Tampilkan tabel jurnal umumnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Ajarkan langkah membuat jurnal umum akuntansi perusahaan jasa (Salo...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4195,23 +4195,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Pengertian Metamorfosis Sempurna dan Contoh Hewannya untuk Anak SD)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Pengertian Metamorfosis Sempurna dan Contoh Hewannya untuk Anak SD)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Pengertian Metamorfosis Sempurna dan Contoh Hewannya untuk Anak SD)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Pengertian Metamorfosis Sempurna dan Contoh Hewannya untuk Anak SD)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi IPAS kelas 4 SD tentang metamorfosis sempurna dengan bahasa yang mudah dipahami anak-anak: (1) Apa arti metamorfosis sempurna, (2) 4 tahapan daur hidup kupu-kupu (telur, ulat, kepompong, kupu-kupu cantik), (3) Contoh hewan lain yang mengalami metamorfosis sempurna (nyamuk dan katak)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi IPAS kelas 4 SD tentang metamorfosis sempurna denga...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4227,23 +4227,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Cara Membedakan Hewan Mamalia dan Reptil dengan Contoh Gambar)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Cara Membedakan Hewan Mamalia dan Reptil dengan Contoh Gambar)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Cara Membedakan Hewan Mamalia dan Reptil dengan Contoh Gambar)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Cara Membedakan Hewan Mamalia dan Reptil dengan Contoh Gambar)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan penjelasan pelajaran IPA kelas 3 SD tentang cara membedakan hewan mamalia dan reptil dengan bahasa anak yang ceria. Rincikan: ciri mamalia (punya daun telinga, melahirkan, menyusui anak seperti sapi dan kucing) vs ciri reptil (bersisik, berdarah dingin, bertelur seperti buaya dan ular)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Buatkan penjelasan pelajaran IPA kelas 3 SD tentang cara membedakan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4259,23 +4259,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Arti Gotong Royong dan Contoh Penerapannya di Lingkungan Sekolah SD)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Arti Gotong Royong dan Contoh Penerapannya di Lingkungan Sekolah SD)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Arti Gotong Royong dan Contoh Penerapannya di Lingkungan Sekolah SD)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Arti Gotong Royong dan Contoh Penerapannya di Lingkungan Sekolah SD)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi Pendidikan Pancasila kelas 3 SD tentang gotong royong: (1) Apa arti gotong royong, (2) Mengapa gotong royong sesuai dengan Sila ke-3 Pancasila (Persatuan Indonesia), (3) 5 contoh kegiatan gotong royong di lingkungan sekolah (seperti piket kelas dan kerja bakti halaman)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi Pendidikan Pancasila kelas 3 SD tentang gotong royo...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4291,23 +4291,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Penjelasan Tahapan Siklus Air Hujan Sederhana untuk Materi IPA Kelas 5 SD)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Penjelasan Tahapan Siklus Air Hujan Sederhana untuk Materi IPA Kelas 5 SD)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Penjelasan Tahapan Siklus Air Hujan Sederhana untuk Materi IPA Kelas 5 SD)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Penjelasan Tahapan Siklus Air Hujan Sederhana untuk Materi IPA Kelas 5 SD)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan proses siklus air (daur air) materi IPAS kelas 5 SD dengan bahasa sederhana: (1) Mengapa air di bumi jumlahnya selalu tetap, (2) 4 istilah penting siklus air: Evaporasi (penguapan oleh matahari), Kondensasi (uap jadi awan), Presipitasi (hujan turun), dan Infiltrasi (meresap ke tanah), (3) Cara menghemat air bersih di rumah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan proses siklus air (daur air) materi IPAS kelas 5 SD dengan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4323,23 +4323,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Perbedaan Rantai Makanan dan Jaring-Jaring Makanan Disertai Contoh Ekosistem Sawah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Perbedaan Rantai Makanan dan Jaring-Jaring Makanan Disertai Contoh Ekosistem Sawah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Perbedaan Rantai Makanan dan Jaring-Jaring Makanan Disertai Contoh Ekosistem Sawah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Perbedaan Rantai Makanan dan Jaring-Jaring Makanan Disertai Contoh Ekosistem Sawah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi rantai makanan dan jaring-jaring makanan kelas 5 SD ekosistem sawah: (1) Pengertian rantai makanan vs jaring-jaring makanan, (2) Peran Produsen (padi), Konsumen 1 (belalang/tikus), Konsumen 2 (katak/ular), Konsumen Puncak (burung elang), dan Dekomposer (bakteri/jamur), (3) Contoh rantai makanannya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi rantai makanan dan jaring-jaring makanan kelas 5 SD...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4355,23 +4355,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Fantasi Petualangan Menjelajah Dunia Paralel)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Fantasi Petualangan Menjelajah Dunia Paralel)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Fantasi Petualangan Menjelajah Dunia Paralel)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Fantasi Petualangan Menjelajah Dunia Paralel)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan cerpen fantasi petualangan untuk tugas Bahasa Indonesia kelas 7 SMP: Kisah seorang murid bernama Arga yang menemukan jam saku antik di loteng kakeknya yang menjadi pintu portal menuju dunia paralel bernama Aethelgard. Di sana, ia harus mengembalikan kristal keseimbangan cahaya sebelum portal tertutup selamanya. Panjang 850 kata dengan struktur orientasi, komplikasi, dan resolusi.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buatkan cerpen fantasi petualangan untuk tugas Bahasa Indonesia kel...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4387,23 +4387,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Tema Keluarga: Kasih Sayang dan Pengorbanan Orang Tua)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Tema Keluarga: Kasih Sayang dan Pengorbanan Orang Tua)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Tema Keluarga: Kasih Sayang dan Pengorbanan Orang Tua)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Tema Keluarga: Kasih Sayang dan Pengorbanan Orang Tua)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tuliskan cerpen menyentuh hati bertema pengorbanan keluarga: Seorang siswa bernama Rian yang awalnya merasa malu karena ayahnya hanya seorang penjahit sepatu keliling di pasar. Namun, pandangannya berubah drastis saat ia diam-diam menemukan buku tabungan lusuh bertuliskan 'Dana Kuliah Rian' di laci meja kerja sang ayah. Panjang 800 kata, gaya bahasa lembut sudut pandang Aku.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Tuliskan cerpen menyentuh hati bertema pengorbanan keluarga: Seoran...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4419,23 +4419,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Tema Kejujuran Menemukan Dompet di Halaman Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Tema Kejujuran Menemukan Dompet di Halaman Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Tema Kejujuran Menemukan Dompet di Halaman Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Tema Kejujuran Menemukan Dompet di Halaman Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan cerpen bertema integritas dan kejujuran siswa sekolah: Tokoh utama bernama Ilham yang sedang membutuhkan biaya untuk membeli buku pelajaran, tak sengaja menemukan dompet tebal berisi uang tunai di bawah pohon rindang depan perpustakaan sekolah. Ceritakan pertarungan batinnya hingga akhirnya ia memutuskan menyerahkan dompet tersebut ke ruang Guru Piket. Panjang 700 kata.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buatkan cerpen bertema integritas dan kejujuran siswa sekolah: Toko...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4451,23 +4451,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Fiksi Ilmiah (Sci-Fi) Sekolah Masa Depan Tahun 2050)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Fiksi Ilmiah (Sci-Fi) Sekolah Masa Depan Tahun 2050)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Fiksi Ilmiah (Sci-Fi) Sekolah Masa Depan Tahun 2050)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Fiksi Ilmiah (Sci-Fi) Sekolah Masa Depan Tahun 2050)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buat cerpen fiksi ilmiah (Sci-Fi) berlatar sekolah di Nusantara pada tahun 2050. Tokoh utama bernama Kenzo yang belajar di kelas virtual bersama guru robotik berbasis kecerdasan buatan bernama Robo-Tutor 7. Konflik muncul saat sistem robot mengalami kegagalan fungsi dalam memahami kesedihan emosional Kenzo yang kehilangan hewan peliharaannya. Panjang 850 kata.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Buat cerpen fiksi ilmiah (Sci-Fi) berlatar sekolah di Nusantara pad...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4483,23 +4483,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Eksposisi: Pengenalan Tokoh & Latar",
+          "text": "Perkenalkan karakter utama, watak, suasana lingkungan sekolah/keluarga, serta situasi awal cerita. (Fokus kajian: Contoh Cerpen Kearifan Lokal: Melestarikan Seni Tari Tradisional Daerah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Komplikasi: Munculnya Gesekan & Konflik",
+          "text": "Bangun permasalahan yang memicu dilema moral atau tantangan nyata yang harus dihadapi tokoh utama. (Fokus kajian: Contoh Cerpen Kearifan Lokal: Melestarikan Seni Tari Tradisional Daerah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Klimaks: Puncak Ketegangan Naratif",
+          "text": "Bawa peristiwa ke titik keputusan paling menentukan yang menguji kejujuran, keberanian, atau persahabatan tokoh. (Fokus kajian: Contoh Cerpen Kearifan Lokal: Melestarikan Seni Tari Tradisional Daerah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Resolusi & Pesan Moral Kehidupan",
+          "text": "Selesaikan konflik dengan konsekuensi yang adil, akhiri dengan refleksi penutup yang menumbuhkan karakter positif pembaca. (Fokus kajian: Contoh Cerpen Kearifan Lokal: Melestarikan Seni Tari Tradisional Daerah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tuliskan cerpen bertema pelestarian seni budaya tradisional nusantara: Tokoh bernama Sekar, siswi SMP di Solo yang gigih berlatih Tari Gambyong di sanggar tua peninggalan kakeknya, meskipun teman-teman sebayanya lebih menggemari tarian modern luar negeri. Puncaknya, Sekar berhasil memukau penonton pada festival seni pelajar antarbangsa. Panjang 800 kata.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Draf cerpen edukatif dengan alur dramatik teratur (eksposisi, komplikasi, klimaks, antiklimaks, resolusi) dan pesan budi pekerti yang kuat. Disusun spesifik untuk studi kasus: \"Tuliskan cerpen bertema pelestarian seni budaya tradisional nusanta...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4515,23 +4515,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Cause and Effect Essay About Urban Air Pollution and Public Health)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Cause and Effect Essay About Urban Air Pollution and Public Health)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Cause and Effect Essay About Urban Air Pollution and Public Health)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Cause and Effect Essay About Urban Air Pollution and Public Health)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write an academic cause and effect essay analyzing urban air pollution in developing metropolitan areas. Discuss primary causes (fossil-fueled transportation, factory emissions, coal power plants) and subsequent effects (chronic respiratory illnesses, reduced life expectancy, urban economic burdens). Use transition signals like 'consequently', 'as a result', and 'leads to'.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write an academic cause and effect essay analyzing urban air pollut...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4547,23 +4547,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Compare and Contrast Essay: Online Learning Versus Traditional Classroom)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Compare and Contrast Essay: Online Learning Versus Traditional Classroom)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Compare and Contrast Essay: Online Learning Versus Traditional Classroom)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Compare and Contrast Essay: Online Learning Versus Traditional Classroom)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a 5-paragraph compare and contrast essay evaluating online remote education versus traditional in-person classroom learning for secondary students. Compare three core criteria: scheduling flexibility, depth of social peer interaction, and learning self-discipline. Conclude with a synthesized hybrid recommendation.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write a 5-paragraph compare and contrast essay evaluating online re...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4579,23 +4579,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Persuasive Essay: Why School Uniforms Promote Equality and Discipline)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Persuasive Essay: Why School Uniforms Promote Equality and Discipline)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Persuasive Essay: Why School Uniforms Promote Equality and Discipline)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Persuasive Essay: Why School Uniforms Promote Equality and Discipline)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Draft a high-scoring persuasive essay arguing why wearing standardized school uniforms remains beneficial for students in public and private schools. Focus on mitigating socioeconomic vanity and bullying, promoting communal belonging, and minimizing morning wardrobe stress. Conclude with a persuasive call to action.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Draft a high-scoring persuasive essay arguing why wearing standardi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4611,23 +4611,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Problem-Solution Essay: Tackling Single-Use Plastic Waste in Schools)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Problem-Solution Essay: Tackling Single-Use Plastic Waste in Schools)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Problem-Solution Essay: Tackling Single-Use Plastic Waste in Schools)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Problem-Solution Essay: Tackling Single-Use Plastic Waste in Schools)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Compose an academic problem-solution essay addressing the issue of excessive single-use plastic waste generated in secondary school canteens. Clearly diagnose the environmental and health hazards, propose three feasible student-led and institutional solutions (reusable lunchbox mandates, zero-waste incentives, composting), and discuss expected implementation outcomes.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Compose an academic problem-solution essay addressing the issue of ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4643,23 +4643,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Formulate Clear Thesis Statement",
+          "text": "Craft an introductory paragraph establishing the background context and stating the central controlling argument. (Fokus kajian: Process Analysis Essay: How to Build Effective Daily Study Habits)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Develop Cohesive Body Paragraphs",
+          "text": "Begin each paragraph with a distinct topic sentence, followed by concrete explanations and academic evidence. (Fokus kajian: Process Analysis Essay: How to Build Effective Daily Study Habits)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Incorporate Counter-Arguments",
+          "text": "Address opposing perspectives objectively and provide persuasive refutations using formal transitional adverbs. (Fokus kajian: Process Analysis Essay: How to Build Effective Daily Study Habits)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Synthesize Insights in Conclusion",
+          "text": "Restate the core thesis in fresh words, synthesize the main supporting points, and leave a memorable final reflection. (Fokus kajian: Process Analysis Essay: How to Build Effective Daily Study Habits)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write an instructional process analysis essay explaining step-by-step how a high school student can build effective daily study routines for national examinations. Detail preparation (distraction-free study space), execution (Pomodoro interval timing and active recall testing), and cognitive consolidation (proper nutrition and circadian sleep rhythm).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "A structured academic English essay drafted with a clear thesis statement, well-developed body paragraphs, and strong analytical cohesion. Disusun spesifik untuk studi kasus: \"Write an instructional process analysis essay explaining step-by-st...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4675,23 +4675,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Panduan Rumus Conditional Sentences Type 0, 1, 2, dan 3 Lengkap)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Panduan Rumus Conditional Sentences Type 0, 1, 2, dan 3 Lengkap)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Panduan Rumus Conditional Sentences Type 0, 1, 2, dan 3 Lengkap)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Panduan Rumus Conditional Sentences Type 0, 1, 2, dan 3 Lengkap)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan rumus, fungsi, dan contoh kalimat untuk 4 tipe conditional sentences: (1) Type 0 (kebenaran umum/ilmiah), (2) Type 1 (kemungkinan masa depan), (3) Type 2 (khayalan masa kini/unreal present), dan (4) Type 3 (penyesalan masa lalu/unreal past). Tunjukkan pula fakta tersembunyi (the fact) dari Type 2 dan 3!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Jelaskan rumus, fungsi, dan contoh kalimat untuk 4 tipe conditional...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4707,23 +4707,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Aturan Penggunaan Gerund (-ing) dan To-Infinitive Setelah Kata Kerja)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Aturan Penggunaan Gerund (-ing) dan To-Infinitive Setelah Kata Kerja)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Aturan Penggunaan Gerund (-ing) dan To-Infinitive Setelah Kata Kerja)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Aturan Penggunaan Gerund (-ing) dan To-Infinitive Setelah Kata Kerja)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan aturan kapan harus menggunakan Gerund (V-ing) dan kapan harus menggunakan To-Infinitive setelah kata kerja tertentu: (1) Daftar kata kerja yang hanya diikuti Gerund (enjoy, avoid, practice, mind), (2) Daftar kata kerja yang hanya diikuti To-Infinitive (decide, hope, agree, refuse), (3) Analisis perbedaan makna dramatis pada kata 'stop smoking' vs 'stop to smoke'!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Jelaskan aturan kapan harus menggunakan Gerund (V-ing) dan kapan ha...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4739,23 +4739,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Cara Tepat Membedakan Modal Verbs: Can, Could, May, Might, Must, Should)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Cara Tepat Membedakan Modal Verbs: Can, Could, May, Might, Must, Should)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Cara Tepat Membedakan Modal Verbs: Can, Could, May, Might, Must, Should)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Cara Tepat Membedakan Modal Verbs: Can, Could, May, Might, Must, Should)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Koreksi penggunaan modal auxiliary verbs pada kalimat berikut dan jelaskan kaidahnya: 'She must to finish the project yesterday, but she should have call her supervisor first.' Rincikan aturan modal tanpa 'to', perbedaan must vs have to, dan fungsi past modal 'should have + V3'!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Koreksi penggunaan modal auxiliary verbs pada kalimat berikut dan j...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4771,23 +4771,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Panduan Relative Pronouns: Penggunaan Who, Whom, Whose, Which, dan That)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Panduan Relative Pronouns: Penggunaan Who, Whom, Whose, Which, dan That)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Panduan Relative Pronouns: Penggunaan Who, Whom, Whose, Which, dan That)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Panduan Relative Pronouns: Penggunaan Who, Whom, Whose, Which, dan That)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Analisis dan gabungkan dua kalimat berikut menggunakan relative pronouns yang tepat: (1) 'The teacher is very patient. I met him yesterday.' (who vs whom), (2) 'The student won the competition. Her parents are doctors.' (whose). Jelaskan pula perbedaan defining clause dan non-defining clause bertanda koma!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Analisis dan gabungkan dua kalimat berikut menggunakan relative pro...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4803,23 +4803,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Subject-Verb Agreement & Tense Verification",
+          "text": "Inspect sentence clauses to ensure accurate concord between singular/plural subjects and appropriate verbal tenses. (Fokus kajian: Rumus Degrees of Comparison: Positive, Comparative, dan Superlative)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Article & Preposition Validation",
+          "text": "Check proper application of definite/indefinite articles (a, an, the) and contextual prepositions of time, place, and direction. (Fokus kajian: Rumus Degrees of Comparison: Positive, Comparative, dan Superlative)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Clause Structure & Punctuation Polish",
+          "text": "Refactor run-on sentences and fragments into balanced compound-complex sentences with precise comma placement. (Fokus kajian: Rumus Degrees of Comparison: Positive, Comparative, dan Superlative)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Vocabulary Enhancement (Academic CEFR)",
+          "text": "Replace vague informal words with precise academic synonyms to elevate clarity and formal communicative tone. (Fokus kajian: Rumus Degrees of Comparison: Positive, Comparative, dan Superlative)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan rumus Degrees of Comparison (Tingkat Perbandingan) kata sifat bahasa Inggris: (1) Positive Degree (pola as + adj + as), (2) Comparative Degree (aturan akhiran -er vs kata 'more'), (3) Superlative Degree (aturan the + -est vs 'the most'), (4) Daftar kata sifat tak beraturan (irregular: good-better-best, bad-worse-worst, far-further-furthest)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Comprehensive English grammar diagnostic and structural enhancement aligned with CEFR standards and formal academic syntax. Disusun spesifik untuk studi kasus: \"Jelaskan rumus Degrees of Comparison (Tingkat Perbandingan) kata si...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4835,23 +4835,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Kajian Matan dan Makna Kitab Fathul Mu'in Bab Sholat Fardhu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Kajian Matan dan Makna Kitab Fathul Mu'in Bab Sholat Fardhu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Kajian Matan dan Makna Kitab Fathul Mu'in Bab Sholat Fardhu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Kajian Matan dan Makna Kitab Fathul Mu'in Bab Sholat Fardhu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan dan syarah teks matan Kitab Fathul Mu'in bab Sholat Fardhu: 'بَابُ صَلَاةِ الْفَرْضِ. وَهِيَ أَعْظَمُ أَرْكَانِ الْإِسْلَامِ بَعْدَ الشَّهَادَتَيْنِ...'. Jelaskan rincian rukun qauli vs fi'li, perbedaan syarat sah sholat, dan tata cara sujud sahwi!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Terjemahkan dan syarah teks matan Kitab Fathul Mu'in bab Sholat Far...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4867,23 +4867,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Terjemahan Kitab Al-Hikam Syaikh Ibnu 'Athaillah: Konsep Ikhtiar dan Tawakal)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Terjemahan Kitab Al-Hikam Syaikh Ibnu 'Athaillah: Konsep Ikhtiar dan Tawakal)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Terjemahan Kitab Al-Hikam Syaikh Ibnu 'Athaillah: Konsep Ikhtiar dan Tawakal)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Terjemahan Kitab Al-Hikam Syaikh Ibnu 'Athaillah: Konsep Ikhtiar dan Tawakal)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan dan syarah hikmah pertama Kitab Al-Hikam: 'مِنْ عَلَامَاتِ الِاعْتِمَادِ عَلَى الْعَمَلِ، نُقْصَانُ الرَّجَاءِ عِنْدَ وُجُودِ الزَّلَلِ'. Jelaskan maknanya mengenai bahaya bersandar pada amal usaha pribadi, serta bedakan antara maqam tajrid dan maqam asbab bagi penuntut ilmu!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Terjemahkan dan syarah hikmah pertama Kitab Al-Hikam: 'مِنْ عَلَامَ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4899,23 +4899,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Teks Makna Pegon Kitab Arba'in Nawawi Hadits ke-2: Hadits Jibril)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Teks Makna Pegon Kitab Arba'in Nawawi Hadits ke-2: Hadits Jibril)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Teks Makna Pegon Kitab Arba'in Nawawi Hadits ke-2: Hadits Jibril)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Teks Makna Pegon Kitab Arba'in Nawawi Hadits ke-2: Hadits Jibril)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks Arab berharakat, makna gandul pegon pesantren, dan syarah mendalam Hadits ke-2 Arbain Nawawi: Hadits Sayyidina Umar tentang kedatangan Malaikat Jibril berpakaian serba putih. Jelaskan definisi Islam, Iman, Ihsan ('an ta'budallaha ka-annaka tarahu'), dan dua tanda hari kiamat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Tampilkan teks Arab berharakat, makna gandul pegon pesantren, dan s...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4931,23 +4931,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Syarah Kitab Kailani (Al-Izzi): Perbedaan Fi'il Lazim dan Fi'il Muta'addi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Syarah Kitab Kailani (Al-Izzi): Perbedaan Fi'il Lazim dan Fi'il Muta'addi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Syarah Kitab Kailani (Al-Izzi): Perbedaan Fi'il Lazim dan Fi'il Muta'addi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Syarah Kitab Kailani (Al-Izzi): Perbedaan Fi'il Lazim dan Fi'il Muta'addi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan kaidah Kitab Syarah Kailani (Tashrif Al-Izzi) tentang pembagian kata kerja fi'il lazim (intransitif) dan fi'il muta'addi (transitif). Rincikan 3 metode mengubah fi'il lazim menjadi muta'addi (menambahkan hamzah bab af'ala, mentasydidkan 'ain fi'il bab fa''ala, dan memasukkan huruf jer)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Jelaskan kaidah Kitab Syarah Kailani (Tashrif Al-Izzi) tentang pemb...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4963,23 +4963,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pembacaan Matan Teks Turats",
+          "text": "Baca kalimat gundul dengan menetapkan harakat akhir berdasarkan jabatan sintaksis kalimat (Tarkib). (Fokus kajian: Terjemahan Kitab Washoya Al-Abaa' lil Abnaa': Adab Memilih Teman Sejati)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan Tarkib",
+          "text": "Tentukan fungsi tiap kata (Mubtada', Khabar, Hal, Tamyiz, Shifat) untuk mencegah distorsi pemahaman isi matan. (Fokus kajian: Terjemahan Kitab Washoya Al-Abaa' lil Abnaa': Adab Memilih Teman Sejati)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Uraian Syarah Ulama Mu'tamad",
+          "text": "Bedah penjelasan pensyarah kitab mengenai batasan hukum, dalil rujukan, dan pandangan mazhab Syafi'i. (Fokus kajian: Terjemahan Kitab Washoya Al-Abaa' lil Abnaa': Adab Memilih Teman Sejati)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Konklusi Kaidah Hukum Fikih",
+          "text": "Simpulkan fatwa praktis yang dapat diamalkan oleh santri dan pelajar dalam ibadah maupun muamalah harian. (Fokus kajian: Terjemahan Kitab Washoya Al-Abaa' lil Abnaa': Adab Memilih Teman Sejati)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Terjemahkan dan syarah fasal adab bergaul dan memilih teman dari Kitab Washoya Al-Abaa' lil Abnaa' karya Syaikh Muhammad Syakir: 'فَصْلٌ فِي الصَّدَاقَةِ وَالْمُعَاشَرَةِ...'. Rincikan 4 kriteria sahabat sejati, bahaya berteman dengan kawan yang buruk pekertinya, dan adab saling memaafkan!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Syarah kajian teks turats pesantren mencakup pembacaan gramatikal makna gandul dan kesimpulan fiqhiyyah yang otoritatif. Disusun spesifik untuk studi kasus: \"Terjemahkan dan syarah fasal adab bergaul dan memilih teman dari Ki...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -4995,23 +4995,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks Nadhom Al-Jazariyah: 17 Tempat Makharijul Huruf Lengkap)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks Nadhom Al-Jazariyah: 17 Tempat Makharijul Huruf Lengkap)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks Nadhom Al-Jazariyah: 17 Tempat Makharijul Huruf Lengkap)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks Nadhom Al-Jazariyah: 17 Tempat Makharijul Huruf Lengkap)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait Nadhom Al-Jazariyah bab Makharijul Huruf: 'مَخَارِجُ الْحُرُوفِ سَبْعَةَ عَشَرْ، عَلَى الَّذِي يَخْتَارُهُ مَنِ اخْتَبَرْ...'. Lengkapi dengan harakat presisi, terjemahan bait per bait, serta rincian 5 daerah makhraj utama (Al-Jauf, Al-Halq, Al-Lisan, Asy-Syafatain, Al-Khaisyum)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait Nadhom Al-Jazariyah bab Makharijul Huruf: 'مَخَارِجُ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5027,23 +5027,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks Nadhom Tuhfatul Athfal Bab Hukum-Hukum Mad dan Pembagiannya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks Nadhom Tuhfatul Athfal Bab Hukum-Hukum Mad dan Pembagiannya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks Nadhom Tuhfatul Athfal Bab Hukum-Hukum Mad dan Pembagiannya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks Nadhom Tuhfatul Athfal Bab Hukum-Hukum Mad dan Pembagiannya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait Nadhom Tuhfatul Athfal tentang hukum mad: 'وَالْمَدُّ أَصْلِيٌّ وَفَرْعِيٌّ لَهُ، وَسَمِّ أَوَّلًا طَبِيعِيًّا وَهُوَ...'. Rincikan teks Arab berharakat, terjemahan per bait, dan ketentuan panjang mad wajib muttashil (4-5 harakat) vs mad jaiz munfashil vs mad lazim (6 harakat)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait Nadhom Tuhfatul Athfal tentang hukum mad: 'وَالْمَدُ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5059,23 +5059,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Bait Nadhom Al-Maqshud fi Ilmi Ash-Shorof: Kaidah Bina' Kata Arab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Bait Nadhom Al-Maqshud fi Ilmi Ash-Shorof: Kaidah Bina' Kata Arab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Bait Nadhom Al-Maqshud fi Ilmi Ash-Shorof: Kaidah Bina' Kata Arab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Bait Nadhom Al-Maqshud fi Ilmi Ash-Shorof: Kaidah Bina' Kata Arab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan bait-bait penting Nadhom Al-Maqshud fi Ilmi Shorof tentang 7 macam bina' kata bahasa Arab. Berikan teks Arab berharakat, terjemahan bait, dan contoh kata untuk Bina' Shahih, Bina' Ajwaf, dan Bina' Naqish!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Sajikan bait-bait penting Nadhom Al-Maqshud fi Ilmi Shorof tentang ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5091,23 +5091,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Teks Nadhom Al-Baiquniyyah: 34 Bait Istilah Musthalah Hadits)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Teks Nadhom Al-Baiquniyyah: 34 Bait Istilah Musthalah Hadits)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Teks Nadhom Al-Baiquniyyah: 34 Bait Istilah Musthalah Hadits)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Teks Nadhom Al-Baiquniyyah: 34 Bait Istilah Musthalah Hadits)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks bait 1 sampai 12 Nadhom Al-Baiquniyyah: 'أَبْدَأُ بِالْحَمْدِ مُصَلِّيًا عَلَى، مُحَمَّدٍ خَيْرِ نَبِيٍّ أُرْسِلَا...'. Berikan harakat lengkap, terjemahan bait, dan penjelasan 5 syarat hadits shahih (sanad bersambung, perawi adil, dhabith, tanpa syadz, tanpa 'illat)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan teks bait 1 sampai 12 Nadhom Al-Baiquniyyah: 'أَبْدَأُ بِ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5123,23 +5123,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemenggalan Satuan Ayat / Nadham",
+          "text": "Bagi ayat panjang atau bait nadham ke dalam potongan frasa pendek yang mudah diulang tanpa kehabisan napas. (Fokus kajian: Bait Nadhom Durratul Yatimah: Kaidah Nahwu Dasar Pesantren Sunda)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Repetisi Tikrar Berkelanjutan",
+          "text": "Ulangi pelafalan 10 hingga 20 kali dengan memperhatikan kelancaran makhraj sebelum beralih ke bait berikutnya. (Fokus kajian: Bait Nadhom Durratul Yatimah: Kaidah Nahwu Dasar Pesantren Sunda)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Metode Sambung Ayat (Muraja'ah)",
+          "text": "Gabungkan potongan bait yang baru dihafal dengan bait-bait sebelumnya secara simultan untuk menguji ketersambungan ingatan. (Fokus kajian: Bait Nadhom Durratul Yatimah: Kaidah Nahwu Dasar Pesantren Sunda)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Evaluasi Mutqin & Setoran Mandiri",
+          "text": "Uji hafalan dengan merekam suara sendiri atau menyetorkannya kepada rekan belajar untuk mendeteksi kesalahan kecil. (Fokus kajian: Bait Nadhom Durratul Yatimah: Kaidah Nahwu Dasar Pesantren Sunda)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan bait Nadhom Durratul Yatimah tentang kalam dan tanda-tanda isim serta fi'il. Lengkapi dengan harakat syakal, makna terjemahan bahasa Indonesia, dan penjelasan kaidah nahwu yang ringkas untuk santri pemula!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Panduan metode menghafal (tahfizh/tahsin) berbasis repetisi terukur (tikrar) dan kontrol mutqin agar hafalan melekat kuat. Disusun spesifik untuk studi kasus: \"Tampilkan bait Nadhom Durratul Yatimah tentang kalam dan tanda-tand...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5155,23 +5155,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Rangkuman Fiqih Jinayah: Pengertian Jarimah, Qishash, Diyat, dan Kaffarah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Rangkuman Fiqih Jinayah: Pengertian Jarimah, Qishash, Diyat, dan Kaffarah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Rangkuman Fiqih Jinayah: Pengertian Jarimah, Qishash, Diyat, dan Kaffarah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Rangkuman Fiqih Jinayah: Pengertian Jarimah, Qishash, Diyat, dan Kaffarah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum materi Fikih Jinayah kelas 11 SMA: (1) Pengertian jarimah dan jinayah, (2) Macam-macam pembunuhan (sengaja, semi sengaja, tersalah) beserta sanksinya, (3) Pengertian dan syarat qishash serta alternatif pemaafan diyat, (4) Pembagian hukuman hudud (zina, qadzaf, mencuri, khamr) vs sanksi takzir!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Rangkum materi Fikih Jinayah kelas 11 SMA: (1) Pengertian jarimah d...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5187,23 +5187,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Panduan Hukum Waris Islam (Ilmu Faraidh): Ahli Waris Ashabah dan Dzawil Furudh)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Panduan Hukum Waris Islam (Ilmu Faraidh): Ahli Waris Ashabah dan Dzawil Furudh)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Panduan Hukum Waris Islam (Ilmu Faraidh): Ahli Waris Ashabah dan Dzawil Furudh)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Panduan Hukum Waris Islam (Ilmu Faraidh): Ahli Waris Ashabah dan Dzawil Furudh)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan panduan materi Faraidh (Waris Islam) kelas 12: (1) Sebab-sebab menerima warisan dan penghalang waris, (2) Tabel 6 bagian pasti (Dzawil Furudh: 1/2, 1/4, 1/8, 2/3, 1/3, 1/6) beserta siapa saja penerimanya, (3) Pengertian ahli waris Ashabah (bi nafsihi, bi ghairihi, ma'a ghairihi), (4) Konsep hijab hirman dan hijab nuqshan!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Buatkan panduan materi Faraidh (Waris Islam) kelas 12: (1) Sebab-se...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5219,23 +5219,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Sejarah Kejayaan Dinasti Umayyah dan Abbasiyah: Tokoh Sains dan Kemajuan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Sejarah Kejayaan Dinasti Umayyah dan Abbasiyah: Tokoh Sains dan Kemajuan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Sejarah Kejayaan Dinasti Umayyah dan Abbasiyah: Tokoh Sains dan Kemajuan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Sejarah Kejayaan Dinasti Umayyah dan Abbasiyah: Tokoh Sains dan Kemajuan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum materi Sejarah Kebudayaan Islam (SKI) kelas 11 tentang Dinasti Umayyah dan Dinasti Abbasiyah: (1) Latar belakang berdirinya Bani Umayyah di Damaskus dan prestasinya, (2) Masa Keemasan (The Golden Age of Islam) Dinasti Abbasiyah di Baghdad pada masa Harun Ar-Rasyid, (3) Peran perpustakaan Baitul Hikmah, (4) Kontribusi ilmuwan muslim (Ibnu Sina, Al-Khawarizmi, Al-Farabi).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Rangkum materi Sejarah Kebudayaan Islam (SKI) kelas 11 tentang Dina...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5251,23 +5251,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Nilai Karakter Islam: Memahami Sifat Syaja'ah (Pemberani) dan 'Iffah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Nilai Karakter Islam: Memahami Sifat Syaja'ah (Pemberani) dan 'Iffah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Nilai Karakter Islam: Memahami Sifat Syaja'ah (Pemberani) dan 'Iffah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Nilai Karakter Islam: Memahami Sifat Syaja'ah (Pemberani) dan 'Iffah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi PAI kelas 11 bab Perilaku Terpuji tentang Syaja'ah (berani) dan 'Iffah (menjaga kehormatan): (1) Pengertian syaja'ah dan dalil Al-Qur'an, (2) Perbedaan syaja'ah harbiyah (medan perang) vs syaja'ah nafsiyah (kehidupan sehari-hari membela kebenaran), (3) Pengertian 'iffah dalam menjaga pandangan dan kehormatan di era media sosial!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Jelaskan materi PAI kelas 11 bab Perilaku Terpuji tentang Syaja'ah ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5283,23 +5283,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemetaan Dalil Naqli",
+          "text": "Kumpulkan ayat Al-Qur'an dan hadits shahih yang menjadi fondasi pokok materi pembelajaran PAI yang dibahas. (Fokus kajian: Fiqih Muamalah Islam: Konsep Riba, Akad Murabahah, Mudharabah, dan Musyarakah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjabaran Rukun & Syarat Fikih",
+          "text": "Jelaskan batasan syariat yang sah, rukun wajib, syarat sah, dan hal-hal yang membatalkan secara terstruktur. (Fokus kajian: Fiqih Muamalah Islam: Konsep Riba, Akad Murabahah, Mudharabah, dan Musyarakah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplorasi Dimensi Keteladanan",
+          "text": "Soroti hikmah spiritual, nilai kepedulian sosial, serta sejarah keteladanan sahabat Nabi yang relevan. (Fokus kajian: Fiqih Muamalah Islam: Konsep Riba, Akad Murabahah, Mudharabah, dan Musyarakah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Panduan Refleksi Akhlak Siswa",
+          "text": "Tuliskan checklist amalan mandiri untuk melatih pembiasaan ibadah dan sikap amanah dalam kehidupan sekolah. (Fokus kajian: Fiqih Muamalah Islam: Konsep Riba, Akad Murabahah, Mudharabah, dan Musyarakah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkum materi PAI kelas 11 bab Fiqih Muamalah: (1) Pengertian muamalah dan prinsip dasar 'al-ashlu fil mu'amalati al-ibahah', (2) Pengertian riba, dasar hukum Surat Al-Baqarah ayat 275, dan macam-macam riba (riba fadhl, qardh, yad, nasi'ah), (3) Akad perbankan syariah: Murabahah (jual beli), Mudharabah (bagi hasil kerja), dan Musyarakah (kemitraan modal)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rangkuman modul ajar Pendidikan Agama Islam (PAI) berbasis dalil Al-Qur'an, rukun syar'i, dan penguatan profil pelajar berakhlak mulia. Disusun spesifik untuk studi kasus: \"Rangkum materi PAI kelas 11 bab Fiqih Muamalah: (1) Pengertian muam...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5315,23 +5315,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Penjelasan Hadits Keutamaan Silaturahmi: Melapangkan Rezeki dan Memanjangkan Umur)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Penjelasan Hadits Keutamaan Silaturahmi: Melapangkan Rezeki dan Memanjangkan Umur)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Penjelasan Hadits Keutamaan Silaturahmi: Melapangkan Rezeki dan Memanjangkan Umur)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Penjelasan Hadits Keutamaan Silaturahmi: Melapangkan Rezeki dan Memanjangkan Umur)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan hadits shahih tentang keutamaan silaturahmi: 'مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَيُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ'. Tampilkan teks Arab berharakat, terjemahan, rawi hadits, dan penjelasan ulama mengenai maksud dimudahkan rezeki dan dipanjangkan umurnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Jelaskan hadits shahih tentang keutamaan silaturahmi: 'مَنْ أَحَبَّ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5347,23 +5347,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Teks dan Makna Hadits At-Thuhuru Syatrul Iman: Kesucian Separuh Keimanan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Teks dan Makna Hadits At-Thuhuru Syatrul Iman: Kesucian Separuh Keimanan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Teks dan Makna Hadits At-Thuhuru Syatrul Iman: Kesucian Separuh Keimanan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Teks dan Makna Hadits At-Thuhuru Syatrul Iman: Kesucian Separuh Keimanan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Uraikan hadits riwayat Imam Muslim dari Abu Malik Al-Asy'ari: 'الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ...'. Tampilkan teks Arab lengkap, arti resmi, dan penjelasan mengapa bersuci (thaharah) disebut sebagai separuh dari keimanan!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Uraikan hadits riwayat Imam Muslim dari Abu Malik Al-Asy'ari: 'الطُ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5379,23 +5379,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Hadits Buniya Al-Islamu 'Ala Khamsin: Analisis 5 Pondasi Tiang Agama)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Hadits Buniya Al-Islamu 'Ala Khamsin: Analisis 5 Pondasi Tiang Agama)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Hadits Buniya Al-Islamu 'Ala Khamsin: Analisis 5 Pondasi Tiang Agama)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Hadits Buniya Al-Islamu 'Ala Khamsin: Analisis 5 Pondasi Tiang Agama)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan hadits Shahih Bukhari dan Muslim dari Abdullah bin Umar RA: 'بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ...'. Rincikan teks Arab berharakat, terjemahan, dan analogi metafora bangunan kemah dengan 5 tiang penyangga menurut syarah Ibnu Rajab Al-Hanbali!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Jelaskan hadits Shahih Bukhari dan Muslim dari Abdullah bin Umar RA...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5411,23 +5411,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Penjelasan Hadits Kejujuran Membawa Menuju Kebaikan dan Surga)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Penjelasan Hadits Kejujuran Membawa Menuju Kebaikan dan Surga)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Penjelasan Hadits Kejujuran Membawa Menuju Kebaikan dan Surga)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Penjelasan Hadits Kejujuran Membawa Menuju Kebaikan dan Surga)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tampilkan teks hadits Shahih Bukhari dan Muslim tentang kejujuran: 'عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ...'. Berikan terjemahan lengkap, lawan kata kejujuran (al-kadzib), dan proses seorang hamba dicatat sebagai shiddiq atau kadzdzab di hadapan Allah SWT!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Tampilkan teks hadits Shahih Bukhari dan Muslim tentang kejujuran: ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5443,23 +5443,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Verifikasi Matan & Takhrij Hadits",
+          "text": "Periksa redaksi lafadz matan hadits dan perawi utamanya (Bukhari, Muslim, Abu Dawud, Tirmidzi, atau An-Nasa'i). (Fokus kajian: Penjelasan Hadits Larangan Ghibah: Definisi Membicarakan Aib Sesama)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penjelasan Kosakata Gharib",
+          "text": "Urai makna kata-kata yang asing atau bermakna khusus dalam tradisi bahasa Arab klasik masa kenabian. (Fokus kajian: Penjelasan Hadits Larangan Ghibah: Definisi Membicarakan Aib Sesama)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyimpulan Intisari Fikih & Akhlak",
+          "text": "Ekstrak faedah hukum, pedoman ibadah, dan nasihat moral yang ditegaskan Rasulullah SAW dalam riwayat tersebut. (Fokus kajian: Penjelasan Hadits Larangan Ghibah: Definisi Membicarakan Aib Sesama)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Nyata bagi Pelajar",
+          "text": "Kontekstualisasikan ajaran hadits ke dalam adab belajar, bakti kepada orang tua, dan kejujuran akademis di sekolah. (Fokus kajian: Penjelasan Hadits Larangan Ghibah: Definisi Membicarakan Aib Sesama)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan hadits Shahih Muslim tentang larangan ghibah: 'أَتَدْرُونَ مَا الْغِيبَةُ؟ قَالُوا: اللَّهُ وَرَسُولُهُ أَعْلَمُ، قَالَ: ذِكْرُكَ أَخَاكَ بِمَا يَكْرَهُ...'. Jelaskan teks hadits, perbedaan antara ghibah (fakta aib yang dibenci) dan buhtan (kebohongan fitnah), serta sebutkan perkecualian kondisi ghibah yang dibolehkan demi hukum menurut Imam Nawawi!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjabaran syarah hadits nabawi shahih mencakup telaah matan, sanad perawi, serta relevansi faedah praktis bagi penuntut ilmu. Disusun spesifik untuk studi kasus: \"Jelaskan hadits Shahih Muslim tentang larangan ghibah: 'أَتَدْرُونَ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5475,23 +5475,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-Baqarah Ayat 282: Ayat Terpanjang Al-Qur'an tentang Pencatatan Hutang)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-Baqarah Ayat 282: Ayat Terpanjang Al-Qur'an tentang Pencatatan Hutang)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-Baqarah Ayat 282: Ayat Terpanjang Al-Qur'an tentang Pencatatan Hutang)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-Baqarah Ayat 282: Ayat Terpanjang Al-Qur'an tentang Pencatatan Hutang)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Berikan kajian tafsir komprehensif Surat Al-Baqarah ayat 282 (Ayat Mudayanah): 'يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَىٰ أَجَلٍ مُسَمًّى فَاكْتُبُوهُ...'. Jelaskan mengapa ayat ini menjadi ayat terpanjang dalam mushaf, asbabun nuzul transaksi salam kurma Madinah, serta 5 prinsip hukum akuntansi keuangan syariah yang terkandung di dalamnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Berikan kajian tafsir komprehensif Surat Al-Baqarah ayat 282 (Ayat ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5507,23 +5507,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat An-Nur Ayat 35: Hakikat Cahaya Ilahi di Atas Cahaya (Nur 'ala Nur))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat An-Nur Ayat 35: Hakikat Cahaya Ilahi di Atas Cahaya (Nur 'ala Nur))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat An-Nur Ayat 35: Hakikat Cahaya Ilahi di Atas Cahaya (Nur 'ala Nur))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat An-Nur Ayat 35: Hakikat Cahaya Ilahi di Atas Cahaya (Nur 'ala Nur))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Uraikan tafsir tematik Surat An-Nur ayat 35: 'اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ...'. Jelaskan perumpamaan lubang dinding (misykat), kaca kristal laksana bintang berkilau, minyak pohon zaitun yang tidak di timur dan barat, serta makna filosofis 'Nur 'ala Nur' (Cahaya di atas cahaya)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Uraikan tafsir tematik Surat An-Nur ayat 35: 'اللَّهُ نُورُ السَّمَ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5539,23 +5539,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Ar-Rahman: Pengulangan 31 Kali Kalimat Fabiayyi Ala'i Rabbikuma)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Ar-Rahman: Pengulangan 31 Kali Kalimat Fabiayyi Ala'i Rabbikuma)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Ar-Rahman: Pengulangan 31 Kali Kalimat Fabiayyi Ala'i Rabbikuma)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Ar-Rahman: Pengulangan 31 Kali Kalimat Fabiayyi Ala'i Rabbikuma)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Berikan penjelasan tafsir Surat Ar-Rahman tentang ayat: 'فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ' (Maka nikmat Tuhanmu yang manakah yang kamu dustakan?). Jelaskan mengapa ayat ini diulang sebanyak 31 kali, klasifikasi 4 tahapan pengulangannya menurut Imam As-Suyuthi, dan respon bangsa jin saat mendengarkan ayat ini!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Berikan penjelasan tafsir Surat Ar-Rahman tentang ayat: 'فَبِأَيِّ ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5571,23 +5571,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 11: Larangan Mengolok-olok (Bullying) dan Memanggil Gelar Buruk)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 11: Larangan Mengolok-olok (Bullying) dan Memanggil Gelar Buruk)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 11: Larangan Mengolok-olok (Bullying) dan Memanggil Gelar Buruk)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-Hujurat Ayat 11: Larangan Mengolok-olok (Bullying) dan Memanggil Gelar Buruk)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Susun tafsir materi PAI tentang adab bergaul Surat Al-Hujurat ayat 11: 'يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِنْ قَوْمٍ عَسَىٰ أَنْ يَكُونُوا خَيْرًا مِنْهُمْ...'. Rincikan asbabun nuzul celaan terhadap Sayyidah Shafiyyah dan Ikrimah, 3 larangan eksplisit (mengolok-olok, mencela fisik, memanggil gelar buruk), dan relevansinya melawan cyberbullying di era modern!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Susun tafsir materi PAI tentang adab bergaul Surat Al-Hujurat ayat ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5603,23 +5603,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Takhrij Ayat & Mufradat Kunci",
+          "text": "Telaah lafadz ayat dan terjemahkan kosakata kunci (mufradat) berdasarkan konteks gramatikal bahasa Al-Qur'an. (Fokus kajian: Tafsir Surat Al-Mulk Ayat 1-5: Rahasia Penciptaan Kematian dan Kehidupan Sebagai Ujian)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penelusuran Asbabun Nuzul",
+          "text": "Pahami latar belakang historis penurunan ayat untuk menangkap pesan moral dan hukum syar'i secara utuh. (Fokus kajian: Tafsir Surat Al-Mulk Ayat 1-5: Rahasia Penciptaan Kematian dan Kehidupan Sebagai Ujian)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kompilasi Penafsiran Ulama Mufassir",
+          "text": "Bandingkan penjelasan ulama tafsir rujukan mengenai makna tersurat dan hikmah tersirat yang terkandung di dalam ayat. (Fokus kajian: Tafsir Surat Al-Mulk Ayat 1-5: Rahasia Penciptaan Kematian dan Kehidupan Sebagai Ujian)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Refleksi Nilai Kehidupan Siswa",
+          "text": "Tarik nilai etika, keteladanan karakter, dan implementasi konkret dalam pergaulan serta pembelajaran sehari-hari. (Fokus kajian: Tafsir Surat Al-Mulk Ayat 1-5: Rahasia Penciptaan Kematian dan Kehidupan Sebagai Ujian)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan tafsir Surat Al-Mulk ayat 1-5: 'تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ (1) الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا...'. Uraikan mengapa kata 'mati' didahulukan daripada 'hidup', makna 'ahsanu 'amala' (kualitas amal vs kuantitas) menurut Fudhail bin 'Iyadh, serta kesempurnaan kosmos penciptaan langit!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ulasan tafsir ayat berbasis rujukan kitab tafsir mu'tamad (Ibnu Katsir, Al-Qurthubi, Al-Jalalain) lengkap dengan asbabun nuzul dan konteks pedagogis. Disusun spesifik untuk studi kasus: \"Jelaskan tafsir Surat Al-Mulk ayat 1-5: 'تَبَارَكَ الَّذِي بِيَدِهِ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5635,23 +5635,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Kosakata Bahasa Arab Anggota Tubuh Manusia Beserta Artinya Lengkap)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Kosakata Bahasa Arab Anggota Tubuh Manusia Beserta Artinya Lengkap)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Kosakata Bahasa Arab Anggota Tubuh Manusia Beserta Artinya Lengkap)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Kosakata Bahasa Arab Anggota Tubuh Manusia Beserta Artinya Lengkap)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel 30 kosakata bahasa Arab tentang anggota tubuh manusia (kepala, rambut, mata, hidung, telinga, mulut, gigi, lidah, tangan, kaki, jantung, dll). Lengkapi dengan harakat syakal, tulisan latin, arti bahasa Indonesia, dan kaidah unik mengapa anggota tubuh yang berpasangan secara gramatikal berstatus Muannats!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan tabel 30 kosakata bahasa Arab tentang anggota tubuh manusia...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5667,23 +5667,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Teks Percakapan Bahasa Arab di Perpustakaan (Fil Maktabah): Meminjam Buku)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Teks Percakapan Bahasa Arab di Perpustakaan (Fil Maktabah): Meminjam Buku)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Teks Percakapan Bahasa Arab di Perpustakaan (Fil Maktabah): Meminjam Buku)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Teks Percakapan Bahasa Arab di Perpustakaan (Fil Maktabah): Meminjam Buku)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks percakapan bahasa Arab (Hiwar) bertema di perpustakaan sekolah (Fil Maktabah) antara seorang siswa bernama Zaid dengan petugas pustakawan. Percakapan mencakup: salam pembuka, meminta bantuan mencari buku Sejarah Islam di rak nomor 3, memperlihatkan kartu anggota perpustakaan, batas pengembalian selama satu pekan, dan ucapan terima kasih. Lengkapi harakat dan terjemahan bahasa Indonesianya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan teks percakapan bahasa Arab (Hiwar) bertema di perpustakaan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5699,23 +5699,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: 10 Kata Tanya Bahasa Arab (Adawatul Istifham) dan Cara Penggunaannya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: 10 Kata Tanya Bahasa Arab (Adawatul Istifham) dan Cara Penggunaannya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: 10 Kata Tanya Bahasa Arab (Adawatul Istifham) dan Cara Penggunaannya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: 10 Kata Tanya Bahasa Arab (Adawatul Istifham) dan Cara Penggunaannya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel lengkap 10 kata tanya bahasa Arab (Adawatul Istifham) mencakup: Ma/Madza (apa), Man (siapa), Aina (di mana), Mata (kapan), Kaifa (bagaimana), Kam (berapa), Hal/A- (apakah), Limadza (mengapa), Ayyun (yang mana). Berikan tulisan Arab berharakat, fungsi peruntukan (akal vs non-akal), dan contoh kalimat tanya beserta jawabannya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Sajikan tabel lengkap 10 kata tanya bahasa Arab (Adawatul Istifham)...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5731,23 +5731,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: Nama Hari, Bulan Hijriah, dan Keterangan Waktu dalam Bahasa Arab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: Nama Hari, Bulan Hijriah, dan Keterangan Waktu dalam Bahasa Arab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: Nama Hari, Bulan Hijriah, dan Keterangan Waktu dalam Bahasa Arab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: Nama Hari, Bulan Hijriah, dan Keterangan Waktu dalam Bahasa Arab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel nama 7 hari dalam sepekan (Ahad sampai Sabtu), 12 nama bulan dalam kalender Hijriah (Muharram sampai Dzulhijjah), serta kosakata keterangan waktu (pagi hari, siang hari, sore hari, malam hari, kemarin, hari ini, besok) dalam bahasa Arab lengkap dengan harakat syakal dan terjemahannya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Buatkan tabel nama 7 hari dalam sepekan (Ahad sampai Sabtu), 12 nam...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5763,23 +5763,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Analisis Morfologis Mufradat",
+          "text": "Identifikasi akar kata (Fi'il/Isim) dan harakat untuk menentukan makna leksikal yang tepat dari kamus standar. (Fokus kajian: 30 Ungkapan Sehari-hari Bahasa Arab: Ucapan Selamat, Permohonan, dan Doa)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Konteks Sintaksis (Tarkib)",
+          "text": "Perhatikan hubungan Subjek-Predikat (Mubtada'-Khabar atau Fi'il-Fa'il) agar struktur terjemahan tidak tertukar. (Fokus kajian: 30 Ungkapan Sehari-hari Bahasa Arab: Ucapan Selamat, Permohonan, dan Doa)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Frasa Idiomatik",
+          "text": "Sesuaikan idiom dan ungkapan khas Arab ke dalam padanan bahasa Indonesia yang santun, luwes, dan mudah dipahami. (Fokus kajian: 30 Ungkapan Sehari-hari Bahasa Arab: Ucapan Selamat, Permohonan, dan Doa)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Verifikasi Keutuhan Pesan Kalimat",
+          "text": "Baca ulang hasil terjemahan untuk memastikan makna asli tersampaikan secara akurat tanpa pengurangan informasi. (Fokus kajian: 30 Ungkapan Sehari-hari Bahasa Arab: Ucapan Selamat, Permohonan, dan Doa)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel 25 ungkapan percakapan sehari-hari bahasa Arab yang paling sering digunakan untuk etika santun (seperti: selamat pagi dan jawabannya, selamat datang, terima kasih dan sama-sama, mohon maaf, semoga lekas sembuh, sampai jumpa, selamat beristirahat, dan doa keberkahan). Lengkapi dengan teks Arab berharakat, cara baca latin, dan arti bahasa Indonesia!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa Arab-Indonesia kontekstual dengan ketepatan harakat lafadz, pemaknaan gramatikal nahwu, dan keluwesan gaya bahasa. Disusun spesifik untuk studi kasus: \"Sajikan tabel 25 ungkapan percakapan sehari-hari bahasa Arab yang p...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5795,23 +5795,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Kamus Paribasan Jawa Populer Beserta Makna dan Nilai Filosofisnya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Kamus Paribasan Jawa Populer Beserta Makna dan Nilai Filosofisnya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Kamus Paribasan Jawa Populer Beserta Makna dan Nilai Filosofisnya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Kamus Paribasan Jawa Populer Beserta Makna dan Nilai Filosofisnya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan kumpulan 25 paribasan Jawa populer beserta arti harfiah dan makna kiasannya untuk tugas muatan lokal bahasa Jawa kelas 8 SMP (seperti: 'Becik ketitik ala ketara', 'Jer basuki mawa beya', 'Mikul dhuwur mendhem jero', 'Rukun agawe santosa crah agawe bubrah', 'Adigang adigung adiguna'). Jelaskan pula perbedaan mendasar antara paribasan, bebasan, dan saloka!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Sajikan kumpulan 25 paribasan Jawa populer beserta arti harfiah dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5827,23 +5827,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Kamus Babasan dan Paribasa Sunda Lengkap Disertai Contoh Kalimat)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Kamus Babasan dan Paribasa Sunda Lengkap Disertai Contoh Kalimat)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Kamus Babasan dan Paribasa Sunda Lengkap Disertai Contoh Kalimat)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Kamus Babasan dan Paribasa Sunda Lengkap Disertai Contoh Kalimat)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan daftar 25 babasan jeung paribasa Sunda yang sering keluar dalam ujian sekolah Basa Sunda SMP/SMA: (1) Babasan sipat jalma (conto: amis budi, hampang leungeun, heuras genggerong, panjang leungeun), (2) Paribasa pituduh hade (conto: cikaracak ninggang batu laun-laun jadi legok), (3) Hartina dina basa Indonesia dan contona larapna dina kalimah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Buatkan daftar 25 babasan jeung paribasa Sunda yang sering keluar d...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5859,23 +5859,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Araraning Perangan Awak Basa Jawa Krama Inggil: Nama Bagian Tubuh)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Araraning Perangan Awak Basa Jawa Krama Inggil: Nama Bagian Tubuh)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Araraning Perangan Awak Basa Jawa Krama Inggil: Nama Bagian Tubuh)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Araraning Perangan Awak Basa Jawa Krama Inggil: Nama Bagian Tubuh)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan tabel lengkap 30 araraning perangan awak (nama anggota tubuh) dalam bahasa Jawa: dari tingkat Ngoko, Krama Madya, hingga Krama Inggil (seperti kepala, mata, hidung, telinga, bibir, gigi, leher, tangan, jari, perut, kaki, rambut). Berikan contoh kalimat penerapan yang tepat untuk menghormati orang tua!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Sajikan tabel lengkap 30 araraning perangan awak (nama anggota tubu...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5891,23 +5891,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Contoh Pantun Bahasa Banjar (Madihin) Lucu dan Nasihat Beserta Terjemahan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Contoh Pantun Bahasa Banjar (Madihin) Lucu dan Nasihat Beserta Terjemahan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Contoh Pantun Bahasa Banjar (Madihin) Lucu dan Nasihat Beserta Terjemahan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Contoh Pantun Bahasa Banjar (Madihin) Lucu dan Nasihat Beserta Terjemahan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 10 bait pantun bahasa Banjar (pantun Madihin) bertema nasihat menuntut ilmu dan pantun jenaka untuk tugas muatan lokal sekolah: Lengkapi dengan teks bahasa Banjar pituin yang berirama ab-ab, terjemahan arti dalam bahasa Indonesia, dan penjelasan kosa kata khas Banjar (seperti: ulun, pian, kada, bungas, kawa, harat)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Buatkan 10 bait pantun bahasa Banjar (pantun Madihin) bertema nasih...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5923,23 +5923,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Kosakata Pokok",
+          "text": "Pahami makna kalimat asal dan pilih padanan kosakata dalam bahasa daerah sasaran (Jawa, Sunda, Minang, Batak, dll.). (Fokus kajian: Panduan Membaca dan Menulis Aksara Bali: Pasang Aksara dan Pangangge)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penetapan Tingkat Tutur Bahasa",
+          "text": "Tentukan tingkat kesopanan bahasa yang dikehendaki (misal: Jawa Ngoko vs Krama Inggil, atau Sunda Loma vs Lemes). (Fokus kajian: Panduan Membaca dan Menulis Aksara Bali: Pasang Aksara dan Pangangge)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyelarasan Idiom & Partikel Budaya",
+          "text": "Sertakan partikel penegas lokal yang lazim digunakan penutur asli agar hasil terjemahan terdengar alami dan tidak kaku. (Fokus kajian: Panduan Membaca dan Menulis Aksara Bali: Pasang Aksara dan Pangangge)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pemeriksaan Keselarasan Makna",
+          "text": "Pastikan pesan kalimat menghormati norma kesantunan adat serta bebas dari salah tafsir kultural. (Fokus kajian: Panduan Membaca dan Menulis Aksara Bali: Pasang Aksara dan Pangangge)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan panduan lengkap penulisan Aksara Bali untuk tugas muatan lokal siswa sekolah di Bali: (1) Tabel 18 Aksara Wianjana (Ha-Na-Ca-Ra-Ka...) beserta gantungan dan gempelannya, (2) Pangangge Swara (Tedung, Ulu, Suku, Taling, Taling Tedung, Pepet), (3) Pangangge Tengenan (Cecek = ng, Surang = r, Bisah = h, Adeg-adeg = pemati huruf)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Terjemahan bahasa daerah Nusantara dengan penghormatan pada tingkatan tutur (unggah-ungguh/undak-usuk) dan keaslian dialek budaya lokal. Disusun spesifik untuk studi kasus: \"Sajikan panduan lengkap penulisan Aksara Bali untuk tugas muatan lo...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5955,23 +5955,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Panduan Setting Sistem Bahan Bakar Karburator dan Injeksi EFI Sepeda Motor)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Panduan Setting Sistem Bahan Bakar Karburator dan Injeksi EFI Sepeda Motor)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Panduan Setting Sistem Bahan Bakar Karburator dan Injeksi EFI Sepeda Motor)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Panduan Setting Sistem Bahan Bakar Karburator dan Injeksi EFI Sepeda Motor)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan langkah kerja praktikum tune-up sistem bahan bakar sepeda motor untuk siswa SMK Teknik Bisnis Sepeda Motor (TBSM): (1) Cara setting pilot screw karburator untuk mendapatkan putaran stasioner (idle) ideal 1.400 RPM, (2) Membaca warna elektroda busi (campuran kaya vs kurus), (3) Langkah reset Throttle Position Sensor (TPS) dan membaca kode MIL injeksi EFI!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Jelaskan langkah kerja praktikum tune-up sistem bahan bakar sepeda ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -5987,23 +5987,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Modul Praktikum Jaringan Komputer: Konfigurasi VLAN dan Static Routing MikroTik)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Modul Praktikum Jaringan Komputer: Konfigurasi VLAN dan Static Routing MikroTik)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Modul Praktikum Jaringan Komputer: Konfigurasi VLAN dan Static Routing MikroTik)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Modul Praktikum Jaringan Komputer: Konfigurasi VLAN dan Static Routing MikroTik)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan panduan modul praktikum konfigurasi jaringan komputer untuk siswa SMK TKJ kelas 11: (1) Konsep VLAN dan manfaat segmentasi broadcast domain, (2) Langkah konfigurasi VLAN 10 (Siswa) dan VLAN 20 (Guru) pada Switch Routerboard MikroTik, (3) Konfigurasi port Trunking dan Access, (4) Perintah CLI static routing dan pengujian paket ping!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Buatkan panduan modul praktikum konfigurasi jaringan komputer untuk...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6019,23 +6019,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Panduan 12 Standar Potongan Sayuran (Vegetable Cuts) dan Teknik Dasar Memasak)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Panduan 12 Standar Potongan Sayuran (Vegetable Cuts) dan Teknik Dasar Memasak)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Panduan 12 Standar Potongan Sayuran (Vegetable Cuts) dan Teknik Dasar Memasak)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Panduan 12 Standar Potongan Sayuran (Vegetable Cuts) dan Teknik Dasar Memasak)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi dasar pengolahan makanan untuk siswa SMK Tata Boga (Kuliner) kelas 10: (1) 10 jenis potongan sayuran standar kuliner internasional beserta dimensi ukuran milimeternya (Julienne, Brunoise, Batonnet, Jardiniere, Paysanne, Chiffonade, Macedoine), (2) Perbedaan teknik pengolahan Moist Heat (boiling, poaching, steaming) vs Dry Heat (roasting, baking, grilling)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Jelaskan materi dasar pengolahan makanan untuk siswa SMK Tata Boga ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6051,23 +6051,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: Modul Dasar Seni dan Desain Grafis: Nirmana 2D, Tipografi, dan Psikologi Warna)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: Modul Dasar Seni dan Desain Grafis: Nirmana 2D, Tipografi, dan Psikologi Warna)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: Modul Dasar Seni dan Desain Grafis: Nirmana 2D, Tipografi, dan Psikologi Warna)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: Modul Dasar Seni dan Desain Grafis: Nirmana 2D, Tipografi, dan Psikologi Warna)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan panduan modul praktikum Dasar Desain Grafis untuk siswa SMK DKV kelas 10: (1) Konsep dasar Nirmana 2 Dimensi (titik, garis, bidang, tekstur, irama keseimbangan), (2) Perbedaan ruang warna cetak CMYK versus tampilan digital RGB, (3) Anatomi tipografi (serif, sans-serif, kerning, leading), (4) Penerapan hierarki visual dalam merancang poster promosi!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Buatkan panduan modul praktikum Dasar Desain Grafis untuk siswa SMK...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6083,23 +6083,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penerapan Standar Keselamatan (K3LH)",
+          "text": "Identifikasi alat pelindung diri (APD) yang wajib digunakan serta potensi bahaya kerja sebelum memulai tindakan teknis. (Fokus kajian: SOP Pengoperasian Mesin Bubut Konvensional dan Teknik Pembubutan Muka (Facing))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pembacaan Diagram & Spesifikasi Alat",
+          "text": "Pahami wiring diagram kelistrikan, skema sistem, atau arsitektur kode program sesuai standar kompetensi keahlian. (Fokus kajian: SOP Pengoperasian Mesin Bubut Konvensional dan Teknik Pembubutan Muka (Facing))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pelaksanaan Langkah Kerja Berurutan",
+          "text": "Jelaskan langkah demi langkah pengerjaan teknis secara kronologis dan presisi sesuai petunjuk manual industri. (Fokus kajian: SOP Pengoperasian Mesin Bubut Konvensional dan Teknik Pembubutan Muka (Facing))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pengujian Fungsi & Lembar Verifikasi",
+          "text": "Lakukan inspeksi hasil perakitan/pemrograman untuk memastikan seluruh parameter sistem bekerja normal dan aman. (Fokus kajian: SOP Pengoperasian Mesin Bubut Konvensional dan Teknik Pembubutan Muka (Facing))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan modul praktikum teknik pemesinan bubut konvensional untuk siswa SMK Teknik Pemesinan (TPM) kelas 11: (1) Komponen utama mesin bubut (kepala tetap/chuck, eretan alas, eretan melintang, kepala lepas/tailstock), (2) Rumus menghitung kecepatan putaran mesin RPM (n = (1000 × Cs) / (π × d)), (3) Langkah kerja pembubutan muka (facing) dan pembubutan rata poros silindris!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan prosedur teknis kejuruan SMK berbasis standar operasional prosedur (SOP) bengkel/industri, K3LH, dan diagram kerja praktis. Disusun spesifik untuk studi kasus: \"Jelaskan modul praktikum teknik pemesinan bubut konvensional untuk ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6115,23 +6115,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Mengenal Bagian-Bagian Bunga Sempurna dan Fungsinya untuk Pelajaran IPA SD)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Mengenal Bagian-Bagian Bunga Sempurna dan Fungsinya untuk Pelajaran IPA SD)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Mengenal Bagian-Bagian Bunga Sempurna dan Fungsinya untuk Pelajaran IPA SD)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Mengenal Bagian-Bagian Bunga Sempurna dan Fungsinya untuk Pelajaran IPA SD)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi IPAS kelas 4 SD tentang bagian-bagian bunga sempurna dengan bahasa ramah anak: (1) Mengapa mahkota bunga warnanya indah dan wangi, (2) Bagian bunga jantan (benang sari) dan bagian bunga betina (putik), (3) Fungsi kelopak dan tangkai bunga, (4) Bagaimana lebah membantu proses penyerbukan bunga menjadi buah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi IPAS kelas 4 SD tentang bagian-bagian bunga sempurn...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6147,23 +6147,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Ciri dan Sifat Benda Padat, Cair, dan Gas Disertai Contoh di Rumah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Ciri dan Sifat Benda Padat, Cair, dan Gas Disertai Contoh di Rumah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Ciri dan Sifat Benda Padat, Cair, dan Gas Disertai Contoh di Rumah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Ciri dan Sifat Benda Padat, Cair, dan Gas Disertai Contoh di Rumah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan pelajaran IPA kelas 3 SD tentang sifat dan ciri-ciri 3 wujud benda: (1) Benda Padat (bentuk dan ukuran tetap, bisa digenggam seperti pensil dan buku), (2) Benda Cair (bentuk berubah mengikuti wadah, mengalir dari tempat tinggi ke rendah seperti air susu), (3) Benda Gas (tidak terlihat tapi bisa dirasakan, mengisi seluruh ruangan seperti udara balon)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan pelajaran IPA kelas 3 SD tentang sifat dan ciri-ciri 3 wuj...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6179,23 +6179,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Perbedaan Hak dan Kewajiban Anak di Rumah dan di Sekolah Menurut Pancasila)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Perbedaan Hak dan Kewajiban Anak di Rumah dan di Sekolah Menurut Pancasila)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Perbedaan Hak dan Kewajiban Anak di Rumah dan di Sekolah Menurut Pancasila)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Perbedaan Hak dan Kewajiban Anak di Rumah dan di Sekolah Menurut Pancasila)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi Pendidikan Pancasila kelas 4 SD tentang Hak dan Kewajiban anak dengan bahasa yang mudah: (1) Apa perbedaan arti Hak dan Kewajiban, (2) 5 contoh Hak anak di rumah dan di sekolah (kasih sayang, makan bergizi, diajar guru), (3) 5 contoh Kewajiban anak di rumah dan di sekolah (merapikan tempat tidur, mengerjakan PR, menaati tata tertib), (4) Mengapa kewajiban harus dilaksanakan terlebih dahulu!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi Pendidikan Pancasila kelas 4 SD tentang Hak dan Kew...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6211,23 +6211,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Menjelajah Tata Surya: Mengenal Urutan 8 Planet Mengelilingi Matahari)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Menjelajah Tata Surya: Mengenal Urutan 8 Planet Mengelilingi Matahari)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Menjelajah Tata Surya: Mengenal Urutan 8 Planet Mengelilingi Matahari)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Menjelajah Tata Surya: Mengenal Urutan 8 Planet Mengelilingi Matahari)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi IPAS kelas 5 SD tentang sistem tata surya dengan cerita petualangan seru antariksa: (1) Matahari sebagai pusat tata surya yang sangat panas dan besar, (2) Urutan 8 planet dari yang terdekat sampai yang terjauh (Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus), (3) Jembatan keledai singkatan lucu untuk mudah menghafalnya, (4) Mengapa Pluto tidak lagi disebut planet!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi IPAS kelas 5 SD tentang sistem tata surya dengan ce...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6243,23 +6243,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyederhanaan Konsep dengan Analogi",
+          "text": "Jelaskan arti kata menggunakan contoh benda atau kegiatan yang sering dilihat anak di rumah atau sekolah. (Fokus kajian: Mengapa Gempa Bumi dan Gunung Meletus Terjadi? Sains Sederhana untuk Anak)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penggunaan Kalimat Pendek & Ceria",
+          "text": "Susun penjelasan dengan bahasa santun, ramah, dan bebas dari istilah ilmiah yang membingungkan anak-anak. (Fokus kajian: Mengapa Gempa Bumi dan Gunung Meletus Terjadi? Sains Sederhana untuk Anak)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Pemberian Contoh Penggunaan Nyata",
+          "text": "Tuliskan contoh kalimat sederhana bagaimana kata tersebut digunakan saat berbicara dengan teman atau guru. (Fokus kajian: Mengapa Gempa Bumi dan Gunung Meletus Terjadi? Sains Sederhana untuk Anak)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Kuis Mini & Fakta Menyenangkan",
+          "text": "Sajikan satu fakta unik seru seputar kata tersebut untuk memancing rasa ingin tahu dan kegemaran membaca anak. (Fokus kajian: Mengapa Gempa Bumi dan Gunung Meletus Terjadi? Sains Sederhana untuk Anak)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi sains IPAS kelas 4 SD tentang fenomena gempa bumi dan gunung meletus dengan bahasa santai dan tidak menakutkan: (1) Mengapa lantai tanah bisa bergoyang saat gempa (analogi lempeng bumi seperti kepingan puzzle yang bergeser), (2) Mengapa gunung berapi meletus mengeluarkan lava (analogi botol soda yang dikocok lalu dibuka tutupnya), (3) 3 tips pintar menyelamatkan diri saat terjadi gempa di sekolah (Drop, Cover, Hold On)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Penjelasan konsep edukatif ramah anak dengan analogi benda sehari-hari, bahasa ceria tanpa istilah rumit, dan fakta menyenangkan. Disusun spesifik untuk studi kasus: \"Jelaskan materi sains IPAS kelas 4 SD tentang fenomena gempa bumi d...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6275,23 +6275,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Panduan & Contoh Penulisan Tinjauan Pustaka Makalah Sains)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Panduan & Contoh Penulisan Tinjauan Pustaka Makalah Sains)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Panduan & Contoh Penulisan Tinjauan Pustaka Makalah Sains)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Panduan & Contoh Penulisan Tinjauan Pustaka Makalah Sains)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan draf tinjauan pustaka untuk makalah biologi SMA dengan topik 'Pengaruh Intensitas Cahaya terhadap Laju Fotosintesis Tanaman Hydrilla': sertakan teori klorofil, persamaan reaksi fotosintesis, faktor cahaya, dan perbandingan 2 studi pustaka relevan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan draf tinjauan pustaka untuk makalah biologi SMA dengan topi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6307,23 +6307,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Standar Format Halaman Judul dan Cover Makalah Resmi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Standar Format Halaman Judul dan Cover Makalah Resmi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Standar Format Halaman Judul dan Cover Makalah Resmi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Standar Format Halaman Judul dan Cover Makalah Resmi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan susunan teks cover makalah kelompok mata pelajaran Sosiologi kelas 11: Judul 'Dampak Polarisasi Media Sosial terhadap Kohesi Pelajar', nama 4 anggota kelompok beserta NISN, nama guru pembimbing Dra. Hj. Ratna Juwita, M.Pd., dan data instansi SMA Negeri 1 Sukamaju 2026.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan susunan teks cover makalah kelompok mata pelajaran Sosiolog...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6339,23 +6339,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Penyusunan Metodologi Penulisan Makalah Berbasis Studi Pustaka)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Penyusunan Metodologi Penulisan Makalah Berbasis Studi Pustaka)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Penyusunan Metodologi Penulisan Makalah Berbasis Studi Pustaka)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Penyusunan Metodologi Penulisan Makalah Berbasis Studi Pustaka)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tuliskan draf Bab 3 Metodologi Penulisan untuk makalah studi pustaka berjudul 'Analisis Transisi Energi Baru Terbarukan di Indonesia': jelaskan jenis penelitian deskriptif kualitatif, kriteria inklusi jurnal 2020-2026, teknik sintesis komparatif, dan pengecekan keabsahan data.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Tuliskan draf Bab 3 Metodologi Penulisan untuk makalah studi pustak...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6371,23 +6371,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Teknik Menulis Analisis & Pembahasan Bab 4 Makalah Ilmu Sosial)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Teknik Menulis Analisis & Pembahasan Bab 4 Makalah Ilmu Sosial)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Teknik Menulis Analisis & Pembahasan Bab 4 Makalah Ilmu Sosial)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Teknik Menulis Analisis & Pembahasan Bab 4 Makalah Ilmu Sosial)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Bantu saya menyusun Bab 4 Pembahasan makalah Sosiologi mengenai 'Perilaku Konsumtif Remaja Akibat Algoritma Flash Sale E-Commerce': uraikan analisis data wawancara 5 siswa, kaitkan dengan teori Konsumsi Simbolik Jean Baudrillard, dan sajikan solusi edukasi literasi finansial.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Bantu saya menyusun Bab 4 Pembahasan makalah Sosiologi mengenai 'Pe...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6403,23 +6403,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penyusunan Bab I: Latar Belakang & Masalah",
+          "text": "Uraikan fenomena kesenjangan yang terjadi, batasan masalah, serta tujuan penulisan makalah secara runtut. (Fokus kajian: Format Standar Bagian Lampiran dan Riwayat Hidup Penyusun Makalah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Bab II: Tinjauan Teoretis",
+          "text": "Kumpulkan definisi konsep dari buku rujukan atau jurnal ilmiah terakreditasi untuk memperkuat landasan argumen. (Fokus kajian: Format Standar Bagian Lampiran dan Riwayat Hidup Penyusun Makalah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Bab III: Pembahasan & Analisis",
+          "text": "Bedah rumusan masalah menggunakan pisau analisis teori, lengkapi dengan data lapangan atau studi kasus konkret. (Fokus kajian: Format Standar Bagian Lampiran dan Riwayat Hidup Penyusun Makalah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Bab IV: Simpulan & Rekomendasi",
+          "text": "Rangkum temuan pokok menjadi butir simpulan ringkas, berikan saran solutif, dan cantumkan daftar pustaka resmi. (Fokus kajian: Format Standar Bagian Lampiran dan Riwayat Hidup Penyusun Makalah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan contoh format Lampiran 1 (Pedoman Wawancara), Lampiran 2 (Dokumentasi Kegiatan), dan Daftar Riwayat Hidup (Curriculum Vitae ringkas) untuk makalah akhir tugas sekolah.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Kerangka draf makalah akademik lengkap mencakup pendahuluan, rumusan masalah, tinjauan pustaka, pembahasan analitis, dan daftar pustaka. Disusun spesifik untuk studi kasus: \"Buatkan contoh format Lampiran 1 (Pedoman Wawancara), Lampiran 2 (D...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6435,23 +6435,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Cara Merumuskan Batasan Masalah dalam Karya Tulis Ilmiah Remaja)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Cara Merumuskan Batasan Masalah dalam Karya Tulis Ilmiah Remaja)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Cara Merumuskan Batasan Masalah dalam Karya Tulis Ilmiah Remaja)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Cara Merumuskan Batasan Masalah dalam Karya Tulis Ilmiah Remaja)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rumusan batasan masalah untuk proposal Karya Ilmiah Remaja (KIR) bidang lingkungan hidup dengan tema 'Pemanfaatan Limbah Kulit Pisang Kepok sebagai Bahan Baku Bioplastik Ramah Lingkungan'. Tentukan batasan jenis kulit, konsentrasi gliserol, dan uji mekanik yang dilakukan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Buatkan rumusan batasan masalah untuk proposal Karya Ilmiah Remaja ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6467,23 +6467,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Menyusun Definisi Operasional Variabel Penelitian Karya Ilmiah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Menyusun Definisi Operasional Variabel Penelitian Karya Ilmiah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Menyusun Definisi Operasional Variabel Penelitian Karya Ilmiah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Menyusun Definisi Operasional Variabel Penelitian Karya Ilmiah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel definisi operasional variabel untuk KTI eksperimen sains dengan judul 'Pengaruh Konsentrasi Ekstrak Daun Pepaya terhadap Mortalitas Larva Nyamuk Aedes aegypti': rinci variabel bebas, variabel terikat, dan 3 variabel kontrol beserta satuan ukur dan instrumennya.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Buatkan tabel definisi operasional variabel untuk KTI eksperimen sa...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6499,23 +6499,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Format & Prosedur Bab 3 Metodologi Penelitian Eksperimen Laboratorium)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Format & Prosedur Bab 3 Metodologi Penelitian Eksperimen Laboratorium)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Format & Prosedur Bab 3 Metodologi Penelitian Eksperimen Laboratorium)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Format & Prosedur Bab 3 Metodologi Penelitian Eksperimen Laboratorium)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rancang Bab 3 Metodologi Penelitian untuk KTI kimia-biologi mengenai 'Efektivitas Karbon Aktif Tempurung Kelapa dalam Menurunkan Kadar Logam Berat Timbal (Pb) pada Air Sumur': uraikan alat & bahan, desain eksperimen Rancangan Acak Lengkap (RAL) 4 perlakuan 3 ulangan, alur kerja, dan uji statistik.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Rancang Bab 3 Metodologi Penelitian untuk KTI kimia-biologi mengena...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6531,23 +6531,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Penyajian Grafik Ilmiah dan Teknik Interpretasi Data Hasil Penelitian KTI)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Penyajian Grafik Ilmiah dan Teknik Interpretasi Data Hasil Penelitian KTI)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Penyajian Grafik Ilmiah dan Teknik Interpretasi Data Hasil Penelitian KTI)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Penyajian Grafik Ilmiah dan Teknik Interpretasi Data Hasil Penelitian KTI)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Bantu saya menginterpretasikan data hasil uji kuat tarik bioplastik dari 4 variasi konsentrasi kitosan (1%, 2%, 3%, 4%) dengan hasil berturut-turut 12 MPa, 18 MPa, 25 MPa, dan 21 MPa. Tuliskan teks analisis naratif untuk Bab 4 dan jelaskan mengapa terjadi penurunan pada konsentrasi 4%.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Bantu saya menginterpretasikan data hasil uji kuat tarik bioplastik...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6563,35 +6563,35 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Judul & Masalah Penelitian",
+          "text": "Tentukan variabel penelitian yang dapat diukur, batasan ruang lingkup observasi, serta hipotesis awal. (Fokus kajian: Strategi Sukses Presentasi Sidang KTI dan Menghadapi Dewan Penguji)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Metodologi & Desain Riset",
+          "text": "Uraikan metode pengumpulan data (kualitatif/kuantitatif/eksperimen), instrumen penelitian, dan teknik analisis data. (Fokus kajian: Strategi Sukses Presentasi Sidang KTI dan Menghadapi Dewan Penguji)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Eksplanasi Temuan & Interpretasi Data",
+          "text": "Sajikan data hasil pengamatan ke dalam tabel/grafik lalu interpretasikan korelasi antar variabel secara logis. (Fokus kajian: Strategi Sukses Presentasi Sidang KTI dan Menghadapi Dewan Penguji)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Sintesis Kesimpulan & Implikasi Akademik",
+          "text": "Tarik kesimpulan ilmiah yang menjawab pertanyaan penelitian dan susun daftar referensi berstandar APA/IEEE. (Fokus kajian: Strategi Sukses Presentasi Sidang KTI dan Menghadapi Dewan Penguji)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Berikan panduan persiapan sidang KTI untuk siswa: susunan 8 slide presentasi ringkas, 5 pertanyaan penguji yang paling sering muncul tentang metodologi dan bias riset, serta cara menjawab bila data hasil eksperimen tidak sesuai hipotesis awal.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur karya tulis ilmiah (KTI) metodologis berbasis kaidah saintifik, identifikasi variabel, dan sistematika penulisan laporan penelitian. Disusun spesifik untuk studi kasus: \"Berikan panduan persiapan sidang KTI untuk siswa: susunan 8 slide p...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
   {
     "slug": "parafrase-jurnal-nasional-sinta-turnitin",
     "toolId": "parafrase",
-    "title": "Parafrase Jurnal Sinta Lolos Uji Turnitin & Bebas Plagiasi | TugasMu",
-    "description": "Teknik memparafrase artikel jurnal nasional terakreditasi Sinta agar lolos cek kesamaan kata (similarity index) Turnitin di bawah 15-20% secara etis.",
-    "h1": "Teknik Parafrase Artikel Jurnal Sinta untuk Menurunkan Similarity Turnitin",
+    "title": "Parafrase Jurnal Sinta Sesuai Kaidah EYD & Standar Sitasi | TugasMu",
+    "description": "Teknik memparafrase artikel jurnal nasional terakreditasi Sinta agar memenuhi standar indeks kesamaan ilmiah di bawah 15-20% secara etis.",
+    "h1": "Teknik Parafrase Artikel Jurnal Sinta dengan Sitasi Tepat",
     "subtitle": "Ubah struktur kalimat kutipan jurnal tanpa mengubah substansi ide ilmiah aslinya. Aman dari plagiarisme mosaik.",
-    "initialPrompt": "Parafrasekan kutipan jurnal Sinta 2 ini agar lolos uji Turnitin: 'Penerapan model blended learning terbukti secara signifikan meningkatkan kemandirian belajar dan hasil evaluasi kognitif mahasiswa di era pasca-pandemi (Prasetyo & Wijaya, 2023)'.",
-    "explanation": "<h2>Menghindari Jebakan Plagiarisme Mosaik pada Sitasi Jurnal</h2><p>Banyak siswa dan mahasiswa mengira bahwa mengganti dua atau tiga kata dengan sinonim sudah cukup untuk memparafrase teks jurnal. Faktanya, algoritma Turnitin modern dapat mendeteksi pola susunan frasa (string matching) yang sama, yang dikenal sebagai <em>plagiarisme mosaik</em>.</p><p>Teknik parafrase ilmiah sejati melibatkan tiga langkah restrukturisasi: (1) <strong>Pahami Inti Pesan</strong> tanpa melihat teks asli; (2) <strong>Ubah Konstruksi Kalimat</strong> dari pasif menjadi aktif atau sebaliknya; dan (3) <strong>Gunakan Variasi Diksi Formal</strong> yang setara konteks maknanya. Selalu sertakan sitasi rujukan (nama penulis dan tahun) karena memparafrase tanpa menyebutkan sumber tetaplah pelanggaran hak kekayaan intelektual.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
+    "initialPrompt": "Parafrasekan kutipan jurnal Sinta 2 ini agar sesuai kaidah EYD dan standar sitasi: 'Penerapan model blended learning terbukti secara signifikan meningkatkan kemandirian belajar dan hasil evaluasi kognitif mahasiswa di era pasca-pandemi (Prasetyo & Wijaya, 2023)'.",
+    "explanation": "<h2>Menghindari Jebakan Plagiarisme Mosaik pada Sitasi Jurnal</h2><p>Banyak siswa dan mahasiswa mengira bahwa mengganti dua atau tiga kata dengan sinonim sudah cukup untuk memparafrase teks jurnal. Faktanya, sistem analisis kesamaan teks akademik modern dapat mendeteksi pola susunan frasa (string matching) yang sama, yang dikenal sebagai <em>plagiarisme mosaik</em>.</p><p>Teknik parafrase ilmiah sejati melibatkan tiga langkah restrukturisasi: (1) <strong>Pahami Inti Pesan</strong> tanpa melihat teks asli; (2) <strong>Ubah Konstruksi Kalimat</strong> dari pasif menjadi aktif atau sebaliknya; dan (3) <strong>Gunakan Variasi Diksi Formal</strong> yang setara konteks maknanya. Selalu sertakan sitasi rujukan (nama penulis dan tahun) karena memparafrase tanpa menyebutkan sumber tetaplah pelanggaran hak kekayaan intelektual.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
     "solution": {
       "steps": [
         {
@@ -6608,7 +6608,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6640,7 +6640,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6672,7 +6672,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6704,7 +6704,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6736,7 +6736,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6768,7 +6768,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6800,7 +6800,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6815,7 +6815,7 @@ export const PSEO_DATA: PseoPageData[] = [
     "h1": "Sintesis & Parafrase Multi-Sumber pada Kajian Pustaka Karya Ilmiah",
     "subtitle": "Satukan beberapa kutipan peneliti yang berbeda menjadi satu benang merah argumen orisinal yang berkelas.",
     "initialPrompt": "Sintesiskan dan parafrasekan pandangan 3 peneliti mengenai kepemimpinan transformasional berikut (Bass, 1990; Northouse, 2018; Yukl, 2013) menjadi satu paragraf sintesis teori yang padu untuk kajian pustaka.",
-    "explanation": "<h2>Tingkatan Tertinggi Parafrase: Sintesis Antar-Penulis</h2><p>Kajian pustaka yang berkualitas tinggi tidak menyusun literatur secara berurutan layaknya gerbong kereta (Paragraf A menurut Si X, Paragraf B menurut Si Y). Standar akademik tertinggi menuntut <strong>sintesis multi-sumber</strong>.</p><p>Caranya: Kelompokkan peneliti berdasarkan kesamaan atau pertentangan gagasan mereka. Tulislah gagasan utamanya terlebih dahulu, baru sebutkan para ilmuwan yang mendukung gagasan tersebut di dalam kurung kurawal sitasi: <em>'Kepemimpinan transformasional secara konsisten dipandang sebagai katalisator inovasi organisasi melalui stimulasi intelektual bawahan (Bass, 1990; Northouse, 2018).'</em> Teknik ini secara otomatis memangkas skor similarity Turnitin hingga ke titik terendah.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
+    "explanation": "<h2>Tingkatan Tertinggi Parafrase: Sintesis Antar-Penulis</h2><p>Kajian pustaka yang berkualitas tinggi tidak menyusun literatur secara berurutan layaknya gerbong kereta (Paragraf A menurut Si X, Paragraf B menurut Si Y). Standar akademik tertinggi menuntut <strong>sintesis multi-sumber</strong>.</p><p>Caranya: Kelompokkan peneliti berdasarkan kesamaan atau pertentangan gagasan mereka. Tulislah gagasan utamanya terlebih dahulu, baru sebutkan para ilmuwan yang mendukung gagasan tersebut di dalam kurung kurawal sitasi: <em>'Kepemimpinan transformasional secara konsisten dipandang sebagai katalisator inovasi organisasi melalui stimulasi intelektual bawahan (Bass, 1990; Northouse, 2018).'</em> Teknik ini secara efektif menyelaraskan orisinalitas naskah akademik hingga ke titik terendah.</p>\n\n<div class=\"mt-8 pt-6 border-t border-slate-200\">\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">Bedah Konsep & Variasi Kasus Pembelajaran</h3>\n  <p class=\"text-slate-600 leading-relaxed mb-4\">\n    Pada teks kutipan ilmiah, sebutkan nama penulis dan tahun terbit referensi di awal atau akhir kalimat hasil parafrase. Penguasaan materi secara menyeluruh mengharuskan kamu untuk tidak sekadar menghafal hasil akhir, melainkan memahami bagaimana alur logika ini bekerja dari awal hingga akhir. Dalam kurikulum sekolah saat ini (Kurikulum Merdeka), guru lebih menilai cara berpikir analitis dan runtutan logika pengerjaan daripada sekadar angka atau jawaban instan.\n  </p>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Strategi Praktis Belajar Mandiri di Rumah</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li><strong>Latihan Mandiri dengan Angka Baru:</strong> Setelah membaca contoh pengerjaan di atas, cobalah ganti angka atau variasikan kalimat stimulus untuk menguji apakah kamu benar-benar memahami rumusnya tanpa melihat kunci jawaban.</li>\n    <li><strong>Tuliskan Langkah Runtun:</strong> Biasakan menuliskan \"Diketahui, Ditanyakan, Jawab\" secara terstruktur pada lembar jawaban ujian sekolah untuk meminimalisasi pengurangan poin oleh guru.</li>\n    <li><strong>Gunakan Bimbingan AI Sebagai Verifikator:</strong> Manfaatkan tool asisten AI TugasMu di atas sebagai sarana memeriksa apakah hitungan dan kalimatmu sudah sesuai kaidah sebelum tugas dikumpulkan.</li>\n  </ul>\n  <h3 class=\"text-xl font-heading font-bold text-slate-800 mb-3\">3 Kesalahan Umum Siswa Saat Mengerjakan Tugas/Ujian</h3>\n  <ul class=\"list-disc pl-5 space-y-2 text-slate-600 mb-4\">\n    <li>Patchwriting: hanya mengganti 1-2 kata sementara susunan kalimat tetap persis sama.</li>\n    <li>Mengubah makna esensial atau data statistik dari sumber asli saat mencari sinonim.</li>\n    <li>Lupa menyertakan sitasi sumber rujukan.</li>\n  </ul>\n  <p class=\"text-slate-600 text-sm italic\">\n    💡 <strong>Catatan Kakak Kelas:</strong> Jika kamu menemui variasi soal serupa dengan angka atau sudut pandang berbeda, gunakan kalkulator dan asisten AI TugasMu di atas untuk memverifikasi langkah pengerjaanmu secara bertahap.\n  </p>\n</div>",
     "solution": {
       "steps": [
         {
@@ -6832,7 +6832,7 @@ export const PSEO_DATA: PseoPageData[] = [
         },
         {
           "name": "Pemeriksaan Skor Similaritas",
-          "text": "Pastikan rangkaian kata yang identik berturut-turut tidak melebihi 3-4 kata untuk lolos uji Turnitin."
+          "text": "Gunakan struktur kalimat mandiri dengan pola SPOK yang kohesif dan selalu cantumkan referensi pengarang."
         }
       ],
       "result": "Teks berhasil diparafrase dengan struktur baru, gaya bahasa segar, dan siap lolos uji plagiarisme.",
@@ -6851,23 +6851,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Intisari Materi Sistem Tata Surya & Karakteristik Bumi SMP)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Intisari Materi Sistem Tata Surya & Karakteristik Bumi SMP)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Intisari Materi Sistem Tata Surya & Karakteristik Bumi SMP)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Intisari Materi Sistem Tata Surya & Karakteristik Bumi SMP)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rangkuman intisari materi IPA SMP bab Tata Surya dan Lapisan Bumi: (1) Perbedaan rotasi vs revolusi bumi beserta 4 dampak masing-masing, (2) Urutan 8 planet dan sabuk asteroid, (3) Lapisan atmosfer dari troposfer hingga eksosfer, (4) Struktur interior bumi (kerak, mantel, inti). Buat dalam format poin-poin hafalan cepat.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Buatkan rangkuman intisari materi IPA SMP bab Tata Surya dan Lapisa...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6883,23 +6883,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Komprehensif Teori Gas Ideal & Hukum Termodinamika)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Komprehensif Teori Gas Ideal & Hukum Termodinamika)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Komprehensif Teori Gas Ideal & Hukum Termodinamika)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Komprehensif Teori Gas Ideal & Hukum Termodinamika)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkumkan rumus dan konsep pokok Fisika SMA kelas 11 bab Termodinamika: (1) Persamaan gas ideal PV = nRT dan PV = NkT, (2) Tabel perbandingan 4 proses termodinamika (Isotermal, Isobarik, Isokhorik, Adiabatik) untuk nilai W, Q, dan ΔU, (3) Hukum I Termodinamika (Q = W + ΔU), (4) Rumus efisiensi mesin Carnot.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkumkan rumus dan konsep pokok Fisika SMA kelas 11 bab Termodina...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6915,23 +6915,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Kronologis Sejarah Indonesia: Masa Orde Baru Menuju Reformasi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Kronologis Sejarah Indonesia: Masa Orde Baru Menuju Reformasi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Kronologis Sejarah Indonesia: Masa Orde Baru Menuju Reformasi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Kronologis Sejarah Indonesia: Masa Orde Baru Menuju Reformasi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan ringkasan kronologis sejarah Indonesia kelas 12 materi Transisi Orde Baru ke Reformasi: (1) Latar belakang lahirnya Orde Baru dan Supersemar, (2) Program Pembangunan Lima Tahun (Repelita) dan Dwifungsi ABRI, (3) Faktor penyebab krisis moneter 1997-1998, (4) Kronologi tuntutan reformasi gerakan mahasiswa hingga pengunduran diri Presiden Soeharto 21 Mei 1998.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Buatkan ringkasan kronologis sejarah Indonesia kelas 12 materi Tran...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6947,23 +6947,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Intisari Teori Asam Basa dan Prosedur Titrasi Kimia)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Intisari Teori Asam Basa dan Prosedur Titrasi Kimia)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Intisari Teori Asam Basa dan Prosedur Titrasi Kimia)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Intisari Teori Asam Basa dan Prosedur Titrasi Kimia)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkumkan materi Kimia SMA bab Asam Basa dan Titrasi: (1) Perbandingan 3 teori asam basa (Arrhenius, Bronsted-Lowry, Lewis), (2) Rumus hitung pH asam kuat, basa kuat, asam lemah (Ka), dan basa lemah (Kb), (3) Pengertian titik ekuivalen vs titik akhir titrasi, (4) Rumus netralisasi titrasi V1 x M1 x n1 = V2 x M2 x n2.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkumkan materi Kimia SMA bab Asam Basa dan Titrasi: (1) Perbandi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -6979,23 +6979,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Konsep Interaksi Sosial dan Peran Lembaga Sosial)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Konsep Interaksi Sosial dan Peran Lembaga Sosial)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Konsep Interaksi Sosial dan Peran Lembaga Sosial)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Konsep Interaksi Sosial dan Peran Lembaga Sosial)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rangkuman ringkas materi Sosiologi kelas 10 tentang Interaksi Sosial: jelaskan 2 syarat interaksi sosial, 6 faktor pendorong psikologis (imitasi hingga empati), bentuk proses asosiatif (kerja sama, akomodasi, asimilasi, akulturasi) vs disosiatif (persaingan, kontravensi, pertikaian), serta 5 lembaga sosial dasar.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Buatkan rangkuman ringkas materi Sosiologi kelas 10 tentang Interak...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7011,23 +7011,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Pemindaian Materi (Skimming & Scanning)",
+          "text": "Baca keseluruhan naskah untuk mengidentifikasi topik bahasan utama dan sub-judul bab pelajaran. (Fokus kajian: Rangkuman Materi Teori dan Penerapan Kedaulatan Negara di Indonesia)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemisahan Gagasan Pokok & Penjelas",
+          "text": "Tandai kalimat utama pada tiap paragraf dan singkirkan kalimat repetitif atau contoh pendukung yang terlalu panjang. (Fokus kajian: Rangkuman Materi Teori dan Penerapan Kedaulatan Negara di Indonesia)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Sintesis Menjadi Poin Intisari",
+          "text": "Tuliskan konsep kunci, definisi istilah, rumus penting, dan kronologi peristiwa ke dalam daftar butir yang padat. (Fokus kajian: Rangkuman Materi Teori dan Penerapan Kedaulatan Negara di Indonesia)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Formulasi Pertanyaan Uji Mandiri",
+          "text": "Susun 2-3 pertanyaan pemantik singkat berdasarkan hasil rangkuman untuk menguji daya ingat dan pemahaman mandiri. (Fokus kajian: Rangkuman Materi Teori dan Penerapan Kedaulatan Negara di Indonesia)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rangkumkan materi PPKn kelas 9 SMP bab Kedaulatan Negara Kesatuan Republik Indonesia: (1) Sifat pokok kedaulatan (asli, permanen, tunggal, tidak terbatas), (2) 5 teori kedaulatan dunia (Tuhan, Raja, Negara, Hukum, Rakyat), (3) Landasan hukum kedaulatan rakyat di Indonesia Pasal 1 ayat (2) UUD 1945, (4) Pembagian kekuasaan Trias Politika pasca-amandemen.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Intisari materi pelajaran padat dan sistematis dalam bentuk poin-poin hafalan efektif untuk mempermudah persiapan ulangan dan ujian. Disusun spesifik untuk studi kasus: \"Rangkumkan materi PPKn kelas 9 SMP bab Kedaulatan Negara Kesatuan R...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7203,23 +7203,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Cara Posting Jurnal Umum ke Buku Besar Bentuk 4 Kolom (Saldo Rangkap))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Cara Posting Jurnal Umum ke Buku Besar Bentuk 4 Kolom (Saldo Rangkap))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Cara Posting Jurnal Umum ke Buku Besar Bentuk 4 Kolom (Saldo Rangkap))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Cara Posting Jurnal Umum ke Buku Besar Bentuk 4 Kolom (Saldo Rangkap))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan format tabel buku besar 4 kolom untuk akun Kas (101) berdasarkan 3 transaksi jurnal umum ini: (1) Setoran modal tunai Rp 10.000.000 (Debit), (2) Pembayaran sewa toko tunai Rp 2.000.000 (Kredit), (3) Penerimaan pendapatan jasa tunai Rp 3.500.000 (Debit). Tampilkan saldo akumulatif per tanggal!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Buatkan format tabel buku besar 4 kolom untuk akun Kas (101) berdas...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7235,23 +7235,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Panduan Lengkap Penyusunan Neraca Lajur 10 Kolom (Worksheet))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Panduan Lengkap Penyusunan Neraca Lajur 10 Kolom (Worksheet))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Panduan Lengkap Penyusunan Neraca Lajur 10 Kolom (Worksheet))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Panduan Lengkap Penyusunan Neraca Lajur 10 Kolom (Worksheet))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan langkah menyusun neraca lajur 10 kolom untuk perusahaan jasa: bagaimana cara memindahkan akun nominal ke kolom Laba/Rugi dan akun riil ke kolom Neraca, serta posisi pencatatan bila perusahaan memperoleh Laba Bersih vs Rugi Bersih!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Jelaskan langkah menyusun neraca lajur 10 kolom untuk perusahaan ja...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7267,23 +7267,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Format & Cara Menyusun Laporan Perubahan Modal (Ekuitas))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Format & Cara Menyusun Laporan Perubahan Modal (Ekuitas))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Format & Cara Menyusun Laporan Perubahan Modal (Ekuitas))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Format & Cara Menyusun Laporan Perubahan Modal (Ekuitas))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan laporan perubahan modal untuk Bengkel Maju Lancar per 31 Desember 2025 dengan data: Modal Awal Rp 50.000.000, Laba Bersih tahun berjalan Rp 18.500.000, Setoran modal tambahan pemilik Rp 5.000.000, dan Penarikan Prive Tn. Joko Rp 3.000.000. Hitung modal akhir!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Buatkan laporan perubahan modal untuk Bengkel Maju Lancar per 31 De...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7299,23 +7299,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Cara Membuat Ayat Jurnal Penutup (Closing Entries) Akhir Periode)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Cara Membuat Ayat Jurnal Penutup (Closing Entries) Akhir Periode)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Cara Membuat Ayat Jurnal Penutup (Closing Entries) Akhir Periode)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Cara Membuat Ayat Jurnal Penutup (Closing Entries) Akhir Periode)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 4 ayat jurnal penutup untuk menutup data keuangan berikut: Pendapatan Jasa Rp 25.000.000, Beban Gaji Rp 8.000.000, Beban Sewa Rp 4.000.000, Beban Listrik Rp 1.500.000, dan Prive Pemilik Rp 2.000.000!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Buatkan 4 ayat jurnal penutup untuk menutup data keuangan berikut: ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -7331,23 +7331,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Transaksi & Bukti Pembukuan",
+          "text": "Analisis jenis transaksi keuangan dari soal (apakah penerimaan kas, penjualan kredit, pembelian perlengkapan, atau beban operasional). (Fokus kajian: Penyusunan Rekonsiliasi Bank dan Koreksi Selisih Saldo Kas)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Posisi Debit & Kredit",
+          "text": "Tentukan akun mana yang bertambah dan berkurang berdasarkan kaidah saldo normal akun (Harta bertambah di Debit, Kewajiban & Modal di Kredit). (Fokus kajian: Penyusunan Rekonsiliasi Bank dan Koreksi Selisih Saldo Kas)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penjurnalan Sistematis",
+          "text": "Catat transaksi ke dalam jurnal umum dengan menyertakan tanggal transaksi, nama akun yang didebit dan dikredit, serta nominal angka yang presisi. (Fokus kajian: Penyusunan Rekonsiliasi Bank dan Koreksi Selisih Saldo Kas)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Posting & Verifikasi Keseimbangan",
+          "text": "Posting mutasi ke akun buku besar terkait dan pastikan total saldo akhir Debit sama persis dengan total saldo Kredit (Balance). (Fokus kajian: Penyusunan Rekonsiliasi Bank dan Koreksi Selisih Saldo Kas)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan rekonsiliasi bank per 31 Juli 2025: Saldo kas menurut buku perusahaan Rp 24.500.000, Saldo menurut rekening koran bank Rp 29.800.000. Terdapat setoran dalam perjalanan Rp 5.000.000, cek beredar Rp 11.200.000, pendapatan jasa giro Rp 350.000, biaya administrasi bank Rp 50.000, dan cek kosong (NSF) dari pelanggan Rp 1.200.000.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Ikhtisar pencatatan akuntansi dan persamaan dasar akuntansi yang seimbang (Aktiva = Pas Kewajiban + Ekuitas) berdasarkan data transaksi. Disusun spesifik untuk studi kasus: \"Buatkan rekonsiliasi bank per 31 Juli 2025: Saldo kas menurut buku ...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8355,23 +8355,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Contoh Proposal Bisnis Jasa Cuci Sepatu (Premium Shoe Cleaning))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Contoh Proposal Bisnis Jasa Cuci Sepatu (Premium Shoe Cleaning))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Contoh Proposal Bisnis Jasa Cuci Sepatu (Premium Shoe Cleaning))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Contoh Proposal Bisnis Jasa Cuci Sepatu (Premium Shoe Cleaning))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan proposal usaha kewirausahaan (PKM-K / tugas PKK SMK) jasa cuci sepatu bernama 'SneakersCare': uraikan analisis target pasar generasi muda, 3 paket layanan (Fast Clean, Deep Clean, Unyellowing), rincian modal awal Rp 3.500.000 untuk chemical dan peralatan, serta proyeksi omzet bulanan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan proposal usaha kewirausahaan (PKM-K / tugas PKK SMK) jasa c...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8387,23 +8387,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Metode Perhitungan Break Even Point (BEP) dalam Proposal Bisnis)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Metode Perhitungan Break Even Point (BEP) dalam Proposal Bisnis)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Metode Perhitungan Break Even Point (BEP) dalam Proposal Bisnis)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Metode Perhitungan Break Even Point (BEP) dalam Proposal Bisnis)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan rumus dan cara menghitung BEP Unit dan BEP Rupiah untuk proposal usaha makanan ringan: Biaya Tetap (Sewa dan Alat) Rp 2.000.000/bulan, Biaya Variabel per bungkus Rp 6.000, dan Harga Jual per bungkus Rp 10.000. Hitung berapa bungkus yang harus terjual agar impas!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Jelaskan rumus dan cara menghitung BEP Unit dan BEP Rupiah untuk pr...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8419,23 +8419,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Penyusunan Proposal Usaha Kedai Kopi Kekinian Konsep 'Study-Friendly')."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Penyusunan Proposal Usaha Kedai Kopi Kekinian Konsep 'Study-Friendly')."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Penyusunan Proposal Usaha Kedai Kopi Kekinian Konsep 'Study-Friendly')."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Penyusunan Proposal Usaha Kedai Kopi Kekinian Konsep 'Study-Friendly')."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan proposal pendirian coffee shop kecil bertema pelajar/mahasiswa 'Kopi Teman Nugas': susun latar belakang tren konsumsi kopi susu, analisis SWOT (Strengths, Weaknesses, Opportunities, Threats), menu minuman signature ramah kantong, dan proyeksi balik modal dalam 12 bulan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan proposal pendirian coffee shop kecil bertema pelajar/mahasi...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8451,23 +8451,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Penerapan Bauran Pemasaran (Marketing Mix 4P) dalam Rencana Usaha)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Penerapan Bauran Pemasaran (Marketing Mix 4P) dalam Rencana Usaha)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Penerapan Bauran Pemasaran (Marketing Mix 4P) dalam Rencana Usaha)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Penerapan Bauran Pemasaran (Marketing Mix 4P) dalam Rencana Usaha)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rancang strategi Bauran Pemasaran (Marketing Mix 4P) untuk proposal usaha produk minuman herbal kekinian 'Kunyit Asam Sparkling': rincikan strategi Product (kemasan kaleng ramah lingkungan dan varian rasa), Price (penetrasi pasar), Place (konsinyasi minimarket dan marketplace), serta Promotion (endorsement micro-influencer TikTok).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Rancang strategi Bauran Pemasaran (Marketing Mix 4P) untuk proposal...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8483,23 +8483,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Executive Summary & Keunikan Nilai (USP)",
+          "text": "Definisikan profil produk/jasa, latar belakang peluang pasar, serta keunggulan diferensiasi dibanding kompetitor. (Fokus kajian: Format Proposal Usaha Agribisnis Budidaya Lele Sistem Bioflok)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Pasar & Rencana Pemasaran",
+          "text": "Petakan target segmentasi (usia/lokasi/daya beli), strategi harga (pricing), saluran distribusi, dan promosi kreatif. (Fokus kajian: Format Proposal Usaha Agribisnis Budidaya Lele Sistem Bioflok)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Perhitungan Finansial & HPP / BEP",
+          "text": "Hitung biaya investasi awal, biaya operasional tetap & variabel, penentuan harga pokok produksi, dan titik impas modal. (Fokus kajian: Format Proposal Usaha Agribisnis Budidaya Lele Sistem Bioflok)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Analisis Kelayakan & Manajemen Risiko",
+          "text": "Identifikasi potensi kendala operasional (analisis SWOT) serta langkah mitigasi risiko bisnis jangka panjang. (Fokus kajian: Format Proposal Usaha Agribisnis Budidaya Lele Sistem Bioflok)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan proposal usaha agribisnis 'Budidaya Lele Bioflok Berkelanjutan' untuk 4 kolam terpal bundar diameter 3 meter: jelaskan teknologi bioflok hemat air dan pakan, rincian modal investasi instalasi aerasi, biaya operasional 1 siklus panen (90 hari), dan analisis pasar pedagang pecel lele.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Rancangan proposal bisnis komprehensif mencakup analisis pasar (SWOT), segmentasi konsumen, rincian biaya (HPP/BEP), dan strategi promosi. Disusun spesifik untuk studi kasus: \"Buatkan proposal usaha agribisnis 'Budidaya Lele Bioflok Berkelanju...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8515,23 +8515,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Peringatan Hari Sumpah Pemuda: Gelora Generasi Muda Berkarya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Peringatan Hari Sumpah Pemuda: Gelora Generasi Muda Berkarya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Peringatan Hari Sumpah Pemuda: Gelora Generasi Muda Berkarya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Peringatan Hari Sumpah Pemuda: Gelora Generasi Muda Berkarya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan naskah pidato resmi untuk upacara peringatan Hari Sumpah Pemuda di SMA berdurasi 7 menit: tema 'Merawat Semangat 1928 di Era Digital', sertakan salam pembuka nasional, kilas balik sejarah 28 Oktober 1928, tantangan disinformasi masa kini, dan ajakan berkarya nyata.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan naskah pidato resmi untuk upacara peringatan Hari Sumpah Pe...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8547,23 +8547,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Contoh Naskah Pidato Kampanye Visi Misi Calon Ketua OSIS)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Contoh Naskah Pidato Kampanye Visi Misi Calon Ketua OSIS)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Contoh Naskah Pidato Kampanye Visi Misi Calon Ketua OSIS)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Contoh Naskah Pidato Kampanye Visi Misi Calon Ketua OSIS)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks pidato kampanye calon ketua OSIS SMA berdurasi 5 menit: sapaan ramah ke teman seangkatan dan guru, paparan visi 'OSIS Adaptif, Transparan, dan Kolaboratif', 3 program kerja unggulan (festival seni digital, kotak aspirasi online, dan mentoring adik kelas), serta kata penutup persuasif nomor urut 2.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan teks pidato kampanye calon ketua OSIS SMA berdurasi 5 menit...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8579,23 +8579,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Edukasi: Hentikan Perundungan (Stop Bullying) di Sekolah)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Edukasi: Hentikan Perundungan (Stop Bullying) di Sekolah)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Edukasi: Hentikan Perundungan (Stop Bullying) di Sekolah)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Edukasi: Hentikan Perundungan (Stop Bullying) di Sekolah)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan naskah pidato persuasif anti perundungan (bullying) untuk amanat pembina upacara atau perwakilan siswa berdurasi 5 menit: jelaskan bentuk perundungan verbal, fisik, dan cyberbullying, dampaknya pada mental korban, serta ajakan menjadi pembela (upstander) bukan penonton bisu.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan naskah pidato persuasif anti perundungan (bullying) untuk a...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8611,23 +8611,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Keagamaan: Memetik Hikmah Isra Miraj Nabi Muhammad SAW)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Keagamaan: Memetik Hikmah Isra Miraj Nabi Muhammad SAW)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Keagamaan: Memetik Hikmah Isra Miraj Nabi Muhammad SAW)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Keagamaan: Memetik Hikmah Isra Miraj Nabi Muhammad SAW)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan teks pidato peringatan Isra Miraj di sekolah jenjang SMP/SMA berdurasi 7 menit: buka dengan muqaddimah Arab singkat, sebutkan ayat Al-Isra ayat 1, uraikan hikmah perintah shalat 5 waktu sebagai sarana menanamkan disiplin waktu dan kejujuran bagi siswa, serta doa penutup.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Buatkan teks pidato peringatan Isra Miraj di sekolah jenjang SMP/SM...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8643,23 +8643,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Muqaddimah & Salam Pembuka",
+          "text": "Awali dengan salam santun, puji syukur, penghormatan kepada hadirin/dewan guru, serta pengenalan topik yang menarik. (Fokus kajian: Naskah Pidato Bahasa Inggris (English Speech) Tema Pemberdayaan Pemuda)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Pemaparan Fakta & Argumen Inti",
+          "text": "Sampaikan 2-3 pokok bahasan yang didukung contoh riil kehidupan siswa, kutipan inspiratif, atau data relevan. (Fokus kajian: Naskah Pidato Bahasa Inggris (English Speech) Tema Pemberdayaan Pemuda)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Seruan Moral & Ajakan Bertindak",
+          "text": "Tegaskan amanat pokok pidato dengan kalimat persuasif yang membangkitkan semangat dan rasa tanggung jawab pendengar. (Fokus kajian: Naskah Pidato Bahasa Inggris (English Speech) Tema Pemberdayaan Pemuda)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Pantun Penutup & Salam Hormat",
+          "text": "Akhiri dengan pantun berima indah, permohonan maaf atas khilaf kata, serta salam penutup yang khidmat. (Fokus kajian: Naskah Pidato Bahasa Inggris (English Speech) Tema Pemberdayaan Pemuda)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Write a 5-minute competitive English Speech script titled 'Empowering Youth as Catalysts for Sustainable Change': include a catchy opening hook, discuss how young people can leverage digital technology for quality education (SDG 4), address climate awareness, and conclude with a powerful call-to-action quote.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Naskah pidato terstruktur lengkap dengan muqaddimah formal, poin orasi persuasif, pesan etika, dan pantun penutup bermakna. Disusun spesifik untuk studi kasus: \"Write a 5-minute competitive English Speech script titled 'Empoweri...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8675,23 +8675,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Kumpulan Bait Puisi Cinta Tanah Air dan Semangat Kemerdekaan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Kumpulan Bait Puisi Cinta Tanah Air dan Semangat Kemerdekaan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Kumpulan Bait Puisi Cinta Tanah Air dan Semangat Kemerdekaan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Kumpulan Bait Puisi Cinta Tanah Air dan Semangat Kemerdekaan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan puisi 4 bait bertema 'Darah Juang Kemerdekaan Indonesia': gunakan rima teratur, hadirkan imaji visual bendera merah putih berkibar, kenangan pengorbanan para syuhada pahlawan bangsa, dan janji generasi muda merawat kebhinekaan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan puisi 4 bait bertema 'Darah Juang Kemerdekaan Indonesia': g...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8707,23 +8707,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Koleksi Pantun Perpisahan Sekolah dan Kenangan Persahabatan)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Koleksi Pantun Perpisahan Sekolah dan Kenangan Persahabatan)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Koleksi Pantun Perpisahan Sekolah dan Kenangan Persahabatan)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Koleksi Pantun Perpisahan Sekolah dan Kenangan Persahabatan)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan 5 bait pantun 4 baris sajak a-b-a-b bertema perpisahan kelulusan sekolah: 2 bait untuk ucapan terima kasih pada guru yang sabar mendidik, dan 3 bait kenangan belajar bersama sahabat sekelas serta doa agar sukses mengejar cita-cita.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan 5 bait pantun 4 baris sajak a-b-a-b bertema perpisahan kelu...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8739,23 +8739,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Bait Puisi Kasih Sayang Ibu: Ungkapan Terima Kasih Menyentuh Nurani)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Bait Puisi Kasih Sayang Ibu: Ungkapan Terima Kasih Menyentuh Nurani)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Bait Puisi Kasih Sayang Ibu: Ungkapan Terima Kasih Menyentuh Nurani)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Bait Puisi Kasih Sayang Ibu: Ungkapan Terima Kasih Menyentuh Nurani)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Tuliskan puisi 4 bait menyentuh hati berjudul 'Surga di Telapak Ketulusan Bunda': gambarkan tangan kasar ibu yang tak kenal lelah bekerja, doa tulus di sepertiga malam untuk keberhasilan anaknya, dan permohonan maaf atas khilaf kata selama ini.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Tuliskan puisi 4 bait menyentuh hati berjudul 'Surga di Telapak Ket...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8771,23 +8771,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Khazanah Pantun Adat Tradisional Melayu dan Falsafah Maknanya)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Khazanah Pantun Adat Tradisional Melayu dan Falsafah Maknanya)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Khazanah Pantun Adat Tradisional Melayu dan Falsafah Maknanya)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Khazanah Pantun Adat Tradisional Melayu dan Falsafah Maknanya)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Sajikan 4 bait pantun adat Melayu klasik bertema kemuliaan budi dan sopan santun: tuliskan bait pantun 4 baris bersajak a-b-a-b beserta penjelasan falsafah makna tersirat di setiap baitnya untuk materi muatan lokal sastra daerah.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Sajikan 4 bait pantun adat Melayu klasik bertema kemuliaan budi dan...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8803,23 +8803,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Penetapan Tema & Skema Rima",
+          "text": "Tentukan gagasan emosional yang ingin disampaikan serta pola rima akhir (pantun bersajak a-b-a-b, puisi bebas berirama). (Fokus kajian: Eksplorasi Puisi Kontemporer: Menangkap Kegelisahan Realitas Sosial)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Sampiran Berunsur Alam",
+          "text": "Untuk pantun, susun baris 1 dan 2 menggunakan metafora alam atau kearifan lokal yang selaras dengan rima akhir. (Fokus kajian: Eksplorasi Puisi Kontemporer: Menangkap Kegelisahan Realitas Sosial)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Rangkaian Isi Penuh Makna",
+          "text": "Susun baris 3 dan 4 (pantun) atau bait utama (puisi) yang memuat nasihat, ungkapan rasa, atau pesan moral mendalam. (Fokus kajian: Eksplorasi Puisi Kontemporer: Menangkap Kegelisahan Realitas Sosial)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Harmonisasi Ketukan & Suku Kata",
+          "text": "Periksa keselarasan ketukan irama agar tiap larik terdiri dari 8 hingga 12 suku kata yang nyaman dilafalkan. (Fokus kajian: Eksplorasi Puisi Kontemporer: Menangkap Kegelisahan Realitas Sosial)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan puisi kontemporer modern 3 bait gaya bait bebas (free verse) bertema 'Manusia di Bawah Cahaya Layar Kaca': kritik tentang hilangnya tatap muka langsung karena media sosial, gunakan majas ironi, enjambemen pemenggalan larik yang dramatis, dan tipografi unik.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Gubahan karya sastra (pantun/puisi) dengan kesesuaian rima, diksi puitis mendalam, serta amanat moral yang menyentuh hati pembaca. Disusun spesifik untuk studi kasus: \"Buatkan puisi kontemporer modern 3 bait gaya bait bebas (free verse...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8835,23 +8835,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Panduan Struktur Slide Presentasi Hasil Penelitian Laboratorium Sains)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Panduan Struktur Slide Presentasi Hasil Penelitian Laboratorium Sains)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Panduan Struktur Slide Presentasi Hasil Penelitian Laboratorium Sains)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Panduan Struktur Slide Presentasi Hasil Penelitian Laboratorium Sains)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan susunan outline 10 slide PowerPoint untuk sidang skripsi/KTI sains bidang Mikrobiologi 'Uji Efektivitas Ekstrak Daun Sirih terhadap Penghambatan Bakteri Staphylococcus aureus': tentukan judul slide, poin bullet utama, dan saran elemen visual/grafik per slide.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Buatkan susunan outline 10 slide PowerPoint untuk sidang skripsi/KT...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8867,23 +8867,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Kerangka Slide Presentasi Bedah Buku dan Telaah Resensi Novel)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Kerangka Slide Presentasi Bedah Buku dan Telaah Resensi Novel)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Kerangka Slide Presentasi Bedah Buku dan Telaah Resensi Novel)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Kerangka Slide Presentasi Bedah Buku dan Telaah Resensi Novel)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan outline presentasi PowerPoint 8 slide untuk tugas bedah buku novel 'Laskar Pelangi' karya Andrea Hirata: identitas karya, biografi singkat penulis, sinopsis cerita tanpa spoiler berlebihan, bedah watak 3 tokoh sentral, latar sosiologis Belitung, serta nilai-nilai moral inspiratif.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Buatkan outline presentasi PowerPoint 8 slide untuk tugas bedah buk...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8899,23 +8899,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Kerangka Outline Argumen Parliamentary Debate Bahasa Inggris (AREL))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Kerangka Outline Argumen Parliamentary Debate Bahasa Inggris (AREL))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Kerangka Outline Argumen Parliamentary Debate Bahasa Inggris (AREL))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Kerangka Outline Argumen Parliamentary Debate Bahasa Inggris (AREL))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan case-building outline debat sistem British Parliamentary untuk mosi 'This House Would Ban the Development of Autonomous Artificial Intelligence Weapons': susun model proposal afirmasi, 3 argumen substansif menggunakan struktur AREL (Assertion, Reasoning, Evidence, Link), dan antisipasi bantahan (rebuttal) tim lawan.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Buatkan case-building outline debat sistem British Parliamentary un...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8931,23 +8931,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Desain Outline Slide Infografis Sejarah Peradaban dan Dinamika Zaman)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Desain Outline Slide Infografis Sejarah Peradaban dan Dinamika Zaman)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Desain Outline Slide Infografis Sejarah Peradaban dan Dinamika Zaman)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Desain Outline Slide Infografis Sejarah Peradaban dan Dinamika Zaman)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Rancang struktur presentasi 8 slide bertema 'Evolusi Revolusi Industri: Dari Mesin Uap 1.0 Menuju Era Kecerdasan Buatan 4.0': buat linimasa kronologis penemuan kunci, perubahan pola kerja pabrik, urbanisasi massal, serta tantangan etika teknologi modern.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Rancang struktur presentasi 8 slide bertema 'Evolusi Revolusi Indus...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8963,23 +8963,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Perumusan Slide Judul & Agenda",
+          "text": "Tulis judul presentasi yang menggugah rasa ingin tahu serta rincian 3-4 agenda pokok bahasan. (Fokus kajian: Format Outline Slide Presentasi LPJ Keuangan Panitia & Organisasi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penyusunan Slide Masalah & Latar Belakang",
+          "text": "Sajikan fenomena permasalahan dengan 1 pesan kunci dan usulkan arah solusi yang jelas bagi audiens. (Fokus kajian: Format Outline Slide Presentasi LPJ Keuangan Panitia & Organisasi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penyusunan Slide Analisis & Solusi Inti",
+          "text": "Uraikan materi pokok ke dalam 3-5 poin peluru ringkas disertai saran visual (grafik/foto/bagan alur). (Fokus kajian: Format Outline Slide Presentasi LPJ Keuangan Panitia & Organisasi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penyusunan Slide Kesimpulan & Q&A",
+          "text": "Tutup presentasi dengan kesimpulan penegas, kalimat ajakan (call to action), serta ucapan apresiasi kepada audiens. (Fokus kajian: Format Outline Slide Presentasi LPJ Keuangan Panitia & Organisasi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan susunan 6 slide presentasi LPJ Keuangan kegiatan 'Pekan Olahraga dan Seni (Porseni) Sekolah': rekapitulasi dana masuk (dana BOS, iuran peserta, sponsor), rincian pos belanja (konsumsi, panggung, hadiah piala, publikasi), perbandingan anggaran rencana vs realisasi, dan penyerahan sisa saldo kas.\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Struktur kerangka presentasi slide profesional yang ringkas, berorientasi visual, dan memprioritaskan alur audiens (1 pesan per slide). Disusun spesifik untuk studi kasus: \"Buatkan susunan 6 slide presentasi LPJ Keuangan kegiatan 'Pekan Ola...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -8995,23 +8995,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kaidah Fa'il dan Na'ibul Fa'il dalam Konstruksi Kalimat Bahasa Arab)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kaidah Fa'il dan Na'ibul Fa'il dalam Konstruksi Kalimat Bahasa Arab)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kaidah Fa'il dan Na'ibul Fa'il dalam Konstruksi Kalimat Bahasa Arab)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kaidah Fa'il dan Na'ibul Fa'il dalam Konstruksi Kalimat Bahasa Arab)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan kaidah ilmu Nahwu tentang Fa'il dan Na'ibul Fa'il: (1) Pengertian dan status i'rab keduanya (selalu Marfu'), (2) Cara mengubah fi'il madhi ma'lum ke majhul (dhumma awwaluhu wa kusira ma qabla akhirihi) dan fi'il mudhari, (3) Contoh perubahan kalimat 'Dharaba Zaidun Kalban' menjadi 'Dhuriba Kalbun' beserta kedudukan i'rab lengkapnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"Jelaskan kaidah ilmu Nahwu tentang Fa'il dan Na'ibul Fa'il: (1) Pen...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9027,23 +9027,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kaidah Nawasikh: Perbedaan Kaana wa Akhwatuha vs Inna wa Akhwatuha)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kaidah Nawasikh: Perbedaan Kaana wa Akhwatuha vs Inna wa Akhwatuha)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kaidah Nawasikh: Perbedaan Kaana wa Akhwatuha vs Inna wa Akhwatuha)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kaidah Nawasikh: Perbedaan Kaana wa Akhwatuha vs Inna wa Akhwatuha)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Bandingkan kaidah Nawasikh dalam ilmu Nahwu antara Kaana wa Akhwatuha dan Inna wa Akhwatuha: (1) Sebutkan fungsi amal Kaana (Tarfa'ul isma wa tanshibul khabar) dan 5 saudaranya (ashbaha, amsa, zhalla, bata, sara, laisa), (2) Sebutkan fungsi amal Inna (Tanshibul isma wa tarfa'ul khabar) dan saudaranya (anna, ka'anna, lakinna, laita, la'alla), (3) Contoh i'rab kalimat pada jumlah ismiyyah!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"Bandingkan kaidah Nawasikh dalam ilmu Nahwu antara Kaana wa Akhwatu...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9059,23 +9059,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kaidah Lima Objek Manshub (Al-Maf'ulat Al-Khamsah) dalam Nahwu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kaidah Lima Objek Manshub (Al-Maf'ulat Al-Khamsah) dalam Nahwu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kaidah Lima Objek Manshub (Al-Maf'ulat Al-Khamsah) dalam Nahwu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kaidah Lima Objek Manshub (Al-Maf'ulat Al-Khamsah) dalam Nahwu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan 5 macam Maf'ul dalam ilmu Nahwu (Al-Maf'ulat Al-Khamsah) yang wajib dibaca Manshub: (1) Maf'ul Bih, (2) Maf'ul Muthlaq, (3) Maf'ul Fih (Zharof Zaman & Makan), (4) Maf'ul Li Ajlih (keterangan alasan), (5) Maf'ul Ma'ah (keterangan penyerta wau ma'iyyah). Berikan 1 contoh kalimat berharakat dan i'rabnya untuk masing-masing maf'ul!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"Jelaskan 5 macam Maf'ul dalam ilmu Nahwu (Al-Maf'ulat Al-Khamsah) y...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9091,23 +9091,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kaidah Empat Isim Pengikut (At-Tawabi') dalam Sintaksis Nahwu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kaidah Empat Isim Pengikut (At-Tawabi') dalam Sintaksis Nahwu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kaidah Empat Isim Pengikut (At-Tawabi') dalam Sintaksis Nahwu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kaidah Empat Isim Pengikut (At-Tawabi') dalam Sintaksis Nahwu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan kaidah 4 kelompok kata pengikut (Tawabi') dalam ilmu Nahwu: (1) Na'at (sifat) dan kesesuaiannya dengan Man'ut dalam 4 hal (i'rab, mudzakkar/muannats, mufrad/tatsniyah/jama', ma'rifat/nakirah), (2) 'Athaf dan 10 huruf penghubungnya (wawu, fa, tsumma, dll), (3) Taukid lafzhi dan ma'nawi (nafsun, 'ainun, kullun), (4) Badal dan 4 ragamnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"Jelaskan kaidah 4 kelompok kata pengikut (Tawabi') dalam ilmu Nahwu...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9123,23 +9123,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Jenis Kalimat (Kalimah)",
+          "text": "Tentukan apakah kata yang dianalisis tergolong Isim (kata benda), Fi'il (kata kerja), atau Huruf (kata tugas). (Fokus kajian: Kaidah Susunan Idhafah (Mudhaf dan Mudhaf Ilaih) dalam Ilmu Nahwu)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Analisis Kedudukan I'rab",
+          "text": "Petakan posisi sintaksis kata dalam susunan jumlah mufidah (misal: Mubtada', Khabar, Fa'il, Maf'ul Bih, atau Mudhaf Ilaih). (Fokus kajian: Kaidah Susunan Idhafah (Mudhaf dan Mudhaf Ilaih) dalam Ilmu Nahwu)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Penentuan Tanda I'rab",
+          "text": "Tentukan tanda harakat akhir sesuai statusnya: Rofa' (Dhammah/Wawu/Alif/Nun), Nashab (Fathah/Kasrah/Ya/Hadf Nun), atau Jar (Kasrah/Ya/Fathah). (Fokus kajian: Kaidah Susunan Idhafah (Mudhaf dan Mudhaf Ilaih) dalam Ilmu Nahwu)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penelusuran Wazan Shorof",
+          "text": "Identifikasi wazan tashrif (Fi'il Madhi, Mudhari', Masdar, Isim Fa'il, Isim Maf'ul) untuk memahami pergeseran makna leksikalnya. (Fokus kajian: Kaidah Susunan Idhafah (Mudhaf dan Mudhaf Ilaih) dalam Ilmu Nahwu)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan kaidah penyusunan Idhafah (kata majemuk kepemilikan) dalam ilmu Nahwu: (1) Syarat mutlak Mudhaf (dilarang ada Alif Lam dan dilarang bertanwin, pembuangan nun pada isim mutsanna dan jama' mudzakkar salim), (2) Hukum Mudhaf Ilaih (selalu Majrur), (3) 3 makna tersirat idhafah (makna 'min' dari bahan, 'fi' di dalam waktu/tempat, dan 'li' kepemilikan) beserta contohnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis gramatikal bahasa Arab (I'rab & Tashrif) untuk menentukan kedudukan kata dan perubahan bentuk kalimat secara kaidah klasik. Disusun spesifik untuk studi kasus: \"Jelaskan kaidah penyusunan Idhafah (kata majemuk kepemilikan) dalam...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9155,23 +9155,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Hukum Bacaan Qalqalah Sughra dan Kubra: Huruf, Kaidah, dan Contoh Al-Qur'an)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Hukum Bacaan Qalqalah Sughra dan Kubra: Huruf, Kaidah, dan Contoh Al-Qur'an)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Hukum Bacaan Qalqalah Sughra dan Kubra: Huruf, Kaidah, dan Contoh Al-Qur'an)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Hukum Bacaan Qalqalah Sughra dan Kubra: Huruf, Kaidah, dan Contoh Al-Qur'an)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan materi tajwid hukum bacaan Qalqalah secara rinci: (1) Pengertian qalqalah menurut bahasa dan istilah ilmu tajwid, (2) Sebutkan 5 huruf qalqalah yang terkumpul dalam singkatan Qathbu Jadin (ق - ط - ب - ج - د), (3) Perbedaan Qalqalah Sughra (pantulan ringan) dan Qalqalah Kubra (pantulan kuat/berat), (4) Berikan masing-masing 3 contoh ayat Al-Qur'an lengkap dengan nama surah dan ayatnya!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"Jelaskan materi tajwid hukum bacaan Qalqalah secara rinci: (1) Peng...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9187,23 +9187,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Panduan Hukum Mim Mati (Sukun): Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Panduan Hukum Mim Mati (Sukun): Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Panduan Hukum Mim Mati (Sukun): Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Panduan Hukum Mim Mati (Sukun): Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan 3 hukum mim mati (sukun) dalam ilmu tajwid lengkap: (1) Ikhfa Syafawi (mim mati bertemu Ba') beserta cara membacanya mendengung dan merapatkan bibir ringan, (2) Idgham Mimi / Mutamatsilain (mim mati bertemu Mim), (3) Izhar Syafawi (mim mati bertemu 26 huruf sisa) dan peringatan khusus saat bertemu huruf Wawu dan Fa'. Sertakan contoh ayat untuk tiap hukum!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"Jelaskan 3 hukum mim mati (sukun) dalam ilmu tajwid lengkap: (1) Ik...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9219,23 +9219,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Kaidah Hukum Huruf Ra': Pelafalan Tebal (Tafkhim) dan Tipis (Tarqiq))."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Kaidah Hukum Huruf Ra': Pelafalan Tebal (Tafkhim) dan Tipis (Tarqiq))."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Kaidah Hukum Huruf Ra': Pelafalan Tebal (Tafkhim) dan Tipis (Tarqiq))."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Kaidah Hukum Huruf Ra': Pelafalan Tebal (Tafkhim) dan Tipis (Tarqiq))."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Uraikan hukum bacaan huruf Ra' dalam ilmu tajwid: (1) Kapan Ra' wajib dibaca Tafkhim/Tebal (sebutkan 5 kondisinya termasuk harakat fathah/dhammah dan hamzah washal), (2) Kapan Ra' wajib dibaca Tarqiq/Tipis (harakat kasrah dan ya sukun), (3) Kondisi Jawazul Wajhain (boleh tebal boleh tipis) pada kata Firqin dan Qithr. Berikan contoh potongan ayat!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"Uraikan hukum bacaan huruf Ra' dalam ilmu tajwid: (1) Kapan Ra' waj...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9251,23 +9251,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Hukum Idgham Berdasarkan Relasi Huruf: Mutamatsilain, Mutajanisain, Mutaqaribain)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Hukum Idgham Berdasarkan Relasi Huruf: Mutamatsilain, Mutajanisain, Mutaqaribain)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Hukum Idgham Berdasarkan Relasi Huruf: Mutamatsilain, Mutajanisain, Mutaqaribain)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Hukum Idgham Berdasarkan Relasi Huruf: Mutamatsilain, Mutajanisain, Mutaqaribain)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Jelaskan perbedaan 3 jenis Idgham menurut hubungan sifat dan makhraj huruf dalam ilmu tajwid: (1) Idgham Mutamatsilain (contoh Ba sukun temu Ba, Dal temu Dal), (2) Idgham Mutajanisain (contoh Ta sukun temu Tha, Dzal temu Zha), (3) Idgham Mutaqaribain (contoh Qaf sukun temu Kaf, Lam temu Ra). Jelaskan mana yang melebur sempurna (Kamil) dan ناقص (Naqis)!\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"Jelaskan perbedaan 3 jenis Idgham menurut hubungan sifat dan makhra...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },
@@ -9283,23 +9283,23 @@ export const PSEO_DATA: PseoPageData[] = [
     "solution": {
       "steps": [
         {
-          "name": "Menentukan Kerangka & Topik Utama",
-          "text": "Identifikasi tema pembelajaran, sasaran audiens/guru, dan batasan materi yang diminta dalam tugas."
+          "name": "Identifikasi Huruf & Tanda Baca",
+          "text": "Perhatikan pertemuan huruf hijaiyah, harakat sukun (mati), tanwin (fathatain/kasratain/dhammatain), atau tasydid pada lafadz yang dikaji. (Fokus kajian: Panduan Tanda Waqaf dalam Mushaf Al-Qur'an dan Kaidah Berhenti Membaca)."
         },
         {
-          "name": "Menyusun Bagian Pembuka yang Kuat",
-          "text": "Rangkai kalimat pembuka yang memikat perhatian, menyampaikan latar belakang atau salam pembuka secara santun."
+          "name": "Penentuan Hukum Tajwid",
+          "text": "Tentukan kategori hukum bacaan yang berlaku (misalnya Ikhfa Haqiqi, Idgham Bighunnah, Idzhar Halqi, Qalqalah, atau Mad Thabi'i). (Fokus kajian: Panduan Tanda Waqaf dalam Mushaf Al-Qur'an dan Kaidah Berhenti Membaca)."
         },
         {
-          "name": "Mengembangkan Isi Secara Sistematis",
-          "text": "Rangkai pokok-pokok pikiran per paragraf dengan alur argumen yang kohesif dan didukung data atau contoh."
+          "name": "Kaidah Panjang Ketukan (Harakat)",
+          "text": "Tentukan durasi panjang bacaan yang tepat, apakah 1 alif (2 harakat), 2 alif (4 harakat), atau 3 alif (6 harakat) sesuai kaidah qira'at. (Fokus kajian: Panduan Tanda Waqaf dalam Mushaf Al-Qur'an dan Kaidah Berhenti Membaca)."
         },
         {
-          "name": "Menutup dengan Kesimpulan & Pesan Berkesan",
-          "text": "Kaitkan kembali seluruh pembahasan menjadi intisari yang padat dan berikan ajakan atau refleksi penutup."
+          "name": "Penerapan Makhraj & Sifat Huruf",
+          "text": "Lafalkan huruf dari makhraj aslinya (tenggorokan, lidah, atau bibir) disertai sifat mendengung (ghunnah) atau pantulan yang fasih. (Fokus kajian: Panduan Tanda Waqaf dalam Mushaf Al-Qur'an dan Kaidah Berhenti Membaca)."
         }
       ],
-      "result": "Penyelesaian tugas untuk topik \"Buatkan tabel panduan tanda-tanda waqaf dalam Al-Qur'an standar Kemenag / Madinah: (1) Huruf Mim kecil (Waqaf Lazim / Wajib Berhenti), (2) Huruf Laa (Waqaf Mamnu' / Dilarang Berhenti), (3) Huruf Jim (Waqaf Jaiz / Boleh Berhenti atau Terus), (4) Tanda Qaf-Lam (Al-Waqfu Ula / Lebih Baik Berhenti), (5) Tanda Shad-Lam (Al-Washlu Ula / Lebih Baik Terus), (6) Tanda Titik Tiga (Waqaf Mu'anaqah / Muraqabah).\" berhasil disusun secara lengkap dan terstruktur.",
+      "result": "Analisis hukum tajwid dan kaidah makharijul huruf pada lafadz ayat sesuai standar Kementerian Agama Republik Indonesia. Disusun spesifik untuk studi kasus: \"Buatkan tabel panduan tanda-tanda waqaf dalam Al-Qur'an standar Kem...\" sesuai kurikulum nasional.",
       "tips": "Baca ulang tugasmu dengan suara pelan untuk memeriksa apakah alur kalimatnya terdengar enak di telinga!"
     }
   },

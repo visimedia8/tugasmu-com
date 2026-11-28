@@ -1,3 +1,4 @@
+import ContactForm from './ContactForm';
 
 export const metadata = {
   title: 'Kontak',
@@ -44,32 +45,7 @@ export default function KontakPage() {
         
         <div className="bg-white rounded-2xl border p-6 md:p-8 shadow-sm">
           <h2 className="text-2xl font-heading font-bold mb-6">Kirim Pesan</h2>
-          <form className="space-y-4">
-            <div>
-              <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1">Nama Lengkap</label>
-              <input type="text" id="name" className="w-full rounded-lg border-slate-300 border p-2.5 focus:ring-sky-500 focus:border-sky-500" placeholder="Cth: Budi Santoso" required />
-            </div>
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-1">Email</label>
-              <input type="email" id="email" className="w-full rounded-lg border-slate-300 border p-2.5 focus:ring-sky-500 focus:border-sky-500" placeholder="budi@example.com" required />
-            </div>
-            <div>
-              <label htmlFor="subject" className="block text-sm font-medium text-slate-700 mb-1">Subjek</label>
-              <select id="subject" className="w-full rounded-lg border-slate-300 border p-2.5 focus:ring-sky-500 focus:border-sky-500">
-                <option>Pertanyaan Umum</option>
-                <option>Laporan Bug / Error</option>
-                <option>Saran Fitur Baru</option>
-                <option>Pertanyaan Guru Kontributor</option>
-              </select>
-            </div>
-            <div>
-              <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-1">Pesan</label>
-              <textarea id="message" rows={4} className="w-full rounded-lg border-slate-300 border p-2.5 focus:ring-sky-500 focus:border-sky-500" placeholder="Tulis pesanmu di sini..." required></textarea>
-            </div>
-            <button type="submit" className="w-full bg-sky-600 text-white font-medium py-3 px-4 rounded-lg hover:bg-sky-700 transition-colors">
-              Kirim Pesan
-            </button>
-          </form>
+          <ContactForm />
         </div>
       </div>
     </div>

@@ -22,7 +22,7 @@ const tools = [
     href: '/tools/parafrase',
     label: 'Bahasa & Makalah',
     title: 'Parafrase Teks & Makalah',
-    desc: 'Ubah kalimat tugas agar natural, santun, dan lolos uji orisinalitas tanpa mengubah inti materi.',
+    desc: 'Susun ulang kalimat agar lebih efektif, santun, dan sesuai kaidah EYD V tanpa mengubah makna.',
     featured: false,
     iconBg: 'bg-brand-sky/15',
     iconColor: 'text-brand-sky',
@@ -32,7 +32,7 @@ const tools = [
       </svg>
     ),
     stats: '14.2k digunakan',
-    badge: 'Lolos Turnitin',
+    badge: 'EYD V & Akademik',
     badgeColor: 'bg-brand-navy/8 text-brand-navy/60',
   },
   {

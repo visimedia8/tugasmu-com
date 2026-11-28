@@ -1,3 +1,4 @@
+import GuruWaitlistForm from './GuruWaitlistForm';
 import Link from 'next/link';
 
 export const metadata = {
@@ -128,20 +129,7 @@ export default function GuruHubPage() {
         <p className="text-slate-600 text-sm mb-6 leading-relaxed">
           Ingin ikut memvalidasi bank soal dan modul ajar TugasMu agar semakin akurat untuk sekolah di seluruh Indonesia? Tinggalkan email Anda untuk undangan gelombang berikutnya.
         </p>
-        <form className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto">
-          <input
-            type="email"
-            placeholder="Alamat Email Anda"
-            className="flex-1 rounded-lg border-slate-300 border p-3 bg-white focus:ring-sky-500 focus:border-sky-500"
-            required
-          />
-          <button
-            type="submit"
-            className="bg-sky-600 text-white font-medium py-3 px-6 rounded-lg hover:bg-sky-700 transition-colors whitespace-nowrap"
-          >
-            Kabari Saya
-          </button>
-        </form>
+        <GuruWaitlistForm />
       </div>
     </div>
   );

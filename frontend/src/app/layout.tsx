@@ -1,3 +1,4 @@
+import CookieBanner from '@/components/CookieBanner';
 /* eslint-disable @next/next/no-page-custom-font */
 import { DM_Sans, Fraunces } from 'next/font/google';
 import './globals.css';
@@ -163,6 +164,7 @@ export default function RootLayout({
           </main>
           <Footer />
           <Toaster richColors position="top-center" />
+          <CookieBanner />
         </Providers>
       </body>
     </html>

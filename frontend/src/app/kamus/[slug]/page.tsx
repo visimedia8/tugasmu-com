@@ -11,7 +11,7 @@ type Props = {
 
 const KAMUS_TOOL_BRIDGE: Record<string, { toolName: string; toolHref: string; ctaTitle: string; ctaDesc: string }> = {
   // Parafrase & Grammar
-  'parafrase': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Mau Parafrase Teks Bebas Plagiat?', ctaDesc: 'Gunakan AI TugasMu untuk menyusun ulang struktur kalimat dengan variasi kosakata kaya dan lolos Turnitin.' },
+  'parafrase': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Mau Parafrase Teks Bebas Plagiat?', ctaDesc: 'Gunakan AI TugasMu untuk menyusun ulang struktur kalimat dengan variasi kosakata kaya dan sesuai kaidah EYD V.' },
   'plagiarisme': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Hindari Plagiarisme pada Tugasmu', ctaDesc: 'Tulis ulang referensi ilmiah menggunakan teknik parafrase mendalam dengan asisten AI.' },
   'sinonim': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Cari Variasi Sinonim Kalimat?', ctaDesc: 'Kembangkan variasi diksi tulisanmu agar tidak repetitif dan lebih enak dibaca.' },
   'kalimat-pasif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Ubah Kalimat Aktif ke Pasif Otomatis', ctaDesc: 'Variasikan susunan kalimat makalahmu menjadi bentuk aktif atau pasif dengan sekali klik.' },
@@ -138,7 +138,7 @@ const KAMUS_TOOL_BRIDGE: Record<string, { toolName: string; toolHref: string; ct
   'paragraf-deduktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Kembangkan Paragraf Deduktif yang Kuat', ctaDesc: 'Rangkai kalimat tesis pembuka yang tajam diikuti argumen pendukung logis.' },
   'paragraf-induktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Susun Kesimpulan Induktif Menarik', ctaDesc: 'Satukan data dan bukti observasi menjadi paragraf simpulan yang meyakinkan.' },
   'integritas-akademik': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Jaga Integritas Karyamu Bebas Plagiat', ctaDesc: 'Tulis ulang rujukan literatur menggunakan teknik parafrase mendalam yang sah secara ilmiah.' },
-  'turnitin': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Turunkan Skor Similaritas Turnitin', ctaDesc: 'Ubah struktur kalimat dan perbanyak sinonim alami agar naskahmu lolos uji plagiasi.' },
+  'turnitin': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Perbaiki Struktur Kalimat & Sitasi Ilmiah', ctaDesc: 'Pelajari teknik penyusunan ulang kalimat yang efektif serta biasakan mencantumkan sitasi sumber rujukan asli secara tepat.' },
 };
 
 export async function generateMetadata({ params }: Props) {

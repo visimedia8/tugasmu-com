@@ -33,7 +33,7 @@ export const TOOLS: Tool[] = [
   {
     id: 'parafrase',
     name: 'Parafrase Teks & Makalah',
-    description: 'Ubah susunan kalimat tugas agar terdengar natural, santun, dan lolos uji orisinalitas tanpa mengubah inti materi.',
+    description: 'Susun ulang kalimat tugas agar lebih efektif, santun, dan sesuai kaidah EYD V tanpa mengubah makna.',
     categories: ['tulis'],
     isMerdeka: true,
     isPopular: true,
@@ -43,7 +43,7 @@ export const TOOLS: Tool[] = [
     colorClass: 'bg-secondary-container text-on-secondary-container group-hover:bg-secondary group-hover:text-on-secondary',
     badge: 'Rekomendasi',
     categoryLabel: 'Bahasa & Makalah',
-    statsLabel: 'Lolos Turnitin',
+    statsLabel: 'Standar EYD V',
   },
   {
     id: 'rangkuman',

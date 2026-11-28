@@ -105,7 +105,7 @@ export default function MakalahBuilderPage() {
             {
               question: 'Apakah ini akan terdeteksi plagiat?',
               answer: (
-                <p>Karena AI ini melakukan generasi kata demi kata yang unik, hasilnya kemungkinan besar lolos dari deteksi plagiarisme (Turnitin). Namun, untuk menjaga kejujuran akademis, pastikan kamu menambahkan opini pribadi dan merujuk pada buku pelajaranmu.</p>
+                <p>Kerangka yang dihasilkan disusun dengan kalimat baru yang terstruktur. Namun, untuk menjaga integritas akademik, jadikan hasil draf ini sebagai kerangka ide dasar, kembangkan dengan analisis pribadi, dan cantumkan rujukan buku atau jurnal ilmiah pada daftar pustaka.</p>
               )
             },
             {

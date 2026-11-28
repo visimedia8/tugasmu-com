@@ -10,7 +10,7 @@ import RelatedBlogArticles from '@/components/tools/RelatedBlogArticles';
 
 export const metadata = {
   title: 'Tool Parafrase Teks AI Gratis',
-  description: 'Tulis ulang teks tugasmu dengan bahasa yang unik dan anti-plagiat menggunakan AI TugasMu.',
+  description: 'Tulis ulang kalimat tugasmu dengan susunan kalimat efektif, variasi kosakata baku, dan standar EYD V menggunakan AI TugasMu.',
   alternates: { canonical: '/tools/parafrase' },
 };
 
@@ -71,22 +71,22 @@ export default function ParafrasePage() {
                   Rekomendasi
                 </span>
                 <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
-                  Lolos Turnitin
+                  Standar EYD V
                 </span>
               </div>
               <h1 className="font-headline-lg text-headline-lg text-on-surface tracking-tight">
                 Parafrase Teks &amp; Makalah
               </h1>
               <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-                Ubah susunan kalimat tugas agar terdengar natural, santun, dan bebas plagiasi tanpa mengubah inti materi akademik.
+                Ubah susunan kalimat tugas agar terdengar natural, santun, dan sesuai kaidah penulisan akademik tanpa mengubah inti materi.
               </p>
             </div>
             {/* Tool Quick Actions */}
             <div className="flex items-center flex-wrap gap-space-xs shrink-0 self-start lg:self-center">
-              <button className="inline-flex items-center gap-1.5 px-space-md py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all shadow-sm">
+              <a href="#panduan-parafrase" className="inline-flex items-center gap-1.5 px-space-md py-2 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all shadow-sm">
                 <span className="material-symbols-outlined text-[16px]">menu_book</span>
                 <span>Panduan Tool</span>
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -116,9 +116,10 @@ export default function ParafrasePage() {
 
         
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Bahasa Indonesia & Penulisan" />
-      <RelatedKamusTerms toolId="parafrase" title="Glosarium Penulisan Akademik & Anti-Plagiarisme" description="Pahami kaidah paragraf deduktif-induktif, integritas akademik, dan teknik lolos Turnitin:" />
+      <RelatedKamusTerms toolId="parafrase" title="Glosarium Penulisan Akademik & Tata Bahasa" description="Pahami kaidah paragraf deduktif-induktif, integritas akademik, dan teknik penulisan kalimat efektif:" />
 
-      <FAQAccordion 
+      <div id="panduan-parafrase">
+        <FAQAccordion 
           title="Panduan & FAQ: Tool Parafrase TugasMu"
           description="Pertanyaan yang sering diajukan seputar penulisan ulang teks akademik untuk jenjang SD, SMP, SMA, dan sederajat."
           faqs={[
@@ -131,10 +132,10 @@ export default function ParafrasePage() {
               )
             },
             {
-              question: "Bagaimana cara memparafrase teks tugas agar lolos Turnitin dan tidak plagiat?",
+              question: "Bagaimana cara memparafrase teks tugas secara etis dan benar?",
               answer: (
                 <>
-                  <p>Untuk memastikan hasil parafrasemu aman dari deteksi plagiarisme seperti Turnitin, cukup salin teks dari sumber referensi (buku cetak, jurnal, atau website) lalu tempelkan ke dalam kotak input. AI TugasMu akan secara otomatis mengganti sinonim, mengubah struktur kalimat aktif-pasif, dan menyesuaikan gaya bahasa sehingga teks tersebut terbaca original dan otentik 100%.</p>
+                  <p>Untuk memparafrase secara etis, pahami ide pokok dari sumber rujukan (buku cetak, jurnal, atau modul ajar), lalu ungkapkan kembali dengan susunan kalimat sendiri. AI TugasMu membantu menyarankan variasi sinonim dan rekonstruksi struktur kalimat aktif-pasif. Tetap pastikan untuk mencantumkan sitasi atau daftar pustaka sumber asli sebagai bentuk integritas akademik.</p>
                 </>
               )
             },
@@ -164,6 +165,7 @@ export default function ParafrasePage() {
             }
           ]}
         />
+        </div>
       </section>
     </div>
   );

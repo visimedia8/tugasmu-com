@@ -82,14 +82,12 @@ export default function ParafrasePseoPage({ params }: PageProps) {
 
         <FAQAccordion
           title={`FAQ: ${data.h1}`}
-          description="Pertanyaan yang sering diajukan mengenai algoritma anti-plagiarisme kami."
+          description="Pertanyaan umum seputar teknik penyusunan ulang kalimat dan etika akademik."
           faqs={[
             {
-              question: "Apakah hasil teks aman dari deteksi Turnitin?",
+              question: "Bagaimana cara menjaga orisinalitas saat menggunakan alat parafrase?",
               answer: (
-                <p>
-                  Ya, tool parafrase kami merombak struktur sintaksis (S-P-O-K) secara fundamental dan menggunakan sinonim tingkat lanjut. Hal ini mencegah kesamaan *string* secara langsung sehingga tingkat *similarity* Turnitin kamu dapat ditekan secara drastis.
-                </p>
+                <p>AI TugasMu menyusun kembali struktur sintaksis kalimat (SPOK) dan menyarankan sinonim baku yang tepat. Agar orisinalitas tetap terjaga secara akademik, gunakan hasil teks sebagai draf pembanding dan selalu cantumkan sumber rujukan asli pada daftar pustaka.</p>
               )
             }
           ]}

@@ -75,43 +75,6 @@ export default function HargaPage() {
       "@type": "Brand",
       "name": "TugasMu"
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "128",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Bu Ratna"
-        },
-        "datePublished": "2026-08-15",
-        "reviewBody": "Sangat membantu siswa belajar mandiri di rumah. Jawaban yang dihasilkan menyertakan penalaran konsep yang runtut.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        }
-      },
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Pak Anwar"
-        },
-        "datePublished": "2026-08-20",
-        "reviewBody": "Fitur pembuat soal dan rangkumannya sangat menghemat waktu murid saat persiapan ulangan harian. Platform sangat cepat dan hemat kuota.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        }
-      }
-    ],
     "offers": [
       {
         "@type": "Offer",

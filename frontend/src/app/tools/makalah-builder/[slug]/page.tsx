@@ -97,7 +97,7 @@ export default function MakalahBuilderPseoPage({ params }: PageProps) {
               question: "Bagaimana cara memastikan makalah bebas dari plagiasi?",
               answer: (
                 <p>
-                  Gunakan hasil draf AI sebagai kerangka ide dan lakukan parafrase pada kalimat rujukan kutipan menggunakan alat Parafrase Teks TugasMu agar lolos uji orisinalitas Turnitin.
+                  Gunakan hasil draf AI sebagai kerangka ide dasar, susun ulang kalimat dengan gaya bahasa sendiri menggunakan alat Parafrase Teks TugasMu, dan selalu sertakan sitasi daftar pustaka resmi dari buku atau jurnal rujukan.
                 </p>
               )
             }
