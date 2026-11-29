@@ -60,6 +60,7 @@ export default function RootLayout({
         {/* Preconnect & DNS-Prefetch for Speed */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         {/* Google AdSense */}
@@ -73,51 +74,18 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
         />
 
-        {/* Google Analytics 4 (Buffered Initialization - Zero Event Loss) */}
+        {/* Google Tag Manager (GTM / GA) */}
         <script
-          id="google-analytics-init"
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-N8KTGBS3"
+        />
+        <script
+          id="gtm-init"
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
-              function gtag(){window.dataLayer.push(arguments);}
+              function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              gtag('config', 'G-8K10RNGN76');
-            `,
-          }}
-        />
-
-        {/* Sweet Spot Loader for Third-Party Scripts (GA4 & AdSense) */}
-        <script
-          id="sweet-spot-loader"
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                var loaded = false;
-                function loadScripts() {
-                  if (loaded) return;
-                  loaded = true;
-
-                  // 1. Load GA4
-                  var gaScript = document.createElement('script');
-                  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-8K10RNGN76';
-                  gaScript.async = true;
-                  document.head.appendChild(gaScript);
-
-                }
-
-                var events = ['scroll', 'touchstart', 'mousemove', 'keydown', 'click'];
-                function trigger() {
-                  loadScripts();
-                  events.forEach(function(e) { window.removeEventListener(e, trigger); });
-                }
-                events.forEach(function(e) { window.addEventListener(e, trigger, { passive: true }); });
-
-                if ('requestIdleCallback' in window) {
-                  requestIdleCallback(function() { setTimeout(loadScripts, 5000); });
-                } else {
-                  setTimeout(loadScripts, 6000);
-                }
-              })();
             `,
           }}
         />
