@@ -41,7 +41,7 @@ export default function RelatedTools({ toolIds }: RelatedToolsProps) {
             className="group flex flex-col p-6 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-white hover:border-brand-sky/40 hover:shadow-md transition-all duration-200"
           >
             <div className="flex items-start gap-4 mb-3">
-              <div className={`w-12 h-12 shrink-0 rounded-xl flex items-center justify-center transition-colors shadow-sm bg-white border border-slate-100 ${tool.colorClass}`}>
+              <div className={`w-12 h-12 shrink-0 rounded-xl flex items-center justify-center overflow-hidden transition-colors shadow-sm bg-white border border-slate-100 ${tool.colorClass}`}>
                 <span className="material-symbols-outlined text-[24px]">{tool.icon}</span>
               </div>
               <h3 className="text-base text-slate-900 font-semibold group-hover:text-brand-sky transition-colors line-clamp-2 mt-0.5">

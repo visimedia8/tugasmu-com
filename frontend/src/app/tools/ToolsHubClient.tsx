@@ -70,8 +70,8 @@ export default function ToolsHubClient() {
   };
 
   return (
-    <div className="w-full bg-surface min-h-screen pb-16">
-      <div className="relative w-full max-w-[1200px] mx-auto px-margin-desktop py-space-xl">
+    <div className="w-full bg-surface min-h-[100dvh] pb-16">
+      <div className="relative w-full max-w-[1200px] mx-auto px-margin md:px-margin-desktop py-space-lg md:py-space-xl">
         {/* Ambient decorative aura */}
         <div className="absolute -top-12 left-1/2 -translate-x-1/2 w-3/4 h-56 bg-gradient-to-b from-primary-fixed/30 via-surface-container/20 to-transparent blur-3xl pointer-events-none rounded-full"></div>
         
@@ -81,7 +81,7 @@ export default function ToolsHubClient() {
             <span className="material-symbols-outlined text-[15px]" style={{ fontVariationSettings: "'FILL' 1" }}>auto_awesome</span>
             <span>Eksplorasi 29 Asisten Belajar Mandiri</span>
           </div>
-          <h1 className="font-display-lg text-display-lg text-on-surface max-w-2xl tracking-tight">
+          <h1 className="font-display-lg-mobile md:font-display-lg text-on-surface max-w-2xl tracking-tight">
             Koleksi Tools AI TugasMu
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-3">
@@ -89,7 +89,7 @@ export default function ToolsHubClient() {
           </p>
           
           {/* Student Community Snapshot */}
-          <div className="flex items-center gap-3 mt-6 px-space-lg py-2 rounded-xl bg-surface-container-lowest shadow-sm">
+          <div className="flex flex-wrap sm:flex-nowrap items-center justify-center gap-3 mt-6 px-4 sm:px-space-lg py-2.5 rounded-xl bg-surface-container-lowest shadow-sm max-w-full">
             <div className="flex -space-x-2">
               <div className="w-7 h-7 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center ring-2 ring-surface-container-lowest">SD</div>
               <div className="w-7 h-7 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center justify-center ring-2 ring-surface-container-lowest">SMP</div>
@@ -109,14 +109,14 @@ export default function ToolsHubClient() {
               <span className="material-symbols-outlined text-[20px]">search</span>
             </div>
             <input 
-              className="w-full h-12 pl-11 pr-28 bg-surface-container-low rounded-xl text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#0ea5e9,0_0_10px_rgba(14,165,233,0.15)] transition-all" 
+              className="w-full h-12 pl-11 pr-4 sm:pr-28 bg-surface-container-low rounded-xl text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-[0_0_0_2px_#0ea5e9,0_0_10px_rgba(14,165,233,0.15)] transition-all" 
               id="toolSearchInput" 
               placeholder="Cari tool (misal: Parafrase, Rumus Fisika, Essay Inggris)..." 
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
-            <div className="absolute inset-y-0 right-2 flex items-center">
+            <div className="hidden sm:flex absolute inset-y-0 right-2 items-center">
               <span className="px-2 py-1 bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm rounded-lg flex items-center gap-1">
                 <span className="material-symbols-outlined text-[14px]">keyboard</span>
                 Ctrl + K
@@ -208,7 +208,7 @@ export default function ToolsHubClient() {
               <div key={tool.id} className="tool-card group bg-surface-container-lowest rounded-xl p-space-lg flex flex-col justify-between shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-200">
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-4">
-                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center shadow-sm transition-colors ${tool.colorClass}`}>
+                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center overflow-hidden shadow-sm transition-colors ${tool.colorClass}`}>
                       <span className="material-symbols-outlined text-[26px]">{tool.icon || 'extension'}</span>
                     </div>
                     <span className="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">

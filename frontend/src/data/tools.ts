@@ -219,7 +219,7 @@ export const TOOLS: Tool[] = [
     isPopular: false,
     usage: 0,
     href: '/tools/kti-builder',
-    icon: 'microscope',
+    icon: 'science',
     colorClass: 'bg-surface-container text-on-surface group-hover:bg-primary-container group-hover:text-on-primary',
     badge: 'Tugas Akhir',
     categoryLabel: 'Sekolah Umum',
