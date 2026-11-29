@@ -167,6 +167,52 @@ const nextConfig = {
         destination: '/blog/sejarah',
         permanent: true,
       },
+      // Common keyword & route aliases (Prevent 404s from direct typing / external links)
+      {
+        source: '/tools/soal-generator',
+        destination: '/tools/generator-soal',
+        permanent: true,
+      },
+      {
+        source: '/tools/soal-generator/:slug',
+        destination: '/tools/generator-soal/:slug',
+        permanent: true,
+      },
+      {
+        source: '/login',
+        destination: '/masuk',
+        permanent: true,
+      },
+      {
+        source: '/register',
+        destination: '/daftar',
+        permanent: true,
+      },
+      {
+        source: '/pricing',
+        destination: '/harga',
+        permanent: true,
+      },
+      {
+        source: '/about',
+        destination: '/tentang',
+        permanent: true,
+      },
+      {
+        source: '/contact',
+        destination: '/kontak',
+        permanent: true,
+      },
+      {
+        source: '/privacy',
+        destination: '/privasi',
+        permanent: true,
+      },
+      {
+        source: '/terms',
+        destination: '/syarat',
+        permanent: true,
+      },
     ];
   },
   async headers() {

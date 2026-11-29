@@ -45,11 +45,78 @@ export default function GrammarEYDPage() {
 
       <GrammarEYDClient />
 
-      <SiblingSpokes toolId="grammar-bahasa-indonesia" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
-
       <RelatedTools toolIds={["kti-builder","makalah-builder","parafrase"]} />
 
-      
+      {/* Server-Rendered Semantic SEO Thick Content */}
+      <section className="mt-8 sm:mt-10 mb-8 sm:mb-10 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-xl sm:prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600 prose-p:leading-relaxed">
+        <h2>Koreksi Ejaan Bahasa Indonesia Sesuai Kaidah PUEBI &amp; EYD V</h2>
+        <p>
+          Sering kena coretan merah guru gara-gara salah menulis <em>di rumah</em> vs <em>dirumah</em>, lupa tanda koma sebelum kata hubung, atau masih pakai kata tidak baku di dalam makalah? Cek Grammar &amp; EYD TugasMu bekerja layaknya kakak kelas yang teliti: AI kami memeriksa tulisanmu kalimat demi kalimat, menandai bagian yang keliru, lalu menjelaskan alasannya supaya kamu nggak mengulangi kesalahan yang sama.
+        </p>
+        <p>
+          Pemeriksaan ini mengacu pada pedoman resmi{' '}
+          <Link href="/kamus/kalimat-efektif" className="text-sky-600 font-semibold hover:underline">
+            kalimat efektif
+          </Link>,{' '}
+          <Link href="/kamus/kata-baku" className="text-sky-600 font-semibold hover:underline">
+            kata baku KBBI
+          </Link>, serta aturan Ejaan Yang Disempurnakan Edisi V (EYD V) dan PUEBI. Cocok untuk memeriksa naskah pidato, laporan PKL, esai bahasa Indonesia, hingga bab pendahuluan karya tulis ilmiah.
+        </p>
+
+        <details className="not-prose group my-5 rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 [&_summary::-webkit-details-marker]:hidden">
+          <summary className="flex items-center justify-between cursor-pointer list-none font-heading font-bold text-slate-900 text-sm sm:text-base">
+            <span>Lihat Contoh Koreksi EYD V (Before → After)</span>
+            <span className="material-symbols-outlined text-slate-500 group-open:-rotate-180 transition-transform">keyboard_arrow_down</span>
+          </summary>
+          <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+            <div className="p-4 rounded-xl bg-white border border-slate-200">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-rose-600 mb-1.5">Sebelum Dikoreksi</span>
+              <p className="text-slate-600 leading-relaxed">
+                &ldquo;Kegiatan praktek kerja lapangan ini di lakukan disekolah dan di kantor, namun demikian hasilnya belum maksimal.&rdquo;
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-sky-50/70 border border-sky-200">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-sky-700 mb-1.5">Sesudah Koreksi EYD V</span>
+              <p className="text-slate-700 leading-relaxed">
+                &ldquo;Kegiatan <strong>praktik</strong> kerja lapangan ini <strong>dilakukan</strong> <strong>di sekolah</strong> dan di kantor. <strong>Namun</strong>, hasilnya belum maksimal.&rdquo;
+              </p>
+            </div>
+          </div>
+        </details>
+
+        <h2>5 Kesalahan PUEBI &amp; EYD V yang Paling Sering Muncul di Tugas Siswa</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Jenis Kesalahan</th>
+                <th className="p-3.5 border-b font-bold">Salah</th>
+                <th className="p-3.5 border-b font-bold">Benar (EYD V)</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Kata depan &ldquo;di&rdquo; vs imbuhan</td>
+                <td className="p-3.5">disana, di lakukan</td>
+                <td className="p-3.5">di sana, dilakukan</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Kata baku serapan</td>
+                <td className="p-3.5">praktek, analisa, resiko</td>
+                <td className="p-3.5">praktik, analisis, risiko</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">Konjungsi antarkalimat</td>
+                <td className="p-3.5">Oleh karena itu maka...</td>
+                <td className="p-3.5">Oleh karena itu, ...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <SiblingSpokes toolId="grammar-bahasa-indonesia" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Bahasa Indonesia & EYD" />
       <RelatedKamusTerms toolId="grammar-bahasa-indonesia" title="Glosarium Tata Bahasa PUEBI & EYD" description="Pahami pola SPOK, kalimat efektif, kata baku, serta ragam majas bahasa Indonesia:" />
 
