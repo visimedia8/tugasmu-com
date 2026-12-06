@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Generator Struktur Laporan PKL & Prakerin SMK - Otomatis Sesuai Jurusan',
   description: 'Buat struktur dan draft laporan PKL (Praktik Kerja Lapangan) atau magang SMK dalam hitungan detik. Lengkap dari Latar Belakang sampai Kesimpulan sesuai jurusanmu.',
   alternates: { canonical: '/tools/laporan-pkl' },
+  openGraph: {
+    url: '/tools/laporan-pkl',
+    type: 'website',
+  },
 };
 
 export default function LaporanPKLPage() {
@@ -40,15 +44,15 @@ export default function LaporanPKLPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <LaporanPKLClient />
 
-      <SiblingSpokes toolId="laporan-pkl" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["proposal-usaha","akuntansi-solver","penjelas-kejuruan"]} />
 
-      <RelatedTools toolIds={["proposal-usaha","akuntansi-solver","penjelas-kejuruan"]} />
+      <SiblingSpokes toolId="laporan-pkl" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
 
       {/* SEO Helpful Content Section */}
       <div className="mt-16 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">

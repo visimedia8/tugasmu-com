@@ -7,6 +7,7 @@ export const metadata = {
   openGraph: {
     title: 'Harga & Paket Berlangganan AI Siswa | TugasMu',
     description: 'Pilih paket berlangganan TugasMu AI. Tersedia paket gratis selamanya dan Pro terjangkau.',
+    url: '/harga',
     type: 'website',
     images: [
       {

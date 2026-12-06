@@ -44,9 +44,9 @@ export default function Breadcrumb() {
       )}
       <div className="w-full bg-brand-cream border-b border-brand-navy/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-          <nav className="flex font-body-sm text-body-sm text-brand-navy/60" aria-label="Breadcrumb">
-            <ol className="inline-flex items-center space-x-1 md:space-x-3">
-              <li className="inline-flex items-center">
+          <nav className="flex font-body-sm text-body-sm text-brand-navy/60 min-w-0" aria-label="Breadcrumb">
+            <ol className="flex flex-wrap items-center gap-y-1">
+              <li className="inline-flex items-center shrink-0">
                 <Link href="/" className="hover:text-slate-900 transition-colors">
                   Home
                 </Link>
@@ -57,15 +57,15 @@ export default function Breadcrumb() {
                 const title = segment.charAt(0).toUpperCase() + segment.slice(1).replace(/-/g, ' ');
                 
                 return (
-                  <li key={href}>
-                    <div className="flex items-center">
-                      <span className="mx-2 text-slate-400">/</span>
+                  <li key={href} className="min-w-0">
+                    <div className="flex items-center min-w-0">
+                      <span className="mx-1.5 sm:mx-2 text-slate-400 shrink-0">/</span>
                       {isLast ? (
-                        <span className="text-slate-900 font-medium" aria-current="page">
+                        <span className="text-slate-900 font-medium break-words" aria-current="page">
                           {title}
                         </span>
                       ) : (
-                        <Link href={href} className="hover:text-slate-900 transition-colors">
+                        <Link href={href} className="hover:text-slate-900 transition-colors whitespace-nowrap">
                           {title}
                         </Link>
                       )}

@@ -13,6 +13,10 @@ export const metadata = {
   title: 'Generator Proposal Usaha Sederhana (SMK / Kewirausahaan)',
   description: 'Buat proposal bisnis tugas sekolah dengan analisis SWOT dan Rencana Anggaran secara otomatis.',
   alternates: { canonical: '/tools/proposal-usaha' },
+  openGraph: {
+    url: '/tools/proposal-usaha',
+    type: 'website',
+  },
 };
 
 export default function ProposalUsahaPage() {
@@ -48,15 +52,15 @@ export default function ProposalUsahaPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <ProposalUsahaClient />
 
-      <SiblingSpokes toolId="proposal-usaha" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["akuntansi-solver","penjelas-kejuruan","cv-lamaran"]} />
 
-      <RelatedTools toolIds={["akuntansi-solver","penjelas-kejuruan","cv-lamaran"]} />
+      <SiblingSpokes toolId="proposal-usaha" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
       <RelatedBlogArticles kategori="smk" categoryLabel="Kewirausahaan & Proposal Bisnis SMK" />
 
 

@@ -13,6 +13,10 @@ export const metadata = {
   title: 'Translator Arab ↔ Indonesia Kontekstual Madrasah (Dengan Penjelasan Nahwu)',
   description: 'Penerjemah Bahasa Arab ke Indonesia khusus anak Madrasah. Dapatkan terjemahan akurat (Fusha) lengkap dengan penjelasan gramatikal Nahwu & Shorof singkat.',
   alternates: { canonical: '/tools/translator-arab' },
+  openGraph: {
+    url: '/tools/translator-arab',
+    type: 'website',
+  },
 };
 
 export default function TranslatorArabPage() {
@@ -41,15 +45,15 @@ export default function TranslatorArabPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <TranslatorArabClient />
 
-      <SiblingSpokes toolId="translator-arab" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
 
-      <RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
+      <SiblingSpokes toolId="translator-arab" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="agama" categoryLabel="Bahasa Arab & Pendidikan Agama" />
 
 

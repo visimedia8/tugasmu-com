@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Pembuat Cerita Pendek & Pengalaman Pribadi (Anak SD/SMP)',
   description: 'Otomatis membuat cerita pendek fabel, pengalaman liburan, atau dongeng untuk tugas Bahasa Indonesia.',
   alternates: { canonical: '/tools/cerita-pendek' },
+  openGraph: {
+    url: '/tools/cerita-pendek',
+    type: 'website',
+  },
 };
 
 export default function CeritaPendekPage() {
@@ -47,15 +51,15 @@ export default function CeritaPendekPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <CeritaPendekClient />
 
-      <SiblingSpokes toolId="cerita-pendek" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kamus-anak","pantun-puisi","pidato"]} />
 
-      <RelatedTools toolIds={["kamus-anak","pantun-puisi","pidato"]} />
+      <SiblingSpokes toolId="cerita-pendek" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Bahasa Indonesia & Sastra" />
 
 

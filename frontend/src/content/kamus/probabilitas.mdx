@@ -9,20 +9,27 @@ Probabilitas atau peluang adalah cabang matematika terapan yang mengukur derajat
 
 Konsep probabilitas digunakan secara luas dalam peramalan risiko keuangan, genetika biologi, sains data, dan subtes Penalaran Matematika UTBK.
 
-## Analisis Hubungan Antarvariabel pada Probabilitas
+## Bagaimana Rumus Dasar Probabilitas dan Penerapannya pada Dadu serta Pengambilan Bola?
 
-Dalam konteks pembelajaran matematika, **Probabilitas** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Ukuran kuantitatif mengenai derajat kemungkinan terjadinya suatu peristiwa acak pada rentang nilai 0 hingga 1. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Probabilitas suatu kejadian $A$ dalam ruang sampel berpeluang sama $S$ dirumuskan sebagai perbandingan antara banyaknya titik sampel kejadian $n(A)$ dan seluruh anggota ruang sampel $n(S)$:
 
-- **Fokus Pemodelan (Probabilitas):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Probabilitas):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Probabilitas atau peluang adalah cabang matematika terapan yang mengukur derajat kepastian atau kemungkinan terjadinya suatu peristiwa acak.
+$$P(A) = \frac{n(A)}{n(S)}$$
 
-### Ringkasan Evaluasi Mandiri: Probabilitas
+Apabila frekuensi harapan dalam $N$ kali percobaan ingin dicari, gunakan $F_h(A) = P(A) \times N$, sedangkan peluang kejadian komplemen (bukan $A$) dinyatakan dengan $P(A^c) = 1 - P(A)$. Untuk gabungan dua kejadian berlaku aturan penjumlahan $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
 
-Untuk menguji pemahaman mengenai **Probabilitas**, cobalah merangkum ulang gagasan inti (*Nilai probabilitas selalu berada pada interval tertutup antara $0$ (peristiwa mustahil terjadi) hingga $1$ (peristiwa pasti terjadi).*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Perhatikan contoh pada pelemparan dua buah dadu setimbang bersisi enam secara bersamaan, yang memiliki total ruang sampel $n(S) = 6 \times 6 = 36$. Tentukan peluang munculnya jumlah mata dadu $7$ atau kedua mata dadu kembar:
+- Kejadian $A$ (jumlah $7$): $\{(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)\}$, sehingga $n(A) = 6$.
+- Kejadian $B$ (mata dadu kembar): $\{(1,1), (2,2), (3,3), (4,4), (5,5), (6,6)\}$, sehingga $n(B) = 6$.
+- Karena jumlah dua mata dadu kembar selalu genap, tidak ada pasangan yang sekaligus berjumlah $7$ ($n(A \cap B) = 0$; kedua kejadian saling lepas). Maka peluang gabungannya adalah:
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Probabilitas** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Probabilitas**.
+$$P(A \cup B) = \frac{6}{36} + \frac{6}{36} = \frac{12}{36} = \frac{1}{3}$$
 
-### Pendalaman Aplikasi Probabilitas di Kelas
+Pada contoh lain tanpa pengembalian, sebuah kantong berisi $4$ bola merah dan $6$ bola biru ($10$ bola). Jika diambil $2$ bola satu per satu tanpa pengembalian, peluang terambil keduanya merah dihitung dengan memperhatikan berkurangnya bola pada pengambilan kedua: $P(\text{2 merah}) = \frac{4}{10} \times \frac{3}{9} = \frac{12}{90} = \frac{2}{15}$.
 
-Penguasaan konsep **Probabilitas** tidak cukup hanya dengan menghafal definisi singkat (*Ukuran kuantitatif mengenai derajat kemungkinan terjadinya suatu peristiwa acak pada rentang nilai 0 hingga 1.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Probabilitas** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Probabilitas**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Probabilitas** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+## Apa Kesalahan Umum Saat Menghitung Probabilitas Kejadian Majemuk?
+
+Probabilitas kerap disalahpahami akibat kekeliruan menentukan apakah dua kejadian saling lepas, saling bebas, atau bersyarat. Kesalahan konseptual yang terkenal adalah *Gambler's Fallacy* (kesesatan penjudi), yakni keyakinan bahwa setelah melempar koin setimbang dan muncul sisi angka $5$ kali berturut-turut, lemparan ke-$6$ memiliki peluang lebih besar untuk memunculkan sisi gambar. Padahal, setiap lemparan koin bersifat **saling bebas** (*independent*), sehingga peluang muncul gambar pada lemparan ke-$6$ tetap $\frac{1}{2}$ tanpa dipengaruhi hasil sebelumnya.
+
+Kesalahan hitung kedua terjadi saat menjumlahkan peluang dua kejadian yang ternyata memiliki irisan ($A \cap B \neq \emptyset$) tanpa mengurangkan irisannya. Misalnya pada pengambilan $1$ kartu dari $52$ kartu remi, mencari peluang kartu As ($4$ kartu) atau kartu Hati ($13$ kartu) tidak boleh langsung dijumlahkan $\frac{4}{52} + \frac{13}{52} = \frac{17}{52}$, karena kartu As Hati terhitung dua kali. Nilai yang tepat harus dikurangi $\frac{1}{52}$ menjadi $\frac{16}{52} = \frac{4}{13}$.
+
+Selain itu, dalam pengambilan sampel acak tanpa pengembalian, melupakan perubahan nilai penyebut pada ruang sampel (tetap memakai $\frac{4}{10} \times \frac{4}{10}$ alih-alih $\frac{4}{10} \times \frac{3}{9}$) menghasilkan peluang yang keliru karena menganggap percobaan dilakukan dengan pengembalian.

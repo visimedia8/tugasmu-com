@@ -4,6 +4,10 @@ export const metadata = {
   title: 'Kebijakan Editorial & Integritas Akademik — Standar Konten TugasMu',
   description: 'Pedoman standar verifikasi fakta, rujukan Kurikulum Merdeka, etika pemanfaatan AI, dan komitmen integritas anti-plagiarisme TugasMu.',
   alternates: { canonical: '/kebijakan-editorial' },
+  openGraph: {
+    url: '/kebijakan-editorial',
+    type: 'website',
+  },
 };
 
 export default function KebijakanEditorialPage() {

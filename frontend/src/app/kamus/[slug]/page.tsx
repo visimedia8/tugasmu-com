@@ -11,7 +11,7 @@ type Props = {
 
 const KAMUS_TOOL_BRIDGE: Record<string, { toolName: string; toolHref: string; ctaTitle: string; ctaDesc: string }> = {
   // Parafrase & Grammar
-  'parafrase': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Mau Parafrase Teks Bebas Plagiat?', ctaDesc: 'Gunakan AI TugasMu untuk menyusun ulang struktur kalimat dengan variasi kosakata kaya dan sesuai kaidah EYD V.' },
+  'parafrase': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Mau Parafrase Teks Orisinal & Beretika Sitasi?', ctaDesc: 'Gunakan AI TugasMu untuk menyusun ulang struktur kalimat dengan variasi kosakata kaya dan sesuai kaidah EYD V.' },
   'plagiarisme': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Hindari Plagiarisme pada Tugasmu', ctaDesc: 'Tulis ulang referensi ilmiah menggunakan teknik parafrase mendalam dengan asisten AI.' },
   'sinonim': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Cari Variasi Sinonim Kalimat?', ctaDesc: 'Kembangkan variasi diksi tulisanmu agar tidak repetitif dan lebih enak dibaca.' },
   'kalimat-pasif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Ubah Kalimat Aktif ke Pasif Otomatis', ctaDesc: 'Variasikan susunan kalimat makalahmu menjadi bentuk aktif atau pasif dengan sekali klik.' },
@@ -137,7 +137,7 @@ const KAMUS_TOOL_BRIDGE: Record<string, { toolName: string; toolHref: string; ct
   'kriteria-ketercapaian-tujuan-pembelajaran': { toolName: 'Generator Soal & Kuis AI', toolHref: '/tools/generator-soal', ctaTitle: 'Evaluasi Ketuntasan Belajar Siswa', ctaDesc: 'Uji ketercapaian kompetensi minimum dengan instrumen soal terstandar.' },
   'paragraf-deduktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Kembangkan Paragraf Deduktif yang Kuat', ctaDesc: 'Rangkai kalimat tesis pembuka yang tajam diikuti argumen pendukung logis.' },
   'paragraf-induktif': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Susun Kesimpulan Induktif Menarik', ctaDesc: 'Satukan data dan bukti observasi menjadi paragraf simpulan yang meyakinkan.' },
-  'integritas-akademik': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Jaga Integritas Karyamu Bebas Plagiat', ctaDesc: 'Tulis ulang rujukan literatur menggunakan teknik parafrase mendalam yang sah secara ilmiah.' },
+  'integritas-akademik': { toolName: 'Tool Parafrase AI', toolHref: '/tools/parafrase', ctaTitle: 'Jaga Integritas Karyamu Orisinal & Beretika Sitasi', ctaDesc: 'Tulis ulang rujukan literatur menggunakan teknik parafrase mendalam yang sah secara ilmiah.' },
 };
 
 export async function generateMetadata({ params }: Props) {
@@ -159,6 +159,7 @@ export async function generateMetadata({ params }: Props) {
     openGraph: {
       title: `${entry.title}: Pengertian & Definisi | Kamus TugasMu`,
       description: entry.description,
+      url: `/kamus/${resolvedParams.slug}`,
       type: 'article',
       publishedTime: entry.date,
       images: [
@@ -245,7 +246,7 @@ export default async function KamusEntryPage({ params }: Props) {
       />
       <div className="bg-surface-container-lowest min-h-screen">
         {/* Navigation Breadcrumb */}
-        <div className="bg-surface-container-lowest border-b border-surface-container/50 sticky top-[72px] z-30">
+        <div className="bg-surface-container-lowest border-b border-surface-container/50 sticky top-16 z-30">
           <div className="max-w-3xl mx-auto px-4 py-4">
             <Link 
               href="/kamus"

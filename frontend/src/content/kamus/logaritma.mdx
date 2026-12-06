@@ -8,20 +8,27 @@ Logaritma adalah operasi matematika yang merupakan kebalikan (invers) dari opera
 
 Bentuk umumnya adalah: Jika a^c = b, maka ^a log b = c. Di mana a adalah basis, b adalah numerus, dan c adalah hasil logaritma. Logaritma sangat aplikatif dalam dunia nyata, seperti untuk mengukur skala Richter pada gempa bumi, tingkat keasaman (pH) dalam kimia, dan desibel pada intensitas suara.
 
-## Analisis Hubungan Antarvariabel pada Logaritma
+## Bagaimana Sifat-Sifat Dasar Logaritma dan Contoh Perhitungannya?
 
-Dalam konteks pembelajaran matematika, **Logaritma** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Definisi logaritma sebagai operasi kebalikan dari eksponen atau perpangkatan dalam matematika dasar. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Logaritma memiliki seperangkat sifat aljabar yang mengubah operasi perkalian menjadi penjumlahan, pembagian menjadi pengurangan, dan perpangkatan menjadi perkalian koefisien. Apabila basis $a > 0$, $a \neq 1$, serta numerus $x > 0$ dan $y > 0$, berlaku aturan pokok berikut:
 
-- **Fokus Pemodelan (Logaritma):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Logaritma):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Logaritma adalah operasi matematika yang merupakan kebalikan (invers) dari operasi eksponen atau perpangkatan.
+- Penjumlahan logaritma berbasis sama: ${}^a\log x + {}^a\log y = {}^a\log(x \cdot y)$
+- Pengurangan logaritma berbasis sama: ${}^a\log x - {}^a\log y = {}^a\log\left(\frac{x}{y}\right)$
+- Pangkat pada numerus: ${}^a\log x^n = n \cdot {}^a\log x$
+- Sifat perubahan basis: ${}^a\log b = \frac{{}^p\log b}{{}^p\log a}$ dan aturan berantai ${}^a\log b \cdot {}^b\log c = {}^a\log c$
 
-### Ringkasan Evaluasi Mandiri: Logaritma
+Perhatikan contoh evaluasi numerik berikut: hitung nilai dari ${}^2\log 32 + {}^3\log 27 - {}^5\log \frac{1}{25}$. Setiap suku diubah terlebih dahulu menjadi bentuk pangkat sesuai basisnya:
 
-Untuk menguji pemahaman mengenai **Logaritma**, cobalah merangkum ulang gagasan inti (*Jika sebuah bilangan dipangkatkan menghasilkan nilai tertentu, maka logaritma digunakan untuk mencari besar pangkat tersebut jika nilai basis dan hasil pangkatnya diketahui.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+$${}^2\log 32 = {}^2\log 2^5 = 5$$
+$${}^3\log 27 = {}^3\log 3^3 = 3$$
+$${}^5\log \frac{1}{25} = {}^5\log 5^{-2} = -2$$
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Logaritma** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Logaritma**.
+Penggabungan seluruh nilai tersebut menghasilkan $5 + 3 - (-2) = 10$. Pada contoh lain yang memanfaatkan sifat penjumlahan, bentuk ${}^6\log 12 + {}^6\log 3$ tidak dapat dihitung langsung satu per satu sebagai bilangan bulat, tetapi dapat digabung menjadi ${}^6\log(12 \times 3) = {}^6\log 36 = {}^6\log 6^2 = 2$. Penulisan logaritma tanpa angka basis, seperti $\log 1000$, secara konvensi matematika berarti logaritma berbasis $10$ sehingga nilainya sama dengan $3$.
 
-### Pendalaman Aplikasi Logaritma di Kelas
+## Apa Syarat Terdefinisi dan Kesalahan Umum Saat Mengerjakan Soal Logaritma?
 
-Penguasaan konsep **Logaritma** tidak cukup hanya dengan menghafal definisi singkat (*Definisi logaritma sebagai operasi kebalikan dari eksponen atau perpangkatan dalam matematika dasar.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Logaritma** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Logaritma**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Logaritma** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Logaritma hanya terdefinisi pada himpunan bilangan real apabila memenuhi dua syarat mutlak, yakni nilai basis harus positif dan tidak boleh sama dengan satu ($a > 0$ dan $a \neq 1$), serta nilai numerus wajib bernilai positif ($b > 0$). Akibat syarat tersebut, bentuk seperti ${}^2\log(-8)$ maupun ${}^2\log 0$ tidak memiliki nilai real karena $2^c$ selalu menghasilkan bilangan positif untuk setiap $c$ bilangan real.
+
+Kesalahan paling sering dijumpai saat siswa menyelesaikan persamaan logaritma seperti ${}^2\log(x - 3) + {}^2\log(x - 1) = 3$. Dengan sifat penjumlahan, persamaan menjadi ${}^2\log((x - 3)(x - 1)) = {}^2\log 8$, sehingga diperoleh persamaan kuadrat $x^2 - 4x + 3 = 8$ atau $x^2 - 4x - 5 = 0$. Pemfaktoran menghasilkan $(x - 5)(x + 1) = 0$, yakni $x = 5$ atau $x = -1$. Jika lupa memeriksa syarat numerus, jawaban $x = -1$ akan ikut diterima padahal menyebabkan numerus $(x - 3) = -4 < 0$. Oleh karena itu, himpunan penyelesaian yang sah hanyalah $x = 5$.
+
+Selain itu, kekeliruan aljabar lain adalah menyamakan ${}^a\log(x + y)$ dengan ${}^a\log x + {}^a\log y$, atau menganggap $\frac{{}^a\log x}{{}^a\log y}$ sama dengan ${}^a\log(x - y)$. Penjumlahan dua logaritma menghasilkan perkalian numerus, sedangkan pembagian dua nilai logaritma hanya bisa disederhanakan melalui sifat perubahan basis menjadi ${}^y\log x$.

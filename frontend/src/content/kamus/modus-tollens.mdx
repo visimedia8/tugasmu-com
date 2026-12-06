@@ -9,20 +9,26 @@ Modus Tollens (sering disebut kaidah penyangkalan) adalah aturan inferensi logik
 
 Kaidah ini dirumuskan: Premis 1: $P \rightarrow Q$, Premis 2: $\sim Q$ (bukan $Q$), Kesimpulan: $\sim P$ (bukan $P$).
 
-## Analisis Hubungan Antarvariabel pada Modus Tollens
+## Bagaimana Hubungan Modus Tollens dengan Kontraposisi dan Contoh Penerapannya?
 
-Dalam konteks pembelajaran matematika, **Modus Tollens** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Aturan penarikan kesimpulan logika di mana pengingkaran konsekuen secara sah mengingkari anteseden. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Modus Tollens berakar pada ekuivalensi logis antara suatu implikasi dan bentuk kontraposisinya, yaitu $(P \rightarrow Q) \equiv (\sim Q \rightarrow \sim P)$. Ketika $\sim Q \rightarrow \sim P$ berlaku benar dan premis kedua menyatakan $\sim Q$ terjadi, penerapan prinsip Modus Ponens terhadap kontraposisi tersebut secara otomatis menghasilkan $\sim P$. Di bidang metode ilmiah, kaidah ini menjadi dasar falsifikasi hipotesis: jika suatu teori $P$ memprediksi hasil pengamatan $Q$, dan eksperimen membuktikan $Q$ tidak muncul ($\sim Q$), maka teori $P$ terbukti keliru ($\sim P$).
 
-- **Fokus Pemodelan (Modus Tollens):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Modus Tollens):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Modus Tollens (sering disebut kaidah penyangkalan) adalah aturan inferensi logika formal yang menyatakan bahwa jika suatu hubungan implikasi bernilai benar, tetapi akibatnya (konsekuen) terbukti tidak terjadi, maka sebabnya (anteseden) pasti tidak terjadi.
+Perhatikan contoh argumen deduktif berikut:
+- **Premis 1 ($P \rightarrow Q$):** Jika arus listrik mengalir pada rangkaian seri, maka lampu indikator hijau menyala.
+- **Premis 2 ($\sim Q$):** Saat sakelar diperiksa, lampu indikator hijau tidak menyala.
+- **Kesimpulan sah ($\sim P$):** Arus listrik tidak mengalir pada rangkaian seri tersebut.
 
-### Ringkasan Evaluasi Mandiri: Modus Tollens
+Pada soal penalaran logis tingkat lanjut, anteseden atau konsekuen sering berbentuk pernyataan majemuk sehingga memerlukan Hukum De Morgan ($\sim(A \lor B) \equiv \sim A \land \sim B$ dan $\sim(A \land B) \equiv \sim A \lor \sim B$):
+- **Premis 1:** Jika Raka menang lomba karya ilmiah atau mendapat nilai sempurna matematika ($A \lor B$), maka ia memperoleh beasiswa ($Q$).
+- **Premis 2:** Raka tidak memperoleh beasiswa ($\sim Q$).
+- **Kesimpulan sah ($\sim(A \lor B)$):** Raka tidak menang lomba karya ilmiah **dan** tidak mendapat nilai sempurna matematika ($\sim A \land \sim B$).
 
-Untuk menguji pemahaman mengenai **Modus Tollens**, cobalah merangkum ulang gagasan inti (*Kaidah ini dirumuskan: Premis 1: $P \rightarrow Q$, Premis 2: $\sim Q$ (bukan $Q$), Kesimpulan: $\sim P$ (bukan $P$).*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+## Apa Kesalahan Umum Saat Membedakan Modus Tollens dengan Pengingkaran Anteseden?
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Modus Tollens** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Modus Tollens**.
+Modus Tollens mewajibkan pengingkaran dimulai dari ruas akibat ($\sim Q$), bukan dari ruas syarat ($\sim P$). Kesesatan logika yang sering tertukar dengan Modus Tollens adalah **pengingkaran anteseden** (*denying the antecedent*), yang berpola salah: Premis 1: $P \rightarrow Q$, Premis 2: $\sim P$, lalu disimpulkan $\sim Q$.
 
-### Pendalaman Aplikasi Modus Tollens di Kelas
+Tinjau contoh kasus berikut untuk melihat cacat logikanya:
+- **Premis 1:** Jika sebuah bangun datar berbentuk persegi ($P$), maka bangun tersebut memiliki empat sisi sama panjang ($Q$).
+- **Premis 2:** Bangun datar $X$ bukan merupakan persegi ($\sim P$).
 
-Penguasaan konsep **Modus Tollens** tidak cukup hanya dengan menghafal definisi singkat (*Aturan penarikan kesimpulan logika di mana pengingkaran konsekuen secara sah mengingkari anteseden.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Modus Tollens** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Modus Tollens**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Modus Tollens** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Menyimpulkan bahwa "bangun datar $X$ tidak memiliki empat sisi sama panjang ($\sim Q$)" adalah keliru. Bangun datar $X$ bisa berupa belah ketupat yang juga memiliki empat sisi sama panjang meskipun sudut-sudutnya tidak $90^\circ$. Karena implikasi $P \rightarrow Q$ hanya melarang kondisi "$P$ benar dan $Q$ salah", kondisi "$P$ salah ($\sim P$)" tetap memungkinkan $Q$ bernilai benar maupun salah. Kesalahan lain yang patut dihindari adalah menggunakan negasi parsial pada pernyataan berkuantor: negasi dari "semua peserta hadir" adalah "ada peserta yang tidak hadir", bukan "semua peserta tidak hadir".

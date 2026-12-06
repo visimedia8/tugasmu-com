@@ -27,9 +27,48 @@ export const BLOG_CATEGORIES = [
   { slug: 'tips-belajar', label: 'Tips Belajar', icon: 'psychology', class: 'bg-rose-50 text-rose-700 border-rose-200' },
 ];
 
+const apiBase = process.env.NEXT_PUBLIC_API_URL || 'https://api.tugasmu.com';
+
 export default function BlogHubClient({ posts }: { posts: Post[] }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [visibleCount, setVisibleCount] = useState(12);
+  const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [newsletterSubmitting, setNewsletterSubmitting] = useState(false);
+  const [newsletterStatus, setNewsletterStatus] = useState<{ ok: boolean; text: string } | null>(null);
+
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = newsletterEmail.trim();
+    if (!trimmed || !trimmed.includes('@')) {
+      setNewsletterStatus({ ok: false, text: 'Masukkan alamat email yang valid.' });
+      return;
+    }
+
+    setNewsletterSubmitting(true);
+    setNewsletterStatus(null);
+    try {
+      const res = await fetch(`${apiBase}/api/public/contact`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: 'Pembaca Blog',
+          email: trimmed,
+          subject: 'Langganan Newsletter Mingguan TugasMu',
+          message: `Pendaftaran newsletter mingguan pelajar dari /blog (${trimmed}).`,
+        }),
+      });
+      const data = await res.json() as { success?: boolean; message?: string };
+      if (!res.ok || !data.success) {
+        throw new Error(data.message || 'Gagal mendaftarkan email.');
+      }
+      setNewsletterEmail('');
+      setNewsletterStatus({ ok: true, text: 'Email kamu berhasil didaftarkan ke newsletter mingguan TugasMu.' });
+    } catch (err: unknown) {
+      setNewsletterStatus({ ok: false, text: (err as Error).message || 'Terjadi kesalahan koneksi. Silakan coba lagi.' });
+    } finally {
+      setNewsletterSubmitting(false);
+    }
+  };
 
   // Group posts by category for the full directory silos
   const postsByCategory = useMemo(() => {
@@ -417,10 +456,7 @@ export default function BlogHubClient({ posts }: { posts: Post[] }) {
             </p>
             <form
               className="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
-              onSubmit={(e) => {
-                e.preventDefault();
-                alert('Terima kasih sudah mendaftar!');
-              }}
+              onSubmit={handleNewsletterSubmit}
             >
               <div className="relative flex-1">
                 <input
@@ -428,16 +464,29 @@ export default function BlogHubClient({ posts }: { posts: Post[] }) {
                   placeholder="Masukkan email kamu..."
                   required
                   type="email"
+                  value={newsletterEmail}
+                  onChange={(e) => setNewsletterEmail(e.target.value)}
+                  disabled={newsletterSubmitting}
                 />
               </div>
               <button
-                className="h-11 px-6 rounded-xl bg-primary-container hover:bg-sky-600 text-on-primary font-label-md text-label-md shadow-md active:scale-[0.98] transition-all flex items-center justify-center gap-1.5 whitespace-nowrap"
+                className="h-11 px-6 rounded-xl bg-primary-container hover:bg-sky-600 text-on-primary font-label-md text-label-md shadow-md active:scale-[0.98] disabled:opacity-60 transition-all flex items-center justify-center gap-1.5 whitespace-nowrap"
                 type="submit"
+                disabled={newsletterSubmitting}
               >
-                <span>Langganan Gratis</span>
+                <span>{newsletterSubmitting ? 'Mengirim...' : 'Langganan Gratis'}</span>
                 <span className="material-symbols-outlined text-[16px]">send</span>
               </button>
             </form>
+            {newsletterStatus && (
+              <p
+                className={`mt-3 text-sm font-medium ${
+                  newsletterStatus.ok ? 'text-brand-lime' : 'text-rose-200'
+                }`}
+              >
+                {newsletterStatus.text}
+              </p>
+            )}
             <p className="mt-3 font-body-sm text-body-sm text-on-primary/75">
               🔒 Tanpa spam. Bisa berhenti berlangganan kapan saja.
             </p>

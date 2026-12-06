@@ -4,6 +4,10 @@ export const metadata = {
   title: 'Dewan Redaksi & Tim Kurasi Materi Edukasi — Standar E-E-A-T TugasMu',
   description: 'Profil tim kurator konten, pendidik ahli, dan reviewer materi pelajaran TugasMu. Menjamin akurasi rumus, kesesuaian Kurikulum Merdeka, dan integritas akademik.',
   alternates: { canonical: '/redaksi' },
+  openGraph: {
+    url: '/redaksi',
+    type: 'website',
+  },
 };
 
 const EDITORS = [

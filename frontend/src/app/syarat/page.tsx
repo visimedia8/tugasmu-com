@@ -3,6 +3,10 @@ export const metadata = {
   title: 'Syarat & Ketentuan',
   description: 'Syarat dan Ketentuan Penggunaan TugasMu.com',
   alternates: { canonical: '/syarat' },
+  openGraph: {
+    url: '/syarat',
+    type: 'website',
+  },
 };
 
 export default function SyaratPage() {

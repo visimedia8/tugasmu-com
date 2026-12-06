@@ -8,20 +8,26 @@ Persamaan kuadrat adalah suatu persamaan polinomial berorde dua, yang berarti pa
 
 Dalam matematika SMP dan SMA, persamaan kuadrat digunakan untuk memodelkan lintasan proyektil (seperti bola yang ditendang) atau mencari luas maksimum. Nilai variabel (akar-akar persamaan) dapat dicari menggunakan tiga metode utama: pemfaktoran, melengkapkan kuadrat sempurna, atau menggunakan Rumus ABC (Rumus Kuadrat).
 
-## Penerapan Persamaan Kuadrat dalam Pemecahan Soal Numerik
+## Bagaimana Menentukan Akar Persamaan Kuadrat dengan Pemfaktoran, Rumus ABC, dan Diskriminan?
 
-Dalam konteks pembelajaran matematika, **Persamaan Kuadrat** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Pengertian persamaan kuadrat, bentuk umum, dan metode penyelesaiannya dalam matematika aljabar. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Persamaan kuadrat $ax^2 + bx + c = 0$ memiliki karakteristik akar yang ditentukan oleh nilai diskriminan $D = b^2 - 4ac$. Apabila $D > 0$, persamaan memiliki dua akar real berbeda; apabila $D = 0$, terdapat dua akar real kembar; sedangkan apabila $D < 0$, persamaan tidak memiliki akar real (akarnya berupa bilangan imajiner). Untuk mencari nilai akarnya secara universal, digunakan Rumus ABC:
 
-- **Fokus Pemodelan (Persamaan Kuadrat):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Persamaan Kuadrat):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Persamaan kuadrat adalah suatu persamaan polinomial berorde dua, yang berarti pangkat tertinggi dari variabelnya (biasanya x) adalah dua.
+$$x_{1,2} = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
 
-### Ringkasan Evaluasi Mandiri: Persamaan Kuadrat
+Perhatikan contoh penyelesaian persamaan $2x^2 - 5x - 12 = 0$ dengan koefisien $a = 2$, $b = -5$, dan $c = -12$. Pertama, periksa nilai diskriminan: $D = (-5)^2 - 4(2)(-12) = 25 + 96 = 121 > 0$, sehingga dipastikan terdapat dua akar real berbeda.
 
-Untuk menguji pemahaman mengenai **Persamaan Kuadrat**, cobalah merangkum ulang gagasan inti (*Bentuk umum dari persamaan kuadrat dinyatakan dengan ax² + bx + c = 0, di mana a, b, dan c adalah konstanta, serta nilai a tidak boleh sama dengan nol.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Menggunakan metode pemfaktoran, cari dua bilangan yang hasil kalinya $a \cdot c = 2 \times (-12) = -24$ dan jumlahnya $b = -5$. Kedua bilangan tersebut adalah $-8$ dan $3$. Suku tengah kemudian dipecah:
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Persamaan Kuadrat** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Persamaan Kuadrat**.
+$$2x^2 - 8x + 3x - 12 = 0 \implies 2x(x - 4) + 3(x - 4) = 0 \implies (2x + 3)(x - 4) = 0$$
 
-### Pendalaman Aplikasi Persamaan Kuadrat di Kelas
+Diperoleh akar-akarnya $x_1 = -\frac{3}{2}$ dan $x_2 = 4$. Jika diselesaikan memakai Rumus ABC, hasilnya tetap sama:
 
-Penguasaan konsep **Persamaan Kuadrat** tidak cukup hanya dengan menghafal definisi singkat (*Pengertian persamaan kuadrat, bentuk umum, dan metode penyelesaiannya dalam matematika aljabar.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Persamaan Kuadrat** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Persamaan Kuadrat**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Persamaan Kuadrat** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+$$x_{1,2} = \frac{-(-5) \pm \sqrt{121}}{2(2)} = \frac{5 \pm 11}{4}$$
+
+Dari sini didapat $x_2 = \frac{5 + 11}{4} = 4$ dan $x_1 = \frac{5 - 11}{4} = -\frac{6}{4} = -\frac{3}{2}$. Selain mencari akar satu per satu, hubungan jumlah dan hasil kali akar (Rumus Vieta) menyatakan $x_1 + x_2 = -\frac{b}{a} = \frac{5}{2}$ dan $x_1 \cdot x_2 = \frac{c}{a} = -6$, yang sangat efisien untuk menyelesaikan soal UTBK berbentuk $x_1^2 + x_2^2$.
+
+## Apa Kesalahan Umum Saat Menyelesaikan Persamaan Kuadrat?
+
+Persamaan kuadrat sering memicu kekeliruan ketika koefisien $a$ tidak sama dengan $1$ atau ketika salah satu ruas belum bernilai nol. Kesalahan pertama adalah langsung memfaktorkan sebelum memindahkan seluruh suku ke satu ruas, misalnya menyelesaikan $x^2 - 3x = 10$ dengan menulis $x(x - 3) = 10$ lalu menyimpulkan $x = 10$ atau $x - 3 = 10$. Sifat perkalian nol ($p \cdot q = 0 \implies p = 0 \text{ atau } q = 0$) hanya berlaku jika ruas kanan bernilai $0$, sehingga persamaan harus diubah menjadi $x^2 - 3x - 10 = 0 \implies (x - 5)(x + 2) = 0$ agar menghasilkan $x = 5$ atau $x = -2$.
+
+Kesalahan kedua terjadi saat memfaktorkan bentuk $ax^2 + bx + c = 0$ dengan $a > 1$ memakai pola $(x + p)(x + q) = 0$ tanpa membagi kembali koefisien $a$, serta keliru menyubstitusi tanda negatif pada Rumus ABC. Ketika $b = -5$, nilai $-b$ berubah menjadi $+5$ dan kuadrat $(-5)^2$ bernilai $+25$, bukan $-25$. Demikian pula, mencoret variabel $x$ pada persamaan seperti $x^2 = 7x$ untuk langsung menyimpulkan $x = 7$ menghilangkan salah satu akar sahnya, yakni $x = 0$.

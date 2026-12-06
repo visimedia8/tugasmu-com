@@ -9,20 +9,26 @@ Rata-rata gabungan adalah nilai rata-rata hitung yang diperoleh dari penggabunga
 
 Konsep rata-rata gabungan merupakan tipe soal cerita wajib yang sering diujikan pada subtes Pengetahuan Kuantitatif dan Penalaran Matematika UTBK SNBT.
 
-## Penerapan Rata-Rata Gabungan dalam Pemecahan Soal Numerik
+## Bagaimana Rumus Rata-Rata Gabungan dan Contoh Penyelesaian Soal UTBK?
 
-Dalam konteks pembelajaran matematika, **Rata-Rata Gabungan** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Nilai rata-rata hitung yang diperoleh dari penggabungan dua kelompok data atau lebih yang masing-masing memiliki ukuran dan rata-rata berbeda. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Rata-rata gabungan merupakan bentuk rata-rata tertimbang (*weighted mean*) di mana setiap rata-rata kelompok dikalikan dengan jumlah anggota kelompoknya terlebih dahulu sebelum dijumlahkan dan dibagi total seluruh anggota. Untuk $k$ kelompok data, rumus rata-rata gabungan ($\bar{x}_{\text{gab}}$) dinyatakan sebagai:
 
-- **Fokus Pemodelan (Rata-Rata Gabungan):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Rata-Rata Gabungan):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Rata-rata gabungan adalah nilai rata-rata hitung yang diperoleh dari penggabungan dua kelompok data atau lebih, di mana masing-masing kelompok memiliki ukuran sampel ($n$) dan nilai rata-rata ($\bar{x}$) yang berbeda-beda.
+$$\bar{x}_{\text{gab}} = \frac{n_1 \bar{x}_1 + n_2 \bar{x}_2 + \dots + n_k \bar{x}_k}{n_1 + n_2 + \dots + n_k}$$
 
-### Ringkasan Evaluasi Mandiri: Rata-Rata Gabungan
+Perhatikan contoh pertama untuk menghitung nilai gabungan langsung: Kelas A beranggotakan $20$ siswa memperoleh nilai rata-rata ulangan $75$, sedangkan Kelas B beranggotakan $30$ siswa memperoleh nilai rata-rata $85$. Jika kedua kelas digabung, maka rata-rata gabungannya adalah:
 
-Untuk menguji pemahaman mengenai **Rata-Rata Gabungan**, cobalah merangkum ulang gagasan inti (*Konsep rata-rata gabungan merupakan tipe soal cerita wajib yang sering diujikan pada subtes Pengetahuan Kuantitatif dan Penalaran Matematika UTBK SNBT.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+$$\bar{x}_{\text{gab}} = \frac{(20 \times 75) + (30 \times 85)}{20 + 30} = \frac{1.500 + 2.550}{50} = \frac{4.050}{50} = 81$$
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Rata-Rata Gabungan** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Rata-Rata Gabungan**.
+Nilai $81$ lebih dekat kepada $85$ dibandingkan $75$ karena ukuran sampel Kelas B ($30$ siswa) lebih besar daripada Kelas A ($20$ siswa).
 
-### Pendalaman Aplikasi Rata-Rata Gabungan di Kelas
+Pada varian soal UTBK yang dibalik, siswa diminta mencari jumlah anggota tiap kelompok ketika nilai rata-rata gabungan sudah diketahui. Misalnya, rata-rata nilai ujian siswa putri adalah $84$ dan siswa putra adalah $76$. Apabila rata-rata gabungan seluruh $32$ siswa di kelas tersebut adalah $81$, tentukan banyak siswa putri ($p$) dan putra ($l$). Substitusi ke persamaan rata-rata gabungan menghasilkan:
 
-Penguasaan konsep **Rata-Rata Gabungan** tidak cukup hanya dengan menghafal definisi singkat (*Nilai rata-rata hitung yang diperoleh dari penggabungan dua kelompok data atau lebih yang masing-masing memiliki ukuran dan rata-rata berbeda.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Rata-Rata Gabungan** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Rata-Rata Gabungan**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Rata-Rata Gabungan** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+$$81(p + l) = 84p + 76l \implies 81p + 81l = 84p + 76l \implies 5l = 3p \implies \frac{p}{l} = \frac{5}{3}$$
+
+Karena total siswa $p + l = 32$, banyak siswa putri adalah $\frac{5}{5+3} \times 32 = \frac{5}{8} \times 32 = 20$ orang, sedangkan siswa putra sebanyak $12$ orang. Pengecekan ulang menunjukkan $\frac{20(84) + 12(76)}{32} = \frac{1.680 + 912}{32} = 81$.
+
+## Apa Kesalahan Umum Saat Menghitung Rata-Rata Gabungan?
+
+Rata-rata gabungan paling sering diselesaikan secara keliru dengan cara merata-ratakan langsung nilai rata-rata tiap kelompok tanpa melibatkan bobot jumlah anggotanya. Merujuk pada contoh Kelas A ($\bar{x}_1 = 75$) dan Kelas B ($\bar{x}_2 = 85$) di atas, banyak pelajar langsung menghitung $\frac{75 + 85}{2} = 80$. Hasil $80$ hanya benar secara kebetulan apabila jumlah siswa di kedua kelas persis sama ($n_1 = n_2$). Ketika ukuran kelompok berbeda, cara tersebut pasti meleset dari nilai sebenarnya ($81$).
+
+Kesalahan kedua terjadi saat menyelesaikan soal penambahan atau pengurangan anggota baru ke dalam kelompok, misalnya seorang siswa susulan bergabung dan menggeser rata-rata kelas. Pelajar kerap lupa memperbarui penyebut dari $n$ menjadi $n + 1$. Jika rata-rata $19$ siswa adalah $78$ (jumlah total nilai $19 \times 78 = 1.482$) lalu $1$ siswa susulan masuk sehingga rata-rata baru menjadi $79$ untuk $20$ siswa, maka total nilai baru menjadi $20 \times 79 = 1.580$, dan nilai siswa susulan tersebut adalah $1.580 - 1.482 = 98$.

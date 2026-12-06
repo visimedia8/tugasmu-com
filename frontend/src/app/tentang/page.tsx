@@ -3,6 +3,10 @@ export const metadata = {
   title: 'Tentang Kami',
   description: 'Misi TugasMu untuk membantu siswa Indonesia belajar lebih cerdas dengan bantuan AI.',
   alternates: { canonical: '/tentang' },
+  openGraph: {
+    url: '/tentang',
+    type: 'website',
+  },
 };
 
 export default function TentangPage() {

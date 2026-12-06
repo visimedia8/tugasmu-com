@@ -113,6 +113,7 @@ export async function generateMetadata({ params }: Props) {
     openGraph: {
       title,
       description,
+      url: `/blog/${resolvedParams.kategori}`,
       type: 'website',
       images: [
         {

@@ -12,21 +12,22 @@ Bilangan prima adalah bilangan bulat positif yang hanya memiliki tepat dua fakto
 
 Catatan penting: Angka 1 bukan bilangan prima karena hanya memiliki satu faktor. Angka 2 adalah satu-satunya bilangan prima yang merupakan bilangan genap.
 
-## Penerapan Bilangan Prima dalam Pemecahan Soal Numerik
+## Bagaimana Cara Menguji Keprimaan Suatu Bilangan dan Menyusun Faktorisasi Primanya?
 
-Dalam konteks pembelajaran matematika, **Bilangan Prima** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Bilangan asli lebih besar dari 1 yang faktor pembaginya hanya 1 dan bilangan itu sendiri. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Bilangan prima berfungsi sebagai balok penyusun dasar seluruh bilangan bulat lebih dari $1$ menurut Teorema Dasar Aritmetika, yang menyatakan bahwa setiap bilangan komposit dapat diuraikan secara tunggal menjadi perkalian bilangan-bilangan prima. Untuk menguji apakah suatu bilangan bulat $n$ tergolong prima tanpa mencoba seluruh pembagi dari $2$ hingga $n - 1$, cukup uji pembagian $n$ dengan semua bilangan prima yang nilainya kurang dari atau sama dengan $\sqrt{n}$.
 
-- **Fokus Pemodelan (Bilangan Prima):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Bilangan Prima):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Bilangan prima adalah bilangan bulat positif yang hanya memiliki tepat dua faktor pembagi, yaitu angka 1 dan bilangan itu sendiri.
+Sebagai contoh pengujian, tentukan apakah $97$ merupakan bilangan prima. Nilai $\sqrt{97}$ berada di antara $9$ dan $10$ (sekitar $9{,}85$), sehingga daftar bilangan prima penguji hanyalah $2, 3, 5,$ dan $7$. Pengujian bertahap menunjukkan:
+1. Angka $97$ berakhiran ganjil sehingga tidak habis dibagi $2$.
+2. Jumlah digitnya $9 + 7 = 16$ bukan kelipatan $3$ sehingga tidak habis dibagi $3$.
+3. Digit satuannya bukan $0$ atau $5$ sehingga tidak habis dibagi $5$.
+4. Pembagian $97 \div 7$ menghasilkan $13$ dengan sisa $6$ sehingga tidak habis dibagi $7$.
 
-### Ringkasan Evaluasi Mandiri: Bilangan Prima
+Karena tidak ada satu pun bilangan prima $\le \sqrt{97}$ yang membagi habis, maka $97$ terbukti sebagai bilangan prima. Sementara itu, untuk bilangan komposit seperti $360$, penguraian pohon faktor menghasilkan faktorisasi prima $360 = 2 \times 2 \times 2 \times 3 \times 3 \times 5 = 2^3 \times 3^2 \times 5^1$. Dari bentuk pangkat prima tersebut, banyak faktor positif $360$ dapat langsung dihitung menggunakan rumus $(3+1)(2+1)(1+1) = 24$ faktor, serta mempermudah penentuan FPB dan KPK dalam soal pecahan maupun jadwal berulang.
 
-Untuk menguji pemahaman mengenai **Bilangan Prima**, cobalah merangkum ulang gagasan inti (*Contoh Bilangan Prima:
-2, 3, 5, 7, 11, 13, 17, 19, 23, 29.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+## Apa Kesalahan Umum Saat Mengidentifikasi Bilangan Prima?
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Bilangan Prima** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Bilangan Prima**.
+Bilangan prima sering disalahartikan sebagai seluruh bilangan ganjil karena hampir semua anggota himpunannya bernilai ganjil selain angka $2$. Padahal, banyak bilangan ganjil yang sebenarnya merupakan bilangan komposit karena memiliki lebih dari dua faktor pembagi. Contoh yang paling sering mengecoh pelajar adalah $9$ ($3 \times 3$), $15$ ($3 \times 5$), $21$ ($3 \times 7$), $51$ ($3 \times 17$), dan $91$ ($7 \times 13$).
 
-### Pendalaman Aplikasi Bilangan Prima di Kelas
+Kesalahan kedua menyangkut status angka $1$ dan bilangan negatif. Angka $1$ hanya memiliki satu faktor pembagi positif, yaitu dirinya sendiri, sehingga tidak memenuhi syarat wajib "tepat dua faktor berbeda" dalam definisi bilangan prima. Apabila $1$ dimasukkan sebagai bilangan prima, keunikan faktorisasi prima akan gugur karena angka $6$ bisa ditulis $2 \times 3$, $1 \times 2 \times 3$, atau $1^5 \times 2 \times 3$ tanpa batas. Bilangan negatif dan nol juga dikeluarkan dari himpunan bilangan prima karena definisinya khusus berlaku pada bilangan asli lebih besar dari $1$.
 
-Penguasaan konsep **Bilangan Prima** tidak cukup hanya dengan menghafal definisi singkat (*Bilangan asli lebih besar dari 1 yang faktor pembaginya hanya 1 dan bilangan itu sendiri.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Bilangan Prima** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Bilangan Prima**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Bilangan Prima** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Selain itu, dalam algoritma pemrograman dan kriptografi modern seperti enkripsi RSA, pemilihan bilangan prima berukuran ratusan digit menjadi kunci keamanan transaksi digital karena mengalikan dua bilangan prima besar jauh lebih mudah secara komputasi dibandingkan memfaktorkan kembali hasil kalinya.

@@ -16,16 +16,17 @@ Stoikiometri diatur secara ketat oleh hukum-hukum dasar kimia:
 
 Pemahaman stoikiometri memungkinkan penentuan pereaksi pembatas (*limiting reactant*) dan kalkulasi rendemen hasil reaksi industri secara presisi.
 
-## Analisis Hubungan Antarvariabel pada Stoikiometri
+## Bagaimana Menentukan Pereaksi Pembatas dan Volume Gas dalam Soal Stoikiometri?
 
-Dalam konteks pembelajaran matematika, **Stoikiometri** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Cabang ilmu kimia kuantitatif yang mempelajari perbandingan jumlah partikel, mol, massa, dan volume pereaksi serta hasil reaksi berdasarkan hukum kimia dasar. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Stoikiometri menyelesaikan perhitungan reaksi tak ekuivalen dengan terlebih dahulu mengubah seluruh data massa, molaritas, atau volume ke dalam satuan mol, lalu membaginya dengan koefisien reaksi setara. Sebagai contoh, sebanyak $5,4\text{ g}$ ($5,4 \times 10^{-3}\text{ kg}$) logam aluminium ($\text{Al}$, massa molar $27\text{ g/mol}$) direaksikan dengan $200\text{ mL}$ ($2 \times 10^{-4}\text{ m}^3$) larutan asam klorida ($\text{HCl}$) $1,5\text{ M}$ menurut persamaan setimbang:
+$$2\text{Al}(s) + 6\text{HCl}(aq) \rightarrow 2\text{AlCl}_3(aq) + 3\text{H}_2(g)$$
 
-- **Fokus Pemodelan (Stoikiometri):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Stoikiometri):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Stoikiometri adalah cabang perhitungan kimia kuantitatif yang menganalisis relasi numerik antara reaktan dan produk dalam suatu persamaan reaksi kimia berimbang.
+Jumlah mol awal masing-masing pereaksi adalah $n_{\text{Al}} = \frac{5,4\text{ g}}{27\text{ g/mol}} = 0,20\text{ mol}$ dan $n_{\text{HCl}} = 1,5\text{ mol/L} \times 0,20\text{ L} = 0,30\text{ mol}$. Untuk menentukan pereaksi pembatas, bandingkan hasil bagi mol terhadap koefisien reaksi: $\text{Al}$ memberikan $\frac{0,20}{2} = 0,10$, sedangkan $\text{HCl}$ memberikan $\frac{0,30}{6} = 0,05$. Karena rasio $\text{HCl}$ lebih kecil ($0,05 < 0,10$), maka $\text{HCl}$ bertindak sebagai pereaksi pembatas yang habis bereaksi seluruhnya.
 
-### Ringkasan Evaluasi Mandiri: Stoikiometri
+Berdasarkan koefisien, aluminium yang ikut bereaksi hanya $\frac{2}{6} \times 0,30\text{ mol} = 0,10\text{ mol}$ ($2,7\text{ g}$), sehingga bersisa $0,10\text{ mol}$ ($2,7\text{ g}$) aluminium tak bereaksi. Sementara itu, gas hidrogen ($\text{H}_2$) yang terbentuk sebanyak $\frac{3}{6} \times 0,30\text{ mol} = 0,15\text{ mol}$. Pada kondisi standar STP ($0^\circ\text{C}$ atau $273,15\text{ K}$, tekanan $1\text{ atm}$ atau $101,325\text{ kPa}$), volume gas $\text{H}_2$ yang dihasilkan adalah $0,15\text{ mol} \times 22,4\text{ L/mol} = 3,36\text{ L}$ ($3,36 \times 10^{-3}\text{ m}^3$).
 
-Untuk menguji pemahaman mengenai **Stoikiometri**, cobalah merangkum ulang gagasan inti (*Istilah ini diturunkan dari kata Yunani stoicheion (unsur) dan metron (pengukuran).*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+## Apa Kesalahan Paling Sering Terjadi Saat Menghitung Pereaksi Pembatas dan Volume Molar Gas?
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Stoikiometri** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Stoikiometri**.
+Stoikiometri sering menghasilkan jawaban keliru akibat dua kesalahan prosedural mendasar: menentukan pereaksi pembatas langsung dari angka massa atau mol terbesar tanpa dibagi koefisien, serta mencampuradukkan kondisi STP dengan RTP. Pada contoh reaksi aluminium dan $\text{HCl}$ di atas, nilai mol $\text{HCl}$ ($0,30\text{ mol}$) lebih besar daripada $\text{Al}$ ($0,20\text{ mol}$), tetapi $\text{HCl}$ justru habis terlebih dahulu karena setiap $1\text{ mol}$ $\text{Al}$ menuntut $3\text{ mol}$ $\text{HCl}$. Selain itu, reaksi kimia tidak boleh diselesaikan memakai perbandingan massa langsung dari koefisien reaksi sebelum dikonversi menjadi mol.
+
+Kekeliruan kedua berkaitan dengan tetapan volume molar gas ideal ($V_m = \frac{RT}{P}$). Angka $22,4\text{ L/mol}$ hanya sah pada kondisi STP ($273,15\text{ K}$, $1\text{ atm}$), sedangkan pada suhu dan tekanan ruang RTP ($25^\circ\text{C}$ atau $298,15\text{ K}$, $1\text{ atm}$) volume per mol gas mencapai sekitar $24,4\text{ L/mol}$ (sering dibulatkan $24\text{ L/mol}$ di soal sekolah). Jika tekanan dan suhu tidak berada pada kedua kondisi acuan tersebut, volume gas wajib dihitung melalui persamaan gas ideal $PV = nRT$.

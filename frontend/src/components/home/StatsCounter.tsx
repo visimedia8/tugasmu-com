@@ -7,18 +7,17 @@ export default function StatsCounter() {
           <div className="p-6 md:p-8 rounded-xl bg-slate-50 border border-slate-200/90 flex items-center gap-5 hover:border-sky-200 transition-colors">
             <div className="w-14 h-14 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
               <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
               </svg>
             </div>
             <div>
               <div className="text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight font-heading">
-                +15.000
+                29 Tools AI
               </div>
               <div className="text-sm sm:text-base text-slate-500 font-medium mt-0.5">
-                Siswa Terbantu
+                Pendamping Belajar Terarah
               </div>
             </div>
           </div>
@@ -33,10 +32,10 @@ export default function StatsCounter() {
             </div>
             <div>
               <div className="text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight font-heading">
-                50.000+
+                99+ Glosarium
               </div>
               <div className="text-sm sm:text-base text-slate-500 font-medium mt-0.5">
-                Soal Dibuat
+                Konsep &amp; Pembahasan Soal
               </div>
             </div>
           </div>
@@ -51,10 +50,10 @@ export default function StatsCounter() {
             </div>
             <div>
               <div className="text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight font-heading">
-                120+
+                SD – SMA/SMK
               </div>
               <div className="text-sm sm:text-base text-slate-500 font-medium mt-0.5">
-                Guru Kontributor
+                Kurikulum Merdeka &amp; K13
               </div>
             </div>
           </div>

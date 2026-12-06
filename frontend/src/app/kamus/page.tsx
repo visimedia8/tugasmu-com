@@ -11,6 +11,7 @@ export const metadata = {
   openGraph: {
     title: 'Kamus & Glosarium Belajar Siswa | TugasMu',
     description: 'Glosarium lengkap istilah pelajaran sekolah di Indonesia.',
+    url: '/kamus',
     type: 'website',
     images: [
       {

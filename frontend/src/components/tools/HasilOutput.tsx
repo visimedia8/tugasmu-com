@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from 'react';
+import { toast } from 'sonner';
 
 interface HasilOutputProps {
   hasil: string;
@@ -20,7 +21,7 @@ export default function HasilOutput({ hasil, onRegenerate, isGenerating = false 
       const tokenRes = await fetch('/api/auth/token');
       const { token } = await tokenRes.json();
       if (!token) {
-        alert('Silakan login terlebih dahulu untuk membagikan tugas.');
+        toast.info('Silakan login terlebih dahulu untuk membagikan tugas.');
         setIsSharing(false);
         return;
       }
@@ -40,11 +41,12 @@ export default function HasilOutput({ hasil, onRegenerate, isGenerating = false 
       const data = await res.json();
       if (data.success) {
         setShareUrl(data.shareUrl);
+        toast.success('Tautan berbagi berhasil dibuat.');
       } else {
-        alert(data.message || 'Gagal membagikan tugas');
+        toast.error(data.message || 'Gagal membagikan tugas');
       }
     } catch {
-      alert('Terjadi kesalahan sistem');
+      toast.error('Terjadi kesalahan sistem');
     } finally {
       setIsSharing(false);
     }
@@ -122,7 +124,7 @@ export default function HasilOutput({ hasil, onRegenerate, isGenerating = false 
             <button 
               onClick={() => {
                 navigator.clipboard.writeText(shareUrl)
-                alert('Link disalin!')
+                toast.success('Link disalin!')
               }} 
               className="px-4 py-2 bg-white border border-sky-200 rounded-lg text-sm text-sky-700 font-semibold hover:bg-sky-50 transition-colors shadow-sm"
             >

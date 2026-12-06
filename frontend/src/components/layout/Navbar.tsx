@@ -3,6 +3,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
+import QueryRouterButton from '@/components/shared/QueryRouterButton';
 import {
   ChevronDown,
   ChevronRight,
@@ -50,7 +51,7 @@ const NAV_CATEGORIES: NavCategory[] = [
     id: 'tulis',
     title: 'Tugas & Tulisan',
     badge: 'Populer',
-    allHref: '/tools?cat=tulis',
+    allHref: '/tools',
     allLabel: 'Lihat Semua Tools Tulis (7)',
     items: [
       {
@@ -94,7 +95,7 @@ const NAV_CATEGORIES: NavCategory[] = [
   {
     id: 'umum',
     title: 'Pelajaran & Ujian',
-    allHref: '/tools?cat=umum',
+    allHref: '/tools',
     allLabel: 'Lihat Semua Tools Pelajaran (8)',
     items: [
       {
@@ -129,7 +130,7 @@ const NAV_CATEGORIES: NavCategory[] = [
     id: 'smk',
     title: 'Kejuruan & Karier',
     badge: 'SMK',
-    allHref: '/tools?cat=smk',
+    allHref: '/tools',
     allLabel: 'Lihat Semua Tools Kejuruan (6)',
     items: [
       {
@@ -273,7 +274,7 @@ export function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5 group">
+          <Link href="/" className="flex items-center gap-2.5 group shrink-0">
             <div className="w-8 h-8 rounded-lg bg-brand-navy flex items-center justify-center shadow-sm group-hover:bg-brand-lime transition-colors duration-200">
               <svg
                 className="w-4 h-4 fill-brand-cream group-hover:fill-brand-navy transition-colors duration-200"
@@ -292,13 +293,13 @@ export function Navbar() {
             </div>
           </Link>
 
-          {/* Desktop Navigation (5 Intent Clusters) */}
-          <nav className="hidden lg:flex items-center gap-1">
+          {/* Desktop Navigation (4 Intent Clusters) */}
+          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1">
             {NAV_CATEGORIES.map((category, index) => {
               const alignRight = index >= 2;
               return (
-                <div key={category.id} className="relative group">
-                  <button className="relative px-3.5 py-2 text-sm font-semibold rounded-full transition-all duration-150 text-brand-navy/75 hover:text-brand-navy hover:bg-brand-navy/5 flex items-center gap-1.5 focus:outline-none">
+                <div key={category.id} className="relative group shrink-0">
+                  <button className="relative px-2.5 xl:px-3.5 py-2 text-sm font-semibold rounded-full transition-all duration-150 text-brand-navy/75 hover:text-brand-navy hover:bg-brand-navy/5 flex items-center gap-1.5 whitespace-nowrap focus:outline-none">
                     <span>{category.title}</span>
                     {category.badge && (
                       <span className="text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-brand-lime text-brand-navy leading-normal">
@@ -361,29 +362,13 @@ export function Navbar() {
                 </div>
               );
             })}
-
-            {/* Kamus Glosarium */}
-            <Link
-              href="/kamus"
-              className="px-3.5 py-2 text-sm font-semibold rounded-full transition-all duration-150 text-brand-navy/75 hover:text-brand-navy hover:bg-brand-navy/5"
-            >
-              Kamus
-            </Link>
-
-            {/* Blog Edukasi */}
-            <Link
-              href="/blog"
-              className="px-3.5 py-2 text-sm font-semibold rounded-full transition-all duration-150 text-brand-navy/75 hover:text-brand-navy hover:bg-brand-navy/5"
-            >
-              Blog
-            </Link>
           </nav>
 
           {/* Desktop Right CTA / User Profile */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden md:flex items-center gap-2.5 xl:gap-3 shrink-0">
             <Link
               href="/harga"
-              className="text-xs font-bold px-3 py-1.5 rounded-full border border-brand-navy/20 text-brand-navy hover:bg-brand-navy/5 transition-colors"
+              className="text-xs font-bold px-3 py-1.5 rounded-full border border-brand-navy/20 text-brand-navy hover:bg-brand-navy/5 transition-colors whitespace-nowrap shrink-0"
             >
               Paket Pro ⚡
             </Link>
@@ -429,10 +414,10 @@ export function Navbar() {
                         </Link>
                       </DropdownMenuItem>
                       <DropdownMenuItem>
-                        <Link href="/akun?tab=tagihan" className="cursor-pointer flex items-center">
+                        <QueryRouterButton href="/akun?tab=tagihan" className="cursor-pointer flex items-center w-full text-left">
                           <ReceiptText className="mr-2 h-4 w-4" />
                           <span>Riwayat Transaksi</span>
-                        </Link>
+                        </QueryRouterButton>
                       </DropdownMenuItem>
                     </DropdownMenuGroup>
                     <DropdownMenuSeparator />
@@ -449,7 +434,7 @@ export function Navbar() {
             ) : (
               <Link
                 href="/masuk"
-                className="px-5 py-2.5 rounded-full bg-brand-navy hover:bg-brand-navy/90 text-brand-cream font-bold text-sm transition-all shadow-sm hover:shadow active:scale-95 flex items-center gap-2"
+                className="px-4 xl:px-5 py-2.5 rounded-full bg-brand-navy hover:bg-brand-navy/90 text-brand-cream font-bold text-sm transition-all shadow-sm hover:shadow active:scale-95 flex items-center gap-2 whitespace-nowrap shrink-0"
               >
                 Masuk / Daftar
               </Link>
@@ -498,7 +483,7 @@ export function Navbar() {
 
       {/* Premium Mobile Bento Drawer (Fullscreen Fixed Overlay, Zero CLS) */}
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 z-50 lg:hidden flex flex-col bg-brand-cream text-brand-navy">
+        <div className="fixed inset-0 h-[100dvh] z-50 lg:hidden flex flex-col bg-brand-cream text-brand-navy">
           
           {/* Drawer Top Bar */}
           <div className="h-16 px-4 border-b border-brand-navy/10 flex items-center justify-between shrink-0 bg-brand-cream/95 backdrop-blur-md">
@@ -550,7 +535,7 @@ export function Navbar() {
           </div>
 
           {/* Drawer Scrollable Content Area */}
-          <div className="flex-1 overflow-y-auto px-4 py-2 space-y-4">
+          <div className="flex-1 min-h-0 overflow-y-auto px-4 py-2 space-y-4">
             
             {/* If searching: Show Instant Search Results */}
             {searchQuery ? (
@@ -695,28 +680,12 @@ export function Navbar() {
                   </div>
                 </div>
 
-                {/* Content & Resources Section */}
+                {/* Quick Links Section */}
                 <div className="space-y-1.5 pt-1">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-brand-navy/50 px-1">
-                    📖 Sumber Belajar & Edukasi
+                    🚀 Akses &amp; Paket
                   </div>
                   <div className="grid grid-cols-2 gap-2">
-                    <Link
-                      href="/kamus"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="p-3 rounded-xl bg-white border border-brand-navy/10 hover:border-brand-navy/20 active:scale-[0.98] transition-all shadow-sm"
-                    >
-                      <div className="text-xs font-bold text-brand-navy">Kamus Pelajaran</div>
-                      <div className="text-[11px] text-brand-navy/60 mt-0.5">Glosarium SD - SMA</div>
-                    </Link>
-                    <Link
-                      href="/blog"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="p-3 rounded-xl bg-white border border-brand-navy/10 hover:border-brand-navy/20 active:scale-[0.98] transition-all shadow-sm"
-                    >
-                      <div className="text-xs font-bold text-brand-navy">Blog Edukasi</div>
-                      <div className="text-[11px] text-brand-navy/60 mt-0.5">Materi & Panduan</div>
-                    </Link>
                     <Link
                       href="/tools"
                       onClick={() => setIsMobileMenuOpen(false)}

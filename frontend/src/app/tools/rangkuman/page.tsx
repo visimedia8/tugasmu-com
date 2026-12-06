@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import RangkumanClient from './RangkumanClient';
@@ -12,6 +13,10 @@ export const metadata = {
   title: 'Buat Rangkuman Otomatis',
   description: 'Ubah materi panjang jadi poin-poin penting yang gampang dihafal dengan AI TugasMu.',
   alternates: { canonical: '/tools/rangkuman' },
+  openGraph: {
+    url: '/tools/rangkuman',
+    type: 'website',
+  },
 };
 
 export default function RangkumanPage() {
@@ -40,15 +45,81 @@ export default function RangkumanPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <RangkumanClient />
 
-      <SiblingSpokes toolId="rangkuman" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
-
       <RelatedTools toolIds={["generator-soal","math-solver","simulasi-utbk"]} />
+
+      {/* Server-Rendered Semantic SEO Thick Content */}
+      <section className="mt-8 sm:mt-10 mb-8 sm:mb-10 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-xl sm:prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600 prose-p:leading-relaxed">
+        <h2>Cara Cepat Merangkum Materi Pelajaran Tanpa Kehilangan Konsep Inti</h2>
+        <p>
+          Membaca puluhan halaman buku paket IPA, IPS, atau Sejarah menjelang ulangan sering bikin kewalahan. Tool Perangkum Materi TugasMu membantu kamu menyaring teks panjang menjadi poin-poin inti yang terstruktur — mirip catatan rapi milik kakak kelas yang paling rajin di kelas. AI kami tidak sekadar memotong kalimat awal dan akhir, melainkan mencari gagasan utama di setiap paragraf (baik{' '}
+          <Link href="/kamus/paragraf-deduktif" className="text-sky-600 font-semibold hover:underline">
+            paragraf deduktif
+          </Link>{' '}
+          maupun induktif).
+        </p>
+        <p>
+          Untuk pelajaran hafalan dan pemahaman konsep seperti{' '}
+          <Link href="/kamus/fotosintesis" className="text-sky-600 font-semibold hover:underline">
+            fotosintesis
+          </Link>, organel sel, atau kronologi peristiwa sejarah, hasil rangkuman langsung dipisahkan menjadi definisi kunci, urutan proses, dan kata penting yang sering muncul di soal pilihan ganda.
+        </p>
+
+        <details className="not-prose group my-5 rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 [&_summary::-webkit-details-marker]:hidden">
+          <summary className="flex items-center justify-between cursor-pointer list-none font-heading font-bold text-slate-900 text-sm sm:text-base">
+            <span>Lihat Tips Format Rangkuman Paling Efektif untuk Hafalan</span>
+            <span className="material-symbols-outlined text-slate-500 group-open:-rotate-180 transition-transform">keyboard_arrow_down</span>
+          </summary>
+          <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-slate-600">
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+              <strong className="text-slate-900 block mb-1">1. Bullet Points</strong>
+              Cocok untuk ciri-ciri makhluk hidup, faktor sejarah, dan syarat hukum.
+            </div>
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+              <strong className="text-slate-900 block mb-1">2. Poin Kronologis</strong>
+              Cocok untuk tahapan reaksi biologi, siklus air, dan linimasa sejarah.
+            </div>
+            <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+              <strong className="text-slate-900 block mb-1">3. Peta Konsep</strong>
+              Setelah dirangkum, uji dirimu pakai{' '}
+              <Link href="/tools/generator-soal" className="text-sky-600 font-semibold hover:underline">Generator Soal</Link>.
+            </div>
+          </div>
+        </details>
+
+        <h2>Perbandingan Merangkum Manual vs AI Perangkum TugasMu</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Aspek</th>
+                <th className="p-3.5 border-b font-bold">Merangkum Manual</th>
+                <th className="p-3.5 border-b font-bold">AI Perangkum TugasMu</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Waktu per Bab</td>
+                <td className="p-3.5">30–60 menit membaca &amp; mencatat</td>
+                <td className="p-3.5">Sekitar 10 detik jadi poin hafalan</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">Kesesuaian Kurikulum</td>
+                <td className="p-3.5">Rawan melewatkan indikator penting</td>
+                <td className="p-3.5">Disesuaikan dengan jenjang SD, SMP, SMA/SMK</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <SiblingSpokes toolId="rangkuman" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
+
       <RelatedBlogArticles kategori="ipa" categoryLabel="Rangkuman Materi Sains IPA" />
 
 

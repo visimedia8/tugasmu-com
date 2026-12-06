@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/generate-mdx.js && next dev",
-    "build": "node scripts/generate-mdx.js && next build",
+    "test:seo": "node scripts/verify-seo.js",
+    "test": "npm run test:seo",
+    "build": "npm run test:seo && node scripts/generate-mdx.js && next build",
     "start": "next start",
     "lint": "next lint",
     "lint:persona": "python scripts/lint-persona.py --strict",

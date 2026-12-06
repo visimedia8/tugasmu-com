@@ -36,6 +36,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: data.title,
     description: data.description,
     alternates: { canonical: `/tools/math-solver/${data.slug}` },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `/tools/math-solver/${data.slug}`,
+      type: 'website',
+    },
   };
 }
 
@@ -71,6 +77,7 @@ export default function MathSolverPseoPage({ params }: PageProps) {
         title={data.title}
         initialPrompt={data.initialPrompt}
         solution={data.solution}
+        precomputedOutput={data.precomputedOutput}
       />
 
       {/* Teks Unik untuk mencegah Thin Content (SEO) */}

@@ -13,18 +13,20 @@ di mana $f_p$ adalah frekuensi yang didengar pengamat, $f_s$ adalah frekuensi su
 
 Dalam bidang astronomi, Efek Doppler pada gelombang cahaya memunculkan fenomena pergeseran merah (*redshift*) pada spektrum galaksi-galaksi jauh, yang menjadi bukti empiris terkuat bahwa alam semesta sedang mengalami ekspansi mengembang sejak peristiwa Dentuman Besar (*Big Bang*).
 
-## Keterkaitan Efek Doppler dengan Fenomena Alam
+## Bagaimana Menghitung Frekuensi Efek Doppler dengan Satuan SI?
 
-Pada kajian ilmu pengetahuan alam, pemahaman mengenai **Efek Doppler** tidak berhenti pada hafalan istilah, melainkan pada keterkaitan sebab-akibat antarkomponen sistem. Fenomena perubahan frekuensi gelombang bunyi atau cahaya yang didengar pengamat akibat adanya gerak relatif antara sumber gelombang dan penerima. Kondisi lingkungan seperti suhu, tekanan, konsentrasi, atau faktor biologis sangat menentukan bagaimana mekanisme Efek Doppler berlangsung.
+Efek Doppler dapat dihitung secara presisi apabila seluruh kelajuan dikonversi terlebih dahulu ke dalam satuan SI meter per sekon ($\text{m/s}$) dan frekuensi dinyatakan dalam Hertz ($\text{Hz}$). Misalkan sebuah mobil pemadam kebakaran membunyikan sirene berfrekuensi tetap $f_s = 640\text{ Hz}$ sambil melaju lurus dengan kelajuan $72\text{ km/jam}$ melewati pejalan kaki yang berdiri diam ($v_p = 0\text{ m/s}$), sementara cepat rambat bunyi di udara pada suhu ruang bernilai $v = 340\text{ m/s}$.
 
-- **Identifikasi Variabel (Efek Doppler):** Bedakan mana komponen pemicu (input), proses konversi, dan hasil akhir (output).
-- **Analisis Eksperimen (Efek Doppler):** Perhatikan satuan ukur SI dan faktor pengontrol saat membaca grafik atau tabel praktikum.
-- **Intisari Konsep:** Efek Doppler merupakan fenomena fisis pergeseran frekuensi gelombang yang terdeteksi oleh pengamat akibat adanya pergerakan relatif antara sumber pemancar gelombang dan detektor penerima.
+Langkah pertama adalah mengonversi kelajuan sumber: $v_s = 72\text{ km/jam} = \frac{72.000\text{ m}}{3.600\text{ s}} = 20\text{ m/s}$. Ketika mobil bergerak mendekati pejalan kaki, muka gelombang bunyi terkompresi di depan kendaraan sehingga panjang gelombang memendek dan penyebut persamaan menggunakan tanda kurang ($v - v_s$):
+$$f_{p\text{ (mendekat)}} = \left( \frac{340 + 0}{340 - 20} \right) \times 640\text{ Hz} = \frac{340}{320} \times 640\text{ Hz} = 680\text{ Hz}$$
 
-### Ringkasan Evaluasi Mandiri: Efek Doppler
+Sebaliknya, tepat setelah mobil melintas dan bergerak menjauhi pejalan kaki dengan kelajuan yang sama, jarak antar-muka gelombang meregang sehingga penyebut menggunakan tanda tambah ($v + v_s$):
+$$f_{p\text{ (menjauh)}} = \left( \frac{340 - 0}{340 + 20} \right) \times 640\text{ Hz} = \frac{340}{360} \times 640\text{ Hz} \approx 604,44\text{ Hz}$$
 
-Untuk menguji pemahaman mengenai **Efek Doppler**, cobalah merangkum ulang gagasan inti (*Dinamai menurut fisikawan Austria Christian Doppler, gejala ini paling mudah diamati pada nada sirine ambulans yang terdengar bernada lebih tinggi saat melaju mendekat dan mendadak bernada lebih rendah saat menjauh.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Perbedaan nada yang didengar pengamat sebelum dan sesudah mobil melintas mencapai $\Delta f = 680 - 604,44 = 75,56\text{ Hz}$.
 
-### Pendalaman Aplikasi Efek Doppler di Kelas
+## Apa Kesalahan Tanda Aljabar yang Sering Terjadi pada Persamaan Efek Doppler?
 
-Penguasaan konsep **Efek Doppler** tidak cukup hanya dengan menghafal definisi singkat (*Fenomena perubahan frekuensi gelombang bunyi atau cahaya yang didengar pengamat akibat adanya gerak relatif antara sumber gelombang dan penerima.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Efek Doppler** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Efek Doppler**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Efek Doppler** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Efek Doppler sering menimbulkan kebingungan pada penentuan tanda positif atau negatif bagi kelajuan pengamat ($v_p$) serta kelajuan sumber ($v_s$). Kesalahan paling umum terjadi ketika siswa menghafal tanda tanpa memahami mekanisme fisis kompresi dan peregangan gelombang. Secara konseptual, gerak saling mendekat selalu memperbesar frekuensi terukur ($f_p > f_s$), sehingga pembilang harus membesar ($+v_p$) bila pengamat mendekati sumber, dan penyebut harus mengecil ($-v_s$) bila sumber mendekati pengamat.
+
+Sebaliknya, gerak saling menjauh memperkecil frekuensi terukur ($f_p < f_s$), sehingga pengamat yang menjauh memakai $-v_p$ di pembilang dan sumber yang menjauh memakai $+v_s$ di penyebut. Selain itu, kondisi angin dengan kelajuan $v_a$ ikut menggeser kecepatan rambat efektif medium udara menjadi $v + v_a$ jika angin bertiup searah perambatan bunyi dari sumber ke pengamat, atau $v - v_a$ jika berlawanan arah. Untuk gelombang elektromagnetik seperti cahaya atau radar di ruang hampa, pergeseran Doppler tidak bergantung pada medium, melainkan tunduk pada persamaan Efek Doppler relativistik yang hanya melibatkan kecepatan relatif antara pemancar dan pengamat terhadap kelajuan cahaya $c \approx 3 \times 10^8\text{ m/s}$.

@@ -34,6 +34,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: data.title,
     description: data.description,
     alternates: { canonical: `/tools/translator-arab/${data.slug}` },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `/tools/translator-arab/${data.slug}`,
+      type: 'website',
+    },
   };
 }
 
@@ -68,6 +74,7 @@ export default function TranslatorArabPseoPage({ params }: PageProps) {
         title={data.title}
         initialPrompt={data.initialPrompt}
         solution={data.solution}
+        precomputedOutput={data.precomputedOutput}
       />
 
       {/* Konten Edukatif Semantik (Pencegah Thin Content) */}

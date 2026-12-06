@@ -13,6 +13,10 @@ export const metadata = {
   description:
     'Soal generator AI gratis untuk belajar dan mengajar: buat soal pilihan ganda (A-E), essay, kisi-kisi HOTS Kurikulum Merdeka, kuis interaktif, dan export Word.',
   alternates: { canonical: '/tools/generator-soal' },
+  openGraph: {
+    url: '/tools/generator-soal',
+    type: 'website',
+  },
 };
 
 export default function GeneratorSoalPage() {
@@ -39,12 +43,14 @@ export default function GeneratorSoalPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Level HOTS (C1–C6)
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar &amp; Pendidik
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka &amp; Pendidik
           </span>
         </div>
       </div>
 
       <GeneratorSoalClient />
+
+      <RelatedTools toolIds={["rangkuman", "math-solver", "simulasi-utbk"]} />
 
       {/* Server-Rendered Semantic SEO Section (Thick Content & Dual-Intent Coverage) */}
       <section className="mt-12 bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600">
@@ -120,9 +126,8 @@ export default function GeneratorSoalPage() {
         toolId="generator-soal"
         title="Panduan Soal Generator & Bank Soal Populer"
         description="Pilih mode pembuatan soal spesifik atau latihan ujian per jenjang berikut ini:"
+        showKamus={false}
       />
-
-      <RelatedTools toolIds={["rangkuman", "math-solver", "simulasi-utbk"]} />
 
       <RelatedBlogArticles kategori="kurikulum-merdeka" categoryLabel="Kurikulum Merdeka" />
       <RelatedKamusTerms

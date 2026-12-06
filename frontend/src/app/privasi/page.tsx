@@ -3,6 +3,10 @@ export const metadata = {
   title: 'Kebijakan Privasi',
   description: 'Kebijakan Privasi TugasMu.com - Bagaimana kami melindungi dan menggunakan data Anda.',
   alternates: { canonical: '/privasi' },
+  openGraph: {
+    url: '/privasi',
+    type: 'website',
+  },
 };
 
 export default function PrivasiPage() {

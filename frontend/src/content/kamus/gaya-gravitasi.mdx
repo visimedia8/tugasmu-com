@@ -13,16 +13,17 @@ Gravitasi bumi memberikan percepatan ke bawah sebesar rata-rata $9,8 \text{ m/s}
 
 Dalam skala astrofisika modern, teori Relativitas Umum Albert Einstein menyempurnakan pemahaman gravitasi bukan lagi sekadar gaya tarik mekanis, melainkan manifestasi kelengkungan ruang-waktu empat dimensi yang diakibatkan oleh distribusi massa dan energi raksasa benda langit.
 
-## Analisis Hubungan Antarvariabel pada Gaya Gravitasi
+## Bagaimana Menghitung Gaya Gravitasi dan Medan Gravitasi pada Ketinggian Orbit?
 
-Dalam konteks pembelajaran matematika, **Gaya Gravitasi** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Gaya tarik-menarik timbal balik antara dua benda bermassa yang berbanding lurus dengan perkalian massanya dan berbanding terbalik dengan kuadrat jarak keduanya. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Gaya Gravitasi menurun mengikuti hukum kebalikan kuadrat jarak terhadap pusat massa planet, bukan dihitung dari permukaan tanah. Sebagai contoh perhitungan dengan satuan SI, dua benda bermassa $m_1 = 50\text{ kg}$ dan $m_2 = 80\text{ kg}$ yang pusat massanya terpisah sejauh $r = 2\text{ m}$ akan mengalami gaya tarik sebesar:
+$$F = 6,674 \times 10^{-11} \times \frac{50 \times 80}{2^2} = 6,674 \times 10^{-8}\text{ N}$$
 
-- **Fokus Pemodelan (Gaya Gravitasi):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Gaya Gravitasi):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Gaya Gravitasi adalah gaya fundamental alam semesta yang menimbulkan interaksi tarik-menarik antara dua objek yang memiliki massa.
+Nilai gaya yang sangat kecil ini menjelaskan mengapa interaksi gravitasi antarbenda sehari-hari tidak terasa hingga salah satu bendanya bermassa planet. Pada skala planet, sebuah satelit bermassa $m = 200\text{ kg}$ memiliki berat $W = 200\text{ kg} \times 9,8\text{ m/s}^2 = 1.960\text{ N}$ saat berada di permukaan Bumi ($r = R_{\text{Bumi}} \approx 6,37 \times 10^6\text{ m}$). Apabila satelit tersebut mengorbit pada ketinggian $h = R_{\text{Bumi}}$ di atas permukaan, jaraknya dari pusat Bumi menjadi $r' = R + R = 2R$. Akibatnya, kuat medan gravitasi berkurang menjadi seperempat nilai permukaan:
+$$g' = \left(\frac{R}{2R}\right)^2 g = \frac{1}{4} \times 9,8\text{ m/s}^2 = 2,45\text{ m/s}^2$$
+sehingga gaya gravitasi yang menarik satelit tersebut turun menjadi $F' = 200\text{ kg} \times 2,45\text{ m/s}^2 = 490\text{ N}$.
 
-### Ringkasan Evaluasi Mandiri: Gaya Gravitasi
+## Apa Perbedaan Massa dengan Berat dan Mengapa Astronot Tampak Melayang di Orbit?
 
-Untuk menguji pemahaman mengenai **Gaya Gravitasi**, cobalah merangkum ulang gagasan inti (*Sir Isaac Newton merumuskan Hukum Gravitasi Universal, yang menyatakan bahwa besarnya gaya gravitasi ($F$) antara dua partikel berbanding lurus dengan hasil kali kedua massa ($m_1$ dan $m_2$) serta berbanding terbalik dengan kuadrat jarak pisah ($r^2$) di antara pusat massa keduanya:
-$$F = G \frac{m_1 \cdot m_2}{r^2}$$
-di mana $G$ merupakan konstanta gravitasi universal bernilai $6,674 \times 10^{-11} \text{ N}\cdot\text{m}^2/\text{kg}^2$.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Gaya Gravitasi kerap memunculkan kerancuan antara konsep massa ($m$) dan berat ($W$), serta fenomena melayangnya astronot di Stasiun Luar Angkasa Internasional (ISS). Massa adalah ukuran kuantitas materi dan kelembaman suatu benda dalam satuan kilogram ($\text{kg}$) yang nilainya tetap konstan di Bumi, Bulan, maupun ruang hampa. Sebaliknya, berat merupakan gaya tarik gravitasi yang bekerja pada benda tersebut ($W = m \cdot g$) dalam satuan Newton ($\text{N}$) sehingga nilainya berubah mengikuti medan gravitasi setempat; benda bermassa $60\text{ kg}$ memiliki berat $588\text{ N}$ di Bumi ($g = 9,8\text{ m/s}^2$), namun hanya sekitar $97,2\text{ N}$ di permukaan Bulan ($g_{\text{Bulan}} \approx 1,62\text{ m/s}^2$).
+
+Kekeliruan populer lainnya ialah anggapan bahwa tidak ada gaya gravitasi di ruang angkasa dekat Bumi. Pada ketinggian orbit ISS sekitar $400\text{ km}$ dari permukaan laut, percepatan gravitasi Bumi masih mencapai sekitar $8,69\text{ m/s}^2$ atau hampir $89\%$ dari nilai permukaan. Astronot dan stasiun antariksa tampak melayang tanpa bobot (*microgravity*) bukan karena gravitasi hilang, melainkan karena keduanya sedang mengalami gerak jatuh bebas terus-menerus mengitari lengkungan Bumi dengan kelajuan orbital sekitar $7.660\text{ m/s}$, sehingga tidak ada gaya normal lantai yang menahan tubuh mereka.

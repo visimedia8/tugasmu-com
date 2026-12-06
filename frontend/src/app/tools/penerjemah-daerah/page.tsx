@@ -3,6 +3,7 @@ import PenerjemahDaerahClient from './PenerjemahDaerahClient';
 import { Languages, CheckCircle , Zap , ShieldCheck , Users } from 'lucide-react';
 import RelatedTools from '@/components/tools/RelatedTools';
 import RelatedBlogArticles from '@/components/tools/RelatedBlogArticles';
+import FAQAccordion from '@/components/shared/FAQAccordion';
 
 import SiblingSpokes from '@/components/tools/SiblingSpokes';
 import ToolSchema from '@/components/seo/ToolSchema';
@@ -11,6 +12,10 @@ export const metadata = {
   title: 'Penerjemah Bahasa Daerah (Jawa, Sunda, Minang) - TugasMu',
   description: 'Penerjemah bahasa daerah Indonesia lengkap dengan tingkatan bahasa (Krama, Ngoko, Lemes) dan penjelasan budaya lokal.',
   alternates: { canonical: '/tools/penerjemah-daerah' },
+  openGraph: {
+    url: '/tools/penerjemah-daerah',
+    type: 'website',
+  },
 };
 
 export default function PenerjemahDaerahPage() {
@@ -39,15 +44,15 @@ export default function PenerjemahDaerahPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <PenerjemahDaerahClient />
 
-      <SiblingSpokes toolId="penerjemah-daerah" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
 
-      <RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
+      <SiblingSpokes toolId="penerjemah-daerah" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="seni-budaya" categoryLabel="Bahasa Daerah & Seni Budaya" />
 
 
@@ -78,6 +83,31 @@ export default function PenerjemahDaerahPage() {
           </p>
         </div>
       </div>
+
+      <FAQAccordion
+        title="Panduan & FAQ: Penerjemah Bahasa Daerah"
+        description="Pertanyaan seputar penerjemahan Bahasa Jawa, Sunda, dan bahasa daerah Nusantara lengkap dengan tingkat kesopanan."
+        faqs={[
+          {
+            question: "Apa bedanya Ngoko dan Krama Alus dalam Bahasa Jawa?",
+            answer: (
+              <p><strong>Ngoko</strong> digunakan saat berbicara dengan teman sebaya atau orang yang lebih muda, sedangkan <strong>Krama Alus / Inggil</strong> wajib digunakan kepada orang tua, guru, atau tokoh yang dihormati agar terdengar sopan.</p>
+            ),
+          },
+          {
+            question: "Apakah penerjemah ini mendukung Bahasa Sunda Lemes dan Loma?",
+            answer: (
+              <p>Ya! Kamu bisa memilih konteks lawan bicara sehingga AI menyesuaikan kosakata <em>Loma</em> (akrab) maupun <em>Lemes</em> (halus) sesuai aturan <em>Undak-Usuk Basa Sunda</em>.</p>
+            ),
+          },
+          {
+            question: "Bisakah dipakai untuk mengerjakan tugas Muatan Lokal (Mulok) sekolah?",
+            answer: (
+              <p>Tentu. Tool ini sangat membantu untuk memahami dialog percakapan, menerjemahkan cerita rakyat daerah, hingga menyusun kalimat unggah-ungguh yang benar untuk tugas Mulok SD–SMA.</p>
+            ),
+          },
+        ]}
+      />
     </div>
   );
 }

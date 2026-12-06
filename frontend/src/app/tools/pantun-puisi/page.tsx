@@ -1,6 +1,7 @@
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import PantunPuisiClient from './PantunPuisiClient';
 import FAQAccordion from '@/components/shared/FAQAccordion';
+import Link from 'next/link';
 import RelatedTools from '@/components/tools/RelatedTools';
 import RelatedBlogArticles from '@/components/tools/RelatedBlogArticles';
 
@@ -11,6 +12,10 @@ export const metadata = {
   title: 'Generator Pantun & Puisi',
   description: 'Buat pantun dan puisi seru untuk tugas sastramu otomatis dengan AI TugasMu.',
   alternates: { canonical: '/tools/pantun-puisi' },
+  openGraph: {
+    url: '/tools/pantun-puisi',
+    type: 'website',
+  },
 };
 
 export default function PantunPuisiPage() {
@@ -39,15 +44,65 @@ export default function PantunPuisiPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <PantunPuisiClient />
 
+      <RelatedTools toolIds={["cerita-pendek","kamus-anak","pidato"]} />
+
+      {/* Server-Rendered Semantic SEO Thick Content */}
+      <section className="mt-8 sm:mt-10 mb-8 sm:mb-10 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-xl sm:prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600 prose-p:leading-relaxed">
+        <h2>Cara Membuat Pantun &amp; Puisi Sesuai Kaidah Sastra Indonesia</h2>
+        <p>
+          Tugas Bahasa Indonesia sering meminta kamu membuat{' '}
+          <Link href="/kamus/pantun" className="text-sky-600 font-semibold hover:underline">
+            pantun
+          </Link>{' '}
+          nasihat,{' '}
+          <Link href="/kamus/puisi" className="text-sky-600 font-semibold hover:underline">
+            puisi
+          </Link>{' '}
+          tema pahlawan, atau gurindam dengan rima yang pas. Masalahnya, mencari kata sampiran yang cocok rima akhirnya (a-b-a-b) dan tetap nyambung secara irama sering bikin buntu di tengah jalan. Generator Pantun &amp; Puisi TugasMu membantu menyusun bait demi bait dengan pilihan rima, diksi, dan majas yang enak dibaca.
+        </p>
+        <p>
+          Setiap karya yang dihasilkan juga bisa kamu jadikan bahan belajar untuk memahami struktur sastra lama dan modern — mulai dari jumlah suku kata per baris (8–12 suku kata pada pantun) hingga penggunaan majas personifikasi dan metafora pada puisi bebas.
+        </p>
+
+        <h2>Perbedaan Struktur Pantun, Syair, Gurindam &amp; Puisi Modern</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Jenis Karya</th>
+                <th className="p-3.5 border-b font-bold">Jumlah Baris / Bait</th>
+                <th className="p-3.5 border-b font-bold">Pola Rima &amp; Ciri Khas</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Pantun</td>
+                <td className="p-3.5">4 baris</td>
+                <td className="p-3.5">Rima a-b-a-b; baris 1–2 sampiran, baris 3–4 isi</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Syair</td>
+                <td className="p-3.5">4 baris</td>
+                <td className="p-3.5">Rima a-a-a-a; semua baris adalah isi cerita/nasihat</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">Puisi Modern</td>
+                <td className="p-3.5">Bebas</td>
+                <td className="p-3.5">Tidak terikat rima baku; fokus pada diksi &amp; majas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <SiblingSpokes toolId="pantun-puisi" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
 
-      <RelatedTools toolIds={["cerita-pendek","kamus-anak","pidato"]} />
       <RelatedBlogArticles kategori="seni-budaya" categoryLabel="Sastra & Seni Budaya" />
 
 

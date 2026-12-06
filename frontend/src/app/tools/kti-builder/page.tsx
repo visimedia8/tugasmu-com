@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
+import FAQAccordion from '@/components/shared/FAQAccordion';
 import KTIBuilderClient from './KTIBuilderClient';
 import { Microscope, CheckCircle , Zap , ShieldCheck , Users } from 'lucide-react';
 import RelatedTools from '@/components/tools/RelatedTools';
@@ -12,6 +13,10 @@ export const metadata = {
   title: 'Generator Karya Tulis Ilmiah (KTI) - Bab 1 sampai Bab 3',
   description: 'Buat struktur kerangka Karya Tulis Ilmiah (KTI) otomatis untuk siswa SMA/K. Mulai dari latar belakang hingga metodologi penelitian.',
   alternates: { canonical: '/tools/kti-builder' },
+  openGraph: {
+    url: '/tools/kti-builder',
+    type: 'website',
+  },
 };
 
 export default function KTIBuilderPage() {
@@ -40,15 +45,15 @@ export default function KTIBuilderPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <KTIBuilderClient />
 
-      <SiblingSpokes toolId="kti-builder" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["makalah-builder","parafrase","grammar-eyd"]} />
 
-      <RelatedTools toolIds={["makalah-builder","parafrase","grammar-eyd"]} />
+      <SiblingSpokes toolId="kti-builder" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Karya Tulis Ilmiah & Bahasa Indonesia" />
 
 
@@ -95,6 +100,31 @@ export default function KTIBuilderPage() {
         toolId="kti-builder"
         title="Glosarium Karya Tulis Ilmiah (KTI)"
         description="Pahami struktur karya ilmiah, sitasi daftar pustaka, metodologi, dan telaah anomi sosial:"
+      />
+
+      <FAQAccordion
+        title="Panduan & FAQ: KTI & Karya Ilmiah Builder"
+        description="Pertanyaan yang sering diajukan seputar penyusunan kerangka Karya Tulis Ilmiah (KTI) dan KIR sekolah."
+        faqs={[
+          {
+            question: "Apa bedanya KTI (Karya Tulis Ilmiah) dengan makalah biasa?",
+            answer: (
+              <p>Makalah umumnya berupa kajian pustaka atau ringkasan teori, sedangkan KTI menuntut adanya rumusan masalah penelitian, metode pengumpulan data (observasi/angket/eksperimen), serta analisis pembahasan yang menjawab hipotesis secara objektif.</p>
+            ),
+          },
+          {
+            question: "Bagaimana cara menjaga benang merah antar-bab di KTI?",
+            answer: (
+              <p>Pastikan setiap poin pada <strong>Rumusan Masalah (Bab I)</strong> memiliki landasan teori di <strong>Bab II</strong>, dibahas datanya di <strong>Bab IV</strong>, dan dijawab tuntas di <strong>Kesimpulan (Bab V)</strong> dengan jumlah poin yang sama.</p>
+            ),
+          },
+          {
+            question: "Apakah kerangka KTI dari TugasMu cocok untuk lomba KIR SMA?",
+            answer: (
+              <p>Ya! Struktur yang dihasilkan mengikuti format standar Karya Ilmiah Remaja (KIR) tingkat SMP/SMA dan bisa langsung kamu kembangkan dengan data lapangan hasil observasimu sendiri.</p>
+            ),
+          },
+        ]}
       />
     </div>
   );

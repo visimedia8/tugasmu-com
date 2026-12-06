@@ -15,16 +15,15 @@ Karakteristik penting tekanan hidrostatis adalah tidak bergantung pada bentuk wa
 
 Prinsip ini menjadi pertimbangan mendasar dalam perancangan struktur teknik sipil bendungan waduk (dinding bagian dasar dibuat jauh lebih tebal dibanding puncak) serta rekayasa lambung kapal selam agar tahan terhadap tekanan laut dalam.
 
-## Keterkaitan Tekanan Hidrostatis dengan Fenomena Alam
+## Bagaimana Menghitung Tekanan Hidrostatis, Tekanan Total, dan Pipa U Dua Fluida?
 
-Pada kajian ilmu pengetahuan alam, pemahaman mengenai **Tekanan Hidrostatis** tidak berhenti pada hafalan istilah, melainkan pada keterkaitan sebab-akibat antarkomponen sistem. Tekanan yang dihasilkan oleh fluida cair dalam keadaan diam pada suatu kedalaman tertentu akibat pengaruh percepatan gravitasi bumi. Kondisi lingkungan seperti suhu, tekanan, konsentrasi, atau faktor biologis sangat menentukan bagaimana mekanisme Tekanan Hidrostatis berlangsung.
+Tekanan Hidrostatis diukur dalam satuan SI Pascal ($\text{Pa} = \text{N/m}^2 = \text{kg/(m}\cdot\text{s}^2\text{)}$) dan dalam penerapannya kerap digabungkan dengan tekanan atmosfer di permukaan fluida ($P_0 = 101.325\text{ Pa} \approx 1\text{ atm}$). Sebagai contoh, seorang penyelam berada pada kedalaman $h = 15\text{ m}$ di bawah permukaan air laut ($\rho = 1.025\text{ kg/m}^3$, $g = 9,8\text{ m/s}^2$). Tekanan hidrostatis murni (*gauge pressure*) yang ditimbulkan oleh kolom air laut di atas penyelam adalah:
+$$P_h = 1.025\text{ kg/m}^3 \times 9,8\text{ m/s}^2 \times 15\text{ m} = 150.675\text{ Pa} \approx 150,7\text{ kPa}$$
 
-- **Identifikasi Variabel (Tekanan Hidrostatis):** Bedakan mana komponen pemicu (input), proses konversi, dan hasil akhir (output).
-- **Analisis Eksperimen (Tekanan Hidrostatis):** Perhatikan satuan ukur SI dan faktor pengontrol saat membaca grafik atau tabel praktikum.
-- **Intisari Konsep:** Tekanan Hidrostatis adalah besarnya gaya tekan per satuan luas yang dialami oleh suatu permukaan akibat berat kolom zat cair diam yang berada tepat di atasnya.
+Apabila soal menanyakan tekanan mutlak (total) yang diterima gendang telinga penyelam, tekanan udara luar wajib ditambahkan: $P_{\text{total}} = P_0 + P_h = 101.325\text{ Pa} + 150.675\text{ Pa} = 252.000\text{ Pa} = 252\text{ kPa}$ (sekitar $2,49\text{ atm}$). Prinsip kesamaan tekanan pada bidang datar yang sama juga berlaku pada manometer pipa-U berisi dua cairan tak bercampur ($\rho_1 g h_1 = \rho_2 g h_2$). Jika minyak goreng ($\rho_{\text{minyak}} = 800\text{ kg/m}^3$) dituangkan di kaki kanan setinggi $h_2 = 0,20\text{ m}$ ($20\text{ cm}$) di atas garis batas cairan, maka kolom air ($\rho_{\text{air}} = 1.000\text{ kg/m}^3$) di kaki kiri naik setinggi $h_1 = \frac{800 \times 0,20\text{ m}}{1.000} = 0,16\text{ m}$ ($16\text{ cm}$) di atas garis batas yang sama.
 
-### Ringkasan Evaluasi Mandiri: Tekanan Hidrostatis
+## Apa Kesalahan yang Sering Terjadi Saat Menentukan Kedalaman dan Bentuk Wadah pada Tekanan Hidrostatis?
 
-Untuk menguji pemahaman mengenai **Tekanan Hidrostatis**, cobalah merangkum ulang gagasan inti (*Tekanan ini bekerja seragam ke segala arah dan bertambah secara linear seiring bertambahnya kedalaman fluida dari permukaan bebas.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Tekanan Hidrostatis sering dihitung keliru oleh siswa karena salah mengambil acuan variabel ketinggian ($h$). Dalam rumus $P_h = \rho \cdot g \cdot h$, nilai $h$ mutlak berarti jarak vertikal yang diukur **dari permukaan bebas cairan ke bawah** menuju titik uji, bukan ketinggian titik tersebut yang diukur dari dasar kolam. Jika sebuah tangki berisi air setinggi $2,5\text{ m}$ dan seekor ikan berenang $0,7\text{ m}$ di atas dasar tangki, kedalaman yang dimasukkan ke persamaan adalah $h = 2,5\text{ m} - 0,7\text{ m} = 1,8\text{ m}$, bukan $0,7\text{ m}$.
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Tekanan Hidrostatis** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Tekanan Hidrostatis**.
+Kesalahan konseptual kedua adalah menganggap wadah berpenampang lebar menanggung tekanan dasar lebih besar daripada pipa sempit pada kedalaman fluida yang sama. Berdasarkan fenomena paradoks hidrostatis, gaya tekan memang membesar sebanding dengan luas alas ($F = P \cdot A$), tetapi *tekanan* per satuan luas ($\rho \cdot g \cdot h$) di kedalaman $5\text{ m}$ di sebuah danau luas bernilai identik dengan tekanan di kedalaman $5\text{ m}$ di dalam sumur sempit yang terisi jenis air yang sama.

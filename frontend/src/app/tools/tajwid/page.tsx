@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Analisis Hukum Tajwid & Tahsin Al-Quran - TugasMu',
   description: 'Cari tahu hukum bacaan tajwid (Idgham, Mad, Ikhfa) pada potongan ayat Al-Quran lengkap dengan cara membacanya.',
   alternates: { canonical: '/tools/tajwid' },
+  openGraph: {
+    url: '/tools/tajwid',
+    type: 'website',
+  },
 };
 
 export default function TajwidPage() {
@@ -47,15 +51,15 @@ export default function TajwidPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <TajwidClient />
 
-      <SiblingSpokes toolId="tajwid" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
 
-      <RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
+      <SiblingSpokes toolId="tajwid" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="agama" categoryLabel="Hukum Bacaan Tajwid Al-Qur'an" />
 
 

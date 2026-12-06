@@ -1,6 +1,7 @@
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import PidatoClient from './PidatoClient';
 import FAQAccordion from '@/components/shared/FAQAccordion';
+import Link from 'next/link';
 import RelatedTools from '@/components/tools/RelatedTools';
 import RelatedBlogArticles from '@/components/tools/RelatedBlogArticles';
 
@@ -11,6 +12,10 @@ export const metadata = {
   title: 'Generator Teks Pidato Otomatis — Semua Acara & Jenjang',
   description: 'Buat teks pidato untuk 17 Agustus, Hari Guru, Perpisahan, dan acara sekolah lainnya secara otomatis. Pilih tema, durasi, dan gaya bahasa.',
   alternates: { canonical: '/tools/pidato' },
+  openGraph: {
+    url: '/tools/pidato',
+    type: 'website',
+  },
 };
 
 export default function PidatoPage() {
@@ -39,15 +44,70 @@ export default function PidatoPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <PidatoClient />
 
+      <RelatedTools toolIds={["cerita-pendek","kamus-anak","pantun-puisi"]} />
+
+      {/* Server-Rendered Semantic SEO Thick Content */}
+      <section className="mt-8 sm:mt-10 mb-8 sm:mb-10 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-xl sm:prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600 prose-p:leading-relaxed">
+        <h2>Struktur Naskah Pidato Persuasif yang Rapi &amp; Siap Tampil di Depan Kelas</h2>
+        <p>
+          Ditunjuk jadi perwakilan kelas untuk pidato perpisahan sekolah, peringatan Hari Guru, atau tugas praktik Bahasa Indonesia? Kuncinya bukan cuma di suara yang lantang, tapi di <strong>alur naskah yang jelas sejak kalimat pembuka</strong>. Generator Teks Pidato TugasMu menyusun naskah lengkap dengan salam pembuka, sapaan kehormatan, pengantar topik, isi argumen persuasif, hingga penutup yang berkesan.
+        </p>
+        <p>
+          Setelah draf pidatomu jadi, kamu bisa langsung memoles pilihan katanya menggunakan tool{' '}
+          <Link href="/tools/grammar-bahasa-indonesia" className="text-sky-600 font-semibold hover:underline">
+            Cek Grammar &amp; EYD V
+          </Link>{' '}
+          atau memperkaya kalimat persuasif sesuai kaidah{' '}
+          <Link href="/kamus/kalimat-efektif" className="text-sky-600 font-semibold hover:underline">
+            kalimat efektif
+          </Link>{' '}
+          agar mudah diucapkan tanpa terasa kaku saat tampil di podium.
+        </p>
+
+        <h2>4 Bagian Wajib dalam Naskah Pidato Sekolah</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Bagian</th>
+                <th className="p-3.5 border-b font-bold">Fungsi Utama</th>
+                <th className="p-3.5 border-b font-bold">Porsi Durasi</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">1. Pembukaan</td>
+                <td className="p-3.5">Salam, sapaan kepala sekolah/guru, &amp; kalimat pemikat (hook)</td>
+                <td className="p-3.5">~15%</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">2. Isi &amp; Argumen</td>
+                <td className="p-3.5">Penjelasan topik, fakta pendukung, &amp; contoh nyata di sekolah</td>
+                <td className="p-3.5">~60%</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">3. Ajakan (Persuasi)</td>
+                <td className="p-3.5">Kalimat ajakan konkret yang ingin dilakukan pendengar</td>
+                <td className="p-3.5">~15%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">4. Penutup</td>
+                <td className="p-3.5">Simpulan singkat, permohonan maaf, &amp; salam penutup</td>
+                <td className="p-3.5">~10%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <SiblingSpokes toolId="pidato" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
 
-      <RelatedTools toolIds={["cerita-pendek","kamus-anak","pantun-puisi"]} />
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Naskah Pidato & Bahasa Indonesia" />
 
 

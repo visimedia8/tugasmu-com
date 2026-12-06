@@ -16,16 +16,15 @@ Perbandingan antara gaya apung ($F_a$) dan berat total benda ($W$) melahirkan ti
 
 Prinsip Archimedes diaplikasikan secara luas pada teknologi transportasi air kapal laut baja (yang berongga udara besar sehingga terapung), kapal selam dengan tangki ballast pengendali daya apung, serta balon udara atmosferik.
 
-## Penerapan Hukum Archimedes dalam Pemecahan Soal Numerik
+## Bagaimana Menghitung Gaya Apung dan Fraksi Volume Benda pada Hukum Archimedes?
 
-Dalam konteks pembelajaran matematika, **Hukum Archimedes** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Hukum fisika yang menyatakan benda yang dicelupkan sebagian atau seluruhnya ke dalam fluida akan mengalami gaya ke atas sebesar berat fluida yang dipindahkan. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Hukum Archimedes memungkinkan penentuan berat semu benda di dalam cairan maupun persentase bagian benda terapung yang terendam di bawah permukaan. Misalnya, sebuah balok logam pejal bermassa $10\text{ kg}$ memiliki berat di udara $W_{\text{udara}} = 100\text{ N}$ (dengan $g = 10\text{ m/s}^2$) dan bervolume $V = 0,004\text{ m}^3$ ($4\text{ liter}$). Apabila balok tersebut dicelupkan seluruhnya ke dalam air laut yang bermassa jenis $\rho_f = 1.025\text{ kg/m}^3$, gaya apung ke atas yang bekerja pada balok bernilai:
+$$F_a = 1.025\text{ kg/m}^3 \times 0,004\text{ m}^3 \times 10\text{ m/s}^2 = 41\text{ N}$$
 
-- **Fokus Pemodelan (Hukum Archimedes):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Hukum Archimedes):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Hukum Archimedes merupakan prinsip hidrostatika klasik yang menjelaskan mekanisme gaya apung (buoyant force) yang bekerja pada benda di dalam zat cair maupun gas.
+Akibat dorongan fluida tersebut, bacaan neraca pegas saat balok terendam penuh turun menjadi berat semu $W_{\text{semu}} = W_{\text{udara}} - F_a = 100\text{ N} - 41\text{ N} = 59\text{ N}$. Untuk kasus benda terapung dalam keadaan setimbang ($\Sigma F_y = 0$), besar gaya apung tepat mengimbangi berat benda ($F_a = W_b$), sehingga berlaku $\rho_f \cdot V_{bf} = \rho_b \cdot V_{\text{total}}$. Sebagai contoh, gunung es dengan massa jenis $\rho_{\text{es}} = 917\text{ kg/m}^3$ yang mengapung di air laut ($\rho_{\text{laut}} = 1.025\text{ kg/m}^3$) memiliki rasio volume tercelup $\frac{V_{bf}}{V_{\text{total}}} = \frac{917}{1.025} \approx 0,895$, artinya hampir $89,5\%$ volume es berada di bawah permukaan air laut.
 
-### Ringkasan Evaluasi Mandiri: Hukum Archimedes
+## Apa Kesalahan Konsep yang Sering Muncul Saat Menerapkan Hukum Archimedes?
 
-Untuk menguji pemahaman mengenai **Hukum Archimedes**, cobalah merangkum ulang gagasan inti (*Hukum ini menyatakan bahwa setiap benda yang tercelup sebagian atau seutuhnya ke dalam fluida akan mengalami gaya dorong vertikal ke atas ($F_a$) yang nilainya tepat sama dengan berat fluida yang didesak oleh benda tersebut:
-$$F_a = \rho_f \cdot V_{bf} \cdot g$$
-di mana $\rho_f$ adalah massa jenis fluida, $V_{bf}$ adalah volume bagian benda yang tercelup, dan $g$ adalah percepatan gravitasi.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Hukum Archimedes sering disalahartikan dengan mengira bahwa besar gaya apung bergantung pada massa jenis atau berat benda yang dicelupkan. Apabila sebuah kubus aluminium ($2.700\text{ kg/m}^3$) dan sebuah kubus timbal ($11.340\text{ kg/m}^3$) memiliki volume identik sebesar $1 \times 10^{-4}\text{ m}^3$ ($100\text{ cm}^3$) dan keduanya tercelup penuh dalam air tawar ($\rho_f = 1.000\text{ kg/m}^3$), kedua kubus menerima gaya apung yang sama persis, yaitu $F_a = 1.000 \times 10^{-4} \times 10 = 1\text{ N}$. Perbedaan massa jenis benda hanya menentukan apakah gaya apung tersebut cukup untuk menahan beratnya agar tidak tenggelam.
+
+Kesalahan perhitungan lain muncul saat siswa memasukkan volume total benda ($V_{\text{total}}$) alih-alih volume yang benar-benar tercelup ($V_{bf}$) pada kasus benda mengapung, atau lupa mengonversi satuan $\text{g/cm}^3$ ke $\text{kg/m}^3$ dengan faktor pengali $1.000$. Selain itu, secara mekanisme fisis, gaya apung sesungguhnya muncul akibat selisih tekanan hidrostatis antara sisi bawah benda yang lebih dalam ($P_{\text{bawah}} = \rho_f g h_2$) dan sisi atas benda ($P_{\text{atas}} = \rho_f g h_1$), sehingga dorongan netto fluida selalu mengarah tegak lurus ke atas berlawanan dengan vektor gravitasi.

@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Penjelas Konsep Materi Kejuruan SMK - TugasMu',
   description: 'Tanya teori teknis spesifik jurusanmu. Mulai dari mesin, koding, hingga resep, dijawab dengan bahasa praktikal dunia kerja.',
   alternates: { canonical: '/tools/penjelas-kejuruan' },
+  openGraph: {
+    url: '/tools/penjelas-kejuruan',
+    type: 'website',
+  },
 };
 
 export default function PenjelasKejuruanPage() {
@@ -47,15 +51,15 @@ export default function PenjelasKejuruanPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <PenjelasKejuruanClient />
 
-      <SiblingSpokes toolId="penjelas-kejuruan" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["proposal-usaha","akuntansi-solver","cv-lamaran"]} />
 
-      <RelatedTools toolIds={["proposal-usaha","akuntansi-solver","cv-lamaran"]} />
+      <SiblingSpokes toolId="penjelas-kejuruan" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="smk" categoryLabel="Materi Teori Kejuruan SMK" />
 
 

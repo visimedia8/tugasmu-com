@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Academic English Essay Writer (IGCSE, IELTS, TOEFL) Outline',
   description: 'Generate high-scoring academic essay structures automatically using PEEL methodology for Cambridge, IB, and IELTS students.',
   alternates: { canonical: '/tools/essay-english' },
+  openGraph: {
+    url: '/tools/essay-english',
+    type: 'website',
+  },
 };
 
 export default function EssayEnglishPage() {
@@ -47,15 +51,15 @@ export default function EssayEnglishPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <EssayEnglishClient />
 
-      <SiblingSpokes toolId="essay-english" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
 
-      <RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
+      <SiblingSpokes toolId="essay-english" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="bahasa-inggris" categoryLabel="Bahasa Inggris & Esai" />
 
 

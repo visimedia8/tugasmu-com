@@ -95,7 +95,7 @@ export default function ParafraseClient({ initialInputText = '' }: ParafraseClie
       <UsageLimitModal isOpen={showLimitModal} onClose={() => setShowLimitModal(false)} />
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
       {/* Left Column: Input & Configuration */}
-      <div className="lg:col-span-5 bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-sm space-y-space-lg sticky top-20 border border-slate-100">
+      <div className="lg:col-span-5 bg-surface-container-lowest rounded-2xl p-4 sm:p-space-lg md:p-space-xl shadow-sm space-y-space-lg lg:sticky lg:top-20 border border-slate-100">
         <div className="flex items-center justify-between pb-space-sm">
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
@@ -106,7 +106,7 @@ export default function ParafraseClient({ initialInputText = '' }: ParafraseClie
           <span className="font-label-sm text-label-sm text-primary px-2 py-0.5 rounded-full bg-primary-fixed">AI Mode Pintar</span>
         </div>
 
-        <div className="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-200 mb-12">
+        <div className="bg-white p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl shadow-sm border border-slate-200 mb-4 lg:mb-12">
       <form onSubmit={handleGenerate} className="space-y-space-md">
           <FilterUniversal value={filter} onChange={setFilter} disabled={isGenerating} />
           

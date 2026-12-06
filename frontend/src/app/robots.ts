@@ -4,9 +4,14 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
+        userAgent: ['Googlebot', 'Bingbot', 'Mediapartners-Google'],
+        allow: ['/', '/api/og'],
+        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/*?*'],
+      },
+      {
         userAgent: '*',
         allow: ['/', '/api/og'],
-        disallow: ['/api/', '/admin/', '/akun/', '/s/'],
+        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/*?*'],
       },
       {
         userAgent: [

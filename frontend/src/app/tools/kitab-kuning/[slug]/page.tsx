@@ -34,6 +34,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: data.title,
     description: data.description,
     alternates: { canonical: `/tools/kitab-kuning/${data.slug}` },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `/tools/kitab-kuning/${data.slug}`,
+      type: 'website',
+    },
   };
 }
 
@@ -68,6 +74,7 @@ export default function KitabKuningPseoPage({ params }: PageProps) {
         title={data.title}
         initialPrompt={data.initialPrompt}
         solution={data.solution}
+        precomputedOutput={data.precomputedOutput}
       />
 
       {/* Konten Edukatif Semantik (Pencegah Thin Content) */}

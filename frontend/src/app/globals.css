@@ -234,4 +234,24 @@
     border-radius: 0.375rem;
     font-size: 0.875em;
   }
+
+  /* Mobile-safe overflow for tables, code blocks, and math */
+  .prose table,
+  .prose-content table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+  .prose pre,
+  .prose-content pre {
+    overflow-x: auto;
+    max-width: 100%;
+  }
+  .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    padding-block: 0.25rem;
+  }
 }

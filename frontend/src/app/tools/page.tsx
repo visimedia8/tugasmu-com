@@ -9,6 +9,7 @@ export const metadata = {
   openGraph: {
     title: 'Direktori Tools AI Pelajar & Guru Gratis | TugasMu',
     description: 'Pilih 29 tool AI dari TugasMu untuk bantu belajar dan tugas sekolah.',
+    url: '/tools',
     type: 'website',
     images: [
       {
@@ -73,7 +74,7 @@ export default function ToolsPage() {
               <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
             </span>
             <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-              <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+              <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
             </span>
           </div>
 

@@ -1,11 +1,16 @@
 import GuruWaitlistForm from './GuruWaitlistForm';
 import Link from 'next/link';
+import QueryRouterButton from '@/components/shared/QueryRouterButton';
 
 export const metadata = {
   title: 'Workspace Guru & Pendidik AI Gratis (Freemium)',
   description:
     'Buat soal ulangan harian, PTS, kisi-kisi Taksonomi Bloom, dan rangkuman materi ajar dengan soal generator AI TugasMu. Kuota freemium setara siswa, siap export Word (.doc).',
   alternates: { canonical: '/guru' },
+  openGraph: {
+    url: '/guru',
+    type: 'website',
+  },
 };
 
 export default function GuruHubPage() {
@@ -49,12 +54,12 @@ export default function GuruHubPage() {
           Gunakan akun dan kuota freemium yang sama dengan siswa—tanpa biaya khusus di awal. Susun draf naskah ulangan harian, kisi-kisi HOTS, hingga kunci jawaban terpisah siap unduh ke Microsoft Word.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <Link
+          <QueryRouterButton
             href="/tools/generator-soal?mode=guru"
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-navy hover:bg-slate-800 text-white font-semibold text-base shadow-md transition-all"
           >
             Buka Soal Generator (Mode Guru) →
-          </Link>
+          </QueryRouterButton>
           <Link
             href="/tools/generator-soal/soal-generator-ulangan-harian-guru"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-base transition-all"
@@ -70,26 +75,36 @@ export default function GuruHubPage() {
           Tools Siap Pakai untuk Pendidik &amp; Tutor
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {guruTools.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="group bg-white border border-slate-200 hover:border-brand-navy/40 rounded-2xl p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
-            >
-              <div>
-                <span className="inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 mb-3">
-                  {item.badge}
+          {guruTools.map((item) => {
+            const cardInner = (
+              <>
+                <div>
+                  <span className="inline-block text-xs font-bold px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 mb-3">
+                    {item.badge}
+                  </span>
+                  <h3 className="font-heading font-bold text-lg text-slate-900 group-hover:text-brand-navy mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed mb-4">{item.desc}</p>
+                </div>
+                <span className="text-sm font-semibold text-brand-navy group-hover:translate-x-1 transition-transform inline-block">
+                  Gunakan Sekarang →
                 </span>
-                <h3 className="font-heading font-bold text-lg text-slate-900 group-hover:text-brand-navy mb-2">
-                  {item.title}
-                </h3>
-                <p className="text-sm text-slate-600 leading-relaxed mb-4">{item.desc}</p>
-              </div>
-              <span className="text-sm font-semibold text-brand-navy group-hover:translate-x-1 transition-transform inline-block">
-                Gunakan Sekarang →
-              </span>
-            </Link>
-          ))}
+              </>
+            );
+            const cardClass =
+              'group text-left bg-white border border-slate-200 hover:border-brand-navy/40 rounded-2xl p-6 shadow-xs hover:shadow-md transition-all flex flex-col justify-between';
+
+            return item.href.includes('?') ? (
+              <QueryRouterButton key={item.href} href={item.href} className={cardClass}>
+                {cardInner}
+              </QueryRouterButton>
+            ) : (
+              <Link key={item.href} href={item.href} className={cardClass}>
+                {cardInner}
+              </Link>
+            );
+          })}
         </div>
       </div>
 

@@ -151,6 +151,11 @@ const nextConfig = {
         destination: '/tools/grammar-bahasa-inggris/:slug',
         permanent: true,
       },
+      {
+        source: '/kamus/turnitin',
+        destination: '/kamus/integritas-akademik',
+        permanent: true,
+      },
       // Fallback 301 Redirects for legacy mock homepage URLs
       {
         source: '/blog/bahasa-indonesia/cara-membuat-teks-eksplanasi-fenomena-alam',
@@ -267,6 +272,28 @@ const nextConfig = {
           {
             key: 'CDN-Cache-Control',
             value: 'public, max-age=86400, stale-while-revalidate=86400',
+          },
+        ],
+      },
+      {
+        source: '/_next/static/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow',
+          },
+        ],
+      },
+      {
+        source: '/favicon.ico',
+        headers: [
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow',
           },
         ],
       },

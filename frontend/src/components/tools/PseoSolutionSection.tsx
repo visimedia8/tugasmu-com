@@ -18,6 +18,7 @@ interface PseoSolutionSectionProps {
   title: string;
   initialPrompt: string;
   solution?: PseoSolution;
+  precomputedOutput?: string;
 }
 
 export default function PseoSolutionSection({
@@ -25,6 +26,7 @@ export default function PseoSolutionSection({
   title,
   initialPrompt,
   solution,
+  precomputedOutput,
 }: PseoSolutionSectionProps) {
   if (!solution || !solution.steps || solution.steps.length === 0) {
     return null;
@@ -140,6 +142,18 @@ export default function PseoSolutionSection({
           </p>
         </div>
       </div>
+
+      {/* Contoh Hasil Pembahasan AI (Precomputed SSR Output) */}
+      {precomputedOutput && (
+        <div className="mb-6 p-4 md:p-5 rounded-2xl bg-sky-50/60 border border-sky-200/70">
+          <span className="text-xs font-bold uppercase tracking-wider text-sky-800 block mb-2">
+            Contoh Ringkasan Output Terstruktur:
+          </span>
+          <p className="text-slate-700 text-sm leading-relaxed whitespace-pre-line">
+            {precomputedOutput}
+          </p>
+        </div>
+      )}
 
       {/* Tips Tambahan jika ada */}
       {solution.tips && (

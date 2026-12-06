@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Penjelas Derajat dan Makna Hadits (Syarah)',
   description: 'Cari tahu derajat hadits (shahih/dhaif) dan penjelasan kandungannya secara komprehensif.',
   alternates: { canonical: '/tools/penjelas-hadits' },
+  openGraph: {
+    url: '/tools/penjelas-hadits',
+    type: 'website',
+  },
 };
 
 export default function PenjelasHaditsPage() {
@@ -47,15 +51,15 @@ export default function PenjelasHaditsPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <PenjelasHaditsClient />
 
-      <SiblingSpokes toolId="penjelas-hadits" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
 
-      <RelatedTools toolIds={["kitab-kuning","nahwu-shorof","muhafazhah"]} />
+      <SiblingSpokes toolId="penjelas-hadits" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="agama" categoryLabel="Hadits & Pendidikan Agama Islam" />
 
 

@@ -100,7 +100,7 @@ export const toolsSchemaData: Record<string, { name: string; alternateName?: str
     name: "Pembuat Karya Tulis Ilmiah (KTI)",
     description: "Rancang struktur BAB 1 hingga BAB 5 untuk Karya Tulis Ilmiah (KIR) dengan mudah dan terstruktur.",
     faqs: [
-      { q: "Apakah KTI yang dibuat bebas plagiat?", a: "Struktur dan gagasan yang diusulkan oleh AI sangat orisinal, namun kamu tetap wajib melakukan penelitian nyata." },
+      { q: "Apakah KTI yang dibuat orisinal dan beretika sitasi?", a: "Struktur dan gagasan yang diusulkan oleh AI sangat orisinal, namun kamu tetap wajib melakukan penelitian nyata." },
       { q: "Bisa membuat daftar pustaka?", a: "Ya, alat ini akan memandu kamu menulis rujukan dengan format APA atau MLA." }
     ]
   },

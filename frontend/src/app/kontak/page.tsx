@@ -4,6 +4,10 @@ export const metadata = {
   title: 'Kontak',
   description: 'Hubungi tim TugasMu untuk pertanyaan, saran, atau laporan masalah.',
   alternates: { canonical: '/kontak' },
+  openGraph: {
+    url: '/kontak',
+    type: 'website',
+  },
 };
 
 export default function KontakPage() {

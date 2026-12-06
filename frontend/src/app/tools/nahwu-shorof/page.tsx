@@ -12,6 +12,10 @@ export const metadata = {
   title: "Penjelas Nahwu & Shorof (Bedah I'rab Otomatis)",
   description: "Analisis I'rab dan kedudukan tata bahasa (Nahwu Shorof) dari sebuah kalimat Arab secara otomatis untuk santri dan siswa MA.",
   alternates: { canonical: '/tools/nahwu-shorof' },
+  openGraph: {
+    url: '/tools/nahwu-shorof',
+    type: 'website',
+  },
 };
 
 export default function NahwuShorofPage() {
@@ -47,15 +51,15 @@ export default function NahwuShorofPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <NahwuShorofClient />
 
-      <SiblingSpokes toolId="nahwu-shorof" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kitab-kuning","muhafazhah","tafsir-quran"]} />
 
-      <RelatedTools toolIds={["kitab-kuning","muhafazhah","tafsir-quran"]} />
+      <SiblingSpokes toolId="nahwu-shorof" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="agama" categoryLabel="Kaidah Bahasa Arab & Agama" />
 
 

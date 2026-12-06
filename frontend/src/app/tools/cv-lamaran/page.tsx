@@ -13,6 +13,10 @@ export const metadata = {
   title: 'Generator CV & Surat Lamaran Kerja ATS Friendly - Khusus Lulusan SMK',
   description: 'Buat CV dan Surat Lamaran Kerja otomatis yang lolos sistem ATS HRD. Dirancang khusus untuk Fresh Graduate lulusan SMK agar cepat dapat panggilan kerja.',
   alternates: { canonical: '/tools/cv-lamaran' },
+  openGraph: {
+    url: '/tools/cv-lamaran',
+    type: 'website',
+  },
 };
 
 export default function CVLamaranPage() {
@@ -41,15 +45,15 @@ export default function CVLamaranPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <CVLamaranClient />
 
-      <SiblingSpokes toolId="cv-lamaran" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["proposal-usaha","akuntansi-solver","penjelas-kejuruan"]} />
 
-      <RelatedTools toolIds={["proposal-usaha","akuntansi-solver","penjelas-kejuruan"]} />
+      <SiblingSpokes toolId="cv-lamaran" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="smk" categoryLabel="Kejuruan SMK & Karir" />
 
 

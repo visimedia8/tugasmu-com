@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: Props) {
     openGraph: {
       title: post.title,
       description: post.description,
+      url: `/blog/${resolvedParams.kategori}/${resolvedParams.slug}`,
       type: 'article',
       publishedTime: post.date,
       images: [

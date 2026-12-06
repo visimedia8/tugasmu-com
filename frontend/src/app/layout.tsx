@@ -7,6 +7,15 @@ import 'katex/dist/katex.min.css';
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans', display: 'swap' });
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces', display: 'swap' });
 
+const defaultOgImages = [
+  {
+    url: '/api/og?title=AI%20Yang%20Ngerti%20Pelajaran%20Kamu&category=Platform%20Edukasi',
+    width: 1200,
+    height: 630,
+    alt: 'TugasMu Banner',
+  },
+];
+
 export const metadata = {
   metadataBase: new URL('https://tugasmu.com'),
   title: {
@@ -14,6 +23,16 @@ export const metadata = {
     default: 'TugasMu | AI yang ngerti pelajaran kamu',
   },
   description: 'Platform AI Gratis untuk Bantu Belajar Siswa Indonesia',
+  alternates: {
+    types: {
+      'application/rss+xml': [
+        {
+          url: 'https://tugasmu.com/feed.xml',
+          title: 'Blog Edukasi TugasMu RSS Feed',
+        },
+      ],
+    },
+  },
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
@@ -28,14 +47,7 @@ export const metadata = {
     siteName: 'TugasMu',
     locale: 'id_ID',
     type: 'website',
-    images: [
-      {
-        url: '/api/og?title=AI%20Yang%20Ngerti%20Pelajaran%20Kamu&category=Platform%20Edukasi',
-        width: 1200,
-        height: 630,
-        alt: 'TugasMu Banner',
-      },
-    ],
+    images: defaultOgImages,
   },
   other: {
     'google-adsense-account': 'ca-pub-4090835276472949',
@@ -99,12 +111,7 @@ export default function RootLayout({
               "@type": "WebSite",
               "name": "TugasMu",
               "url": "https://tugasmu.com",
-              "description": "Platform AI Gratis untuk Bantu Belajar Siswa Indonesia",
-              "potentialAction": {
-                "@type": "SearchAction",
-                "target": "https://tugasmu.com/blog?q={search_term_string}",
-                "query-input": "required name=search_term_string"
-              }
+              "description": "Platform AI Gratis untuk Bantu Belajar Siswa Indonesia"
             })
           }}
         />
@@ -123,11 +130,11 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={cn("font-sans bg-brand-cream text-brand-navy flex flex-col min-h-screen", dmSans.variable, fraunces.variable)}>
+      <body className={cn("font-sans bg-brand-cream text-brand-navy flex flex-col min-h-[100dvh] overflow-x-clip", dmSans.variable, fraunces.variable)}>
         <Providers>
           <Navbar />
           <Breadcrumb />
-          <main className="flex-1">
+          <main className="flex-1 w-full min-w-0">
             {children}
           </main>
           <Footer />

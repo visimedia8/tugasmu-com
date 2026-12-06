@@ -24,7 +24,7 @@ export default function RelatedBlogArticles({
   const displayCategory = categoryLabel || kategori.replace(/-/g, ' ');
 
   return (
-    <div className="mt-12 bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm mb-12">
+    <div className="mt-8 sm:mt-10 bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 border border-slate-200 shadow-sm mb-8 sm:mb-10">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-100">
         <div>
           <div className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">

@@ -8,20 +8,21 @@ Matriks adalah susunan bilangan, simbol, atau ekspresi matematika yang diatur da
 
 Dalam matematika tingkat lanjut, matriks berfungsi untuk menyederhanakan dan menyelesaikan sistem persamaan linear dengan banyak variabel. Selain itu, konsep operasi matriks (penjumlahan, perkalian, invers) adalah fondasi utama dari ilmu komputer, pemrograman grafis 3D, dan algoritma kecerdasan buatan (AI).
 
-## Kaidah Verifikasi Perhitungan Matriks
+## Bagaimana Aturan Operasi Penjumlahan dan Perkalian Matriks?
 
-Dalam konteks pembelajaran matematika, **Matriks** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Pengertian matriks dalam matematika, susunan baris dan kolom, serta kegunaannya dalam komputasi. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Matriks hanya dapat dioperasikan sesuai syarat dimensi (ordo) yang ketat agar setiap elemen memiliki pasangan yang sah. Pada operasi penjumlahan dan pengurangan, dua matriks wajib memiliki ordo yang persis sama, dan perhitungannya dilakukan elemen demi elemen pada posisi baris dan kolom yang bersesuaian. Sementara itu, operasi perkalian dua matriks $A \cdot B$ hanya terdefinisi apabila jumlah kolom matriks $A$ sama dengan jumlah baris matriks $B$; jika $A$ berordo $m \times n$ dan $B$ berordo $n \times p$, maka matriks hasilnya berordo $m \times p$.
 
-- **Fokus Pemodelan (Matriks):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Matriks):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Matriks adalah susunan bilangan, simbol, atau ekspresi matematika yang diatur dalam format baris (horizontal) dan kolom (vertikal), kemudian diapit oleh tanda kurung biasa ( ) atau kurung siku  .
+Sebagai contoh konkret, misalkan matriks $P = \begin{pmatrix} 2 & 1 \\ 0 & 4 \end{pmatrix}$ berordo $2 \times 2$ dan matriks $Q = \begin{pmatrix} 3 & -1 & 5 \\ 2 & 6 & 1 \end{pmatrix}$ berordo $2 \times 3$. Karena jumlah kolom $P$ ($2$) sama dengan jumlah baris $Q$ ($2$), hasil kali $P \cdot Q$ terdefinisi dengan ordo $2 \times 3$. Setiap elemen pada hasil kali diperoleh dari penjumlahan hasil kali baris matriks $P$ dengan kolom matriks $Q$:
 
-### Ringkasan Evaluasi Mandiri: Matriks
+- Baris 1: $[2(3)+1(2),\; 2(-1)+1(6),\; 2(5)+1(1)] = [8,\; 4,\; 11]$
+- Baris 2: $[0(3)+4(2),\; 0(-1)+4(6),\; 0(5)+4(1)] = [8,\; 24,\; 4]$
 
-Untuk menguji pemahaman mengenai **Matriks**, cobalah merangkum ulang gagasan inti (*Ukuran sebuah matriks disebut ordo, yang dinyatakan dengan m x n (jumlah baris dikali jumlah kolom).*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Dengan demikian, diperoleh matriks hasil $P \cdot Q = \begin{pmatrix} 8 & 4 & 11 \\ 8 & 24 & 4 \end{pmatrix}$. Pada operasi lain, transpos matriks (disimbolkan $Q^T$) dilakukan dengan menukar baris menjadi kolom, sehingga $Q$ yang berordo $2 \times 3$ berubah menjadi $Q^T = \begin{pmatrix} 3 & 2 \\ -1 & 6 \\ 5 & 1 \end{pmatrix}$ berordo $3 \times 2$.
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Matriks** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Matriks**.
+## Apa Kesalahan Umum Saat Melakukan Operasi Perkalian dan Transpos Matriks?
 
-### Pendalaman Aplikasi Matriks di Kelas
+Matriks sering diperlakukan oleh pelajar pemula seperti perkalian aljabar biasa yang mengabaikan aturan baris-kolom serta sifat non-komutatif. Kekeliruan paling mendasar adalah mengalikan dua matriks dengan cara mengali silang atau mengalikan elemen seletak, misalnya menganggap $\begin{pmatrix} a & b \\ c & d \end{pmatrix} \cdot \begin{pmatrix} e & f \\ g & h \end{pmatrix}$ sama dengan $\begin{pmatrix} ae & bf \\ cg & dh \end{pmatrix}$. Cara tersebut hanya berlaku pada perkalian skalar (satu bilangan dikalikan ke seluruh elemen matriks), bukan perkalian antar-dua matriks.
 
-Penguasaan konsep **Matriks** tidak cukup hanya dengan menghafal definisi singkat (*Pengertian matriks dalam matematika, susunan baris dan kolom, serta kegunaannya dalam komputasi.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Matriks** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Matriks**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Matriks** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Kesalahan kedua adalah menganggap perkalian matriks bersifat komutatif ($A \cdot B = B \cdot A$). Merujuk pada contoh matriks $P$ ($2 \times 2$) dan $Q$ ($2 \times 3$) di atas, hasil $P \cdot Q$ ada dan berordo $2 \times 3$, tetapi $Q \cdot P$ tidak dapat dihitung sama sekali karena jumlah kolom $Q$ ($3$) tidak cocok dengan jumlah baris $P$ ($2$). Bahkan ketika kedua matriks berbentuk persegi berordo $2 \times 2$, hasil $A \cdot B$ umumnya tetap berbeda dari $B \cdot A$.
+
+Selain itu, dalam menyusun persamaan matriks dari sistem persamaan linear seperti $2x + 3y = 13$ dan $x - 4y = -10$, koefisien variabel harus ditulis secara konsisten per kolom variabelnya menjadi $\begin{pmatrix} 2 & 3 \\ 1 & -4 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 13 \\ -10 \end{pmatrix}$. Kesalahan menempatkan koefisien $x$ dan $y$ yang tertukar kolom akan mengacaukan seluruh solusi sistem persamaan.

@@ -8,6 +8,7 @@ export const metadata = {
   openGraph: {
     title: 'Blog Edukasi & Panduan Materi Siswa | TugasMu',
     description: 'Kumpulan artikel dan panduan belajar untuk siswa Indonesia.',
+    url: '/blog',
     type: 'website',
     images: [
       {

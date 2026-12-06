@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Tool Parafrase Teks AI Gratis',
   description: 'Tulis ulang kalimat tugasmu dengan susunan kalimat efektif, variasi kosakata baku, dan standar EYD V menggunakan AI TugasMu.',
   alternates: { canonical: '/tools/parafrase' },
+  openGraph: {
+    url: '/tools/parafrase',
+    type: 'website',
+  },
 };
 
 export default function ParafrasePage() {
@@ -104,17 +108,92 @@ export default function ParafrasePage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <ParafraseClient />
 
-      <SiblingSpokes toolId="parafrase" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
-
       <RelatedTools toolIds={["kti-builder","makalah-builder","grammar-eyd"]} />
 
-        
+      {/* Server-Rendered Semantic SEO Thick Content */}
+      <section className="mt-8 sm:mt-10 mb-8 sm:mb-10 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 border border-slate-200 shadow-xs prose prose-slate max-w-none prose-h2:text-xl sm:prose-h2:text-2xl prose-h2:font-heading prose-h2:text-slate-900 prose-p:text-slate-600 prose-p:leading-relaxed">
+        <h2>Cara Kerja Tool Parafrase AI untuk Tugas Sekolah &amp; Makalah</h2>
+        <p>
+          Pernah nggak kamu sudah nemu referensi bagus dari buku paket atau artikel, tapi bingung gimana cara menulis ulangnya supaya nggak dianggap nyontek atau kena deteksi plagiarisme? Tool parafrase TugasMu membantu kamu merangkai ulang kalimat dengan susunan bahasa Indonesia yang natural, runtut, dan tetap mempertahankan ide pokok aslinya sesuai kaidah{' '}
+          <Link href="/kamus/integritas-akademik" className="text-sky-600 font-semibold hover:underline">
+            integritas akademik
+          </Link>.
+        </p>
+        <p>
+          Berbeda dengan alat penukar sinonim otomatis yang sering bikin kalimat jadi kaku atau aneh dibaca guru, AI kami memahami konteks pelajaran SD, SMP, SMA/SMK, hingga tugas kuliah awal. Kamu bisa memilih nada bahasa (Santai, Formal, atau Akademik) agar hasilnya pas untuk makalah,{' '}
+          <Link href="/tools/kti-builder" className="text-sky-600 font-semibold hover:underline">
+            karya tulis ilmiah
+          </Link>, maupun teks presentasi.
+        </p>
+
+        <details className="not-prose group my-5 rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 [&_summary::-webkit-details-marker]:hidden">
+          <summary className="flex items-center justify-between cursor-pointer list-none font-heading font-bold text-slate-900 text-sm sm:text-base">
+            <span>Lihat Contoh Parafrase (Before → After)</span>
+            <span className="material-symbols-outlined text-slate-500 group-open:-rotate-180 transition-transform">keyboard_arrow_down</span>
+          </summary>
+          <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+            <div className="p-4 rounded-xl bg-white border border-slate-200">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-rose-600 mb-1.5">Teks Asli (Sumber)</span>
+              <p className="text-slate-600 leading-relaxed">
+                &ldquo;Pemanasan global terjadi karena meningkatnya konsentrasi gas rumah kaca di atmosfer bumi akibat aktivitas manusia seperti pembakaran bahan bakar fosil.&rdquo;
+              </p>
+            </div>
+            <div className="p-4 rounded-xl bg-sky-50/70 border border-sky-200">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-sky-700 mb-1.5">Hasil Parafrase (Mode Akademik)</span>
+              <p className="text-slate-700 leading-relaxed">
+                &ldquo;Kenaikan suhu rata-rata bumi dipicu oleh penumpukan gas rumah kaca di lapisan atmosfer, yang sebagian besar berasal dari penggunaan energi fosil oleh manusia.&rdquo;
+              </p>
+            </div>
+          </div>
+        </details>
+
+        <h2>Perbandingan Mode Parafrase &amp; Kapan Memakainya</h2>
+        <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-4">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-slate-50 text-slate-800">
+              <tr>
+                <th className="p-3.5 border-b font-bold">Mode Bahasa</th>
+                <th className="p-3.5 border-b font-bold">Karakter Kalimat</th>
+                <th className="p-3.5 border-b font-bold">Cocok Untuk Tugas</th>
+              </tr>
+            </thead>
+            <tbody className="text-slate-600">
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Akademik (EYD V)</td>
+                <td className="p-3.5">Struktur baku, objektif, dan padat makna</td>
+                <td className="p-3.5">Makalah, KTI, laporan praktikum, skripsi awal</td>
+              </tr>
+              <tr className="border-b">
+                <td className="p-3.5 font-semibold text-slate-800">Formal Sekolah</td>
+                <td className="p-3.5">Sopan, jelas, dan mudah dipahami guru</td>
+                <td className="p-3.5">Tugas esai PPKn, Sejarah, laporan PKL SMK</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-800">Santai / Presentasi</td>
+                <td className="p-3.5">Komunikatif dan mengalir saat diucapkan</td>
+                <td className="p-3.5">Naskah presentasi kelompok &amp; rangkuman belajar</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>Tips anti-jebakan:</strong> Setelah memparafrase paragraf, pastikan kamu tetap membaca ulang hasilnya agar istilah kunci (seperti nama tokoh, rumus, atau tahun peristiwa) tidak ikut berubah, lalu cantumkan{' '}
+          <Link href="/kamus/daftar-pustaka" className="text-sky-600 font-semibold hover:underline">
+            daftar pustaka
+          </Link>{' '}
+          dari sumber rujukan aslinya.
+        </p>
+      </section>
+
+      <SiblingSpokes toolId="parafrase" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
+
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Bahasa Indonesia & Penulisan" />
       <RelatedKamusTerms toolId="parafrase" title="Glosarium Penulisan Akademik & Tata Bahasa" description="Pahami kaidah paragraf deduktif-induktif, integritas akademik, dan teknik penulisan kalimat efektif:" />
 

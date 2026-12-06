@@ -123,7 +123,7 @@ export const KAMUS_TO_PSEO_SPOKES: Record<string, SpokeLink[]> = {
   ],
   "kalimat-efektif": [
     { toolId: "grammar-bahasa-indonesia", slug: "koreksi-kalimat-efektif", badge: "Grammar EYD", title: "Koreksi Kalimat Efektif Sesuai Kaidah SPOK" },
-    { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Parafrase Jurnal Ilmiah Bebas Plagiat" },
+    { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Parafrase Jurnal Ilmiah Orisinal & Beretika Sitasi" },
   ],
   "kalimat-pasif": [
     { toolId: "parafrase", slug: "parafrase-kalimat-pasif", badge: "Parafrase AI", title: "Parafrase Kalimat Pasif" },
@@ -210,7 +210,7 @@ export const KAMUS_TO_PSEO_SPOKES: Record<string, SpokeLink[]> = {
     { toolId: "pantun-puisi", slug: "pantun-pembuka-presentasi-lucu-dan-menarik", badge: "Pantun & Puisi", title: "Pantun Pembuka Presentasi Lucu & Menarik" },
   ],
   "parafrase": [
-    { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Parafrase Jurnal Ilmiah Bebas Plagiat" },
+    { toolId: "parafrase", slug: "parafrase-jurnal-ilmiah", badge: "Parafrase AI", title: "Parafrase Jurnal Ilmiah Orisinal & Beretika Sitasi" },
     { toolId: "parafrase", slug: "parafrase-jurnal-nasional-sinta-akademik", badge: "Parafrase AI", title: "Parafrase Jurnal Nasional Sinta & Standar Sitasi" },
   ],
   "pecahan-campuran": [

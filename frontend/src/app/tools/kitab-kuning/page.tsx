@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Translator Kitab Kuning & Arab Gundul - TugasMu',
   description: 'Terjemahkan teks Arab gundul (Kitab Kuning) ke bahasa Indonesia lengkap dengan harakat dan syarah.',
   alternates: { canonical: '/tools/kitab-kuning' },
+  openGraph: {
+    url: '/tools/kitab-kuning',
+    type: 'website',
+  },
 };
 
 export default function KitabKuningPage() {
@@ -47,15 +51,15 @@ export default function KitabKuningPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <KitabKuningClient />
 
-      <SiblingSpokes toolId="kitab-kuning" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["nahwu-shorof","muhafazhah","tafsir-quran"]} />
 
-      <RelatedTools toolIds={["nahwu-shorof","muhafazhah","tafsir-quran"]} />
+      <SiblingSpokes toolId="kitab-kuning" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="agama" categoryLabel="Pendidikan Agama Islam" />
 
 

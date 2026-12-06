@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
+import FAQAccordion from '@/components/shared/FAQAccordion';
 import SlideOutlineClient from './SlideOutlineClient';
 import { Presentation, CheckCircle , Zap , ShieldCheck , Users } from 'lucide-react';
 import RelatedTools from '@/components/tools/RelatedTools';
@@ -12,6 +13,10 @@ export const metadata = {
   title: 'Pembuat Presentasi & Slide Outline Otomatis',
   description: 'Ubah topik tugasmu menjadi susunan slide presentasi Canva/PowerPoint lengkap dengan catatan pembicara (speaker notes).',
   alternates: { canonical: '/tools/slide-outline' },
+  openGraph: {
+    url: '/tools/slide-outline',
+    type: 'website',
+  },
 };
 
 export default function SlideOutlinePage() {
@@ -40,15 +45,15 @@ export default function SlideOutlinePage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <SlideOutlineClient />
 
-      <SiblingSpokes toolId="slide-outline" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
 
-      <RelatedTools toolIds={["generator-soal","rangkuman","math-solver"]} />
+      <SiblingSpokes toolId="slide-outline" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
       <RelatedBlogArticles kategori="kurikulum-merdeka" categoryLabel="Presentasi Kurikulum Merdeka" />
 
 
@@ -88,6 +93,31 @@ export default function SlideOutlinePage() {
         toolId="slide-outline"
         title="Glosarium Presentasi & Projek Edukasi"
         description="Pahami istilah modul ajar, profil pelajar pancasila (P5), serta teknik retorika materi:"
+      />
+
+      <FAQAccordion
+        title="Panduan & FAQ: Generator Outline Slide Presentasi"
+        description="Pertanyaan seputar pembuatan kerangka PowerPoint / Canva dan speaker notes untuk presentasi sekolah."
+        faqs={[
+          {
+            question: "Apa yang dihasilkan oleh tool Slide Outline TugasMu?",
+            answer: (
+              <p>AI menghasilkan kerangka slide terstruktur (Judul Slide, Maksimal 4–6 Poin Ringkas per slide, Saran Visual/Gambar untuk Canva, serta <em>Speaker Notes</em> atau naskah bicara untukmu saat presentasi).</p>
+            ),
+          },
+          {
+            question: "Kenapa isi slide sebaiknya ringkas dan tidak menyalin seluruh makalah?",
+            answer: (
+              <p>Slide yang penuh teks membuat teman sekelas dan guru sibuk membaca dan tidak fokus mendengarkan penjelasanmu. Poin singkat di layar + penjelasan lisan lewat <em>Speaker Notes</em> jauh lebih efektif dan dapat nilai lebih tinggi.</p>
+            ),
+          },
+          {
+            question: "Apakah outline ini bisa langsung dipakai di Canva atau PowerPoint?",
+            answer: (
+              <p>Ya! Kamu tinggal menyalin judul dan poin tiap slide ke template Canva, Google Slides, atau PowerPoint pilihanmu, lalu gunakan saran visualnya untuk memilih ikon atau ilustrasi yang pas.</p>
+            ),
+          },
+        ]}
       />
     </div>
   );

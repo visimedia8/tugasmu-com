@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import GrammarEYDClient from './GrammarEYDClient';
@@ -11,6 +12,10 @@ export const metadata = {
   title: 'Cek Grammar & EYD Bahasa Indonesia Online — Koreksi Otomatis',
   description: 'Periksa ejaan, tanda baca, kata baku, dan EYD tulisanmu secara otomatis. Setiap koreksi disertai penjelasan aturan agar kamu benar-benar paham.',
   alternates: { canonical: '/tools/grammar-bahasa-indonesia' },
+  openGraph: {
+    url: '/tools/grammar-bahasa-indonesia',
+    type: 'website',
+  },
 };
 
 export default function GrammarEYDPage() {
@@ -39,7 +44,7 @@ export default function GrammarEYDPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
@@ -115,7 +120,7 @@ export default function GrammarEYDPage() {
         </div>
       </section>
 
-      <SiblingSpokes toolId="grammar-bahasa-indonesia" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+      <SiblingSpokes toolId="grammar-bahasa-indonesia" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
 
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Bahasa Indonesia & EYD" />
       <RelatedKamusTerms toolId="grammar-bahasa-indonesia" title="Glosarium Tata Bahasa PUEBI & EYD" description="Pahami pola SPOK, kalimat efektif, kata baku, serta ragam majas bahasa Indonesia:" />

@@ -23,6 +23,10 @@ export async function GET() {
     })
     .join('\n');
 
+  const latestPostDate = posts[0]?.date
+    ? new Date(posts[0].date).toUTCString()
+    : 'Sun, 01 Nov 2026 00:00:00 GMT';
+
   const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -30,7 +34,7 @@ export async function GET() {
     <link>${baseUrl}/blog</link>
     <description>Kumpulan panduan belajar, materi pelajaran Kurikulum Merdeka, rumus eksakta, dan tips belajar siswa Indonesia.</description>
     <language>id-ID</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <lastBuildDate>${latestPostDate}</lastBuildDate>
     <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml"/>
 ${itemsXml}
   </channel>

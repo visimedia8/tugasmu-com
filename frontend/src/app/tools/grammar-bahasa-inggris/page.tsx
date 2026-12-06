@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Korektor Grammar & Essay Bahasa Inggris - Pengecekan AI Otomatis',
   description: 'Cek tata bahasa, tenses, dan ejaan tulisan esai bahasa Inggris kamu. Dapatkan saran vocabulary yang lebih natural dan penjelasan kesalahan dalam bahasa Indonesia.',
   alternates: { canonical: '/tools/grammar-bahasa-inggris' },
+  openGraph: {
+    url: '/tools/grammar-bahasa-inggris',
+    type: 'website',
+  },
 };
 
 export default function GrammarCheckerPage() {
@@ -38,16 +42,16 @@ export default function GrammarCheckerPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
       </div>
 
       <GrammarCheckerClient />
 
-      <SiblingSpokes toolId="grammar-bahasa-inggris" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["kti-builder","makalah-builder","parafrase"]} />
 
-      <RelatedTools toolIds={["kti-builder","makalah-builder","parafrase"]} />
+      <SiblingSpokes toolId="grammar-bahasa-inggris" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
 
       {/* SEO Helpful Content Section */}
       <div className="mt-16 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">

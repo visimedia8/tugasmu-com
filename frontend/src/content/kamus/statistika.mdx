@@ -9,20 +9,25 @@ Statistika adalah cabang ilmu matematika yang berfokus pada metodologi pengumpul
 
 Statistika terbagi menjadi statistika deskriptif (meringkas karakteristik data sampel seperti rata-rata dan simpangan baku) dan statistika inferensial (membuat generalisasi atau estimasi populasi berdasarkan sampel).
 
-## Kaidah Verifikasi Perhitungan Statistika
+## Bagaimana Menghitung Ukuran Pemusatan dan Penyebaran Data dalam Statistika Deskriptif?
 
-Dalam konteks pembelajaran matematika, **Statistika** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Ilmu yang mempelajari metode pengumpulan, pengorganisasian, analisis, interpretasi, dan penyajian data numerik. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Statistika deskriptif merangkum sekumpulan angka mentah menjadi dua kelompok metrik utama, yaitu **ukuran pemusatan data** (mean, median, modus) untuk menggambarkan titik pusat sebaran, serta **ukuran penyebaran data** (jangkauan, varians, simpangan baku) untuk mengukur seberapa jauh data menyebar dari pusatnya. Rumus rata-rata hitung (mean) adalah $\bar{x} = \frac{\sum x_i}{n}$, sedangkan varians populasi dirumuskan sebagai $\sigma^2 = \frac{\sum (x_i - \bar{x})^2}{n}$ dengan simpangan baku $\sigma = \sqrt{\sigma^2}$.
 
-- **Fokus Pemodelan (Statistika):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Statistika):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Statistika adalah cabang ilmu matematika yang berfokus pada metodologi pengumpulan, pengolahan, penyajian, analisis, dan penarikan kesimpulan berdasarkan data numerik.
+Perhatikan perhitungan lengkap untuk data nilai kuis $8$ siswa yang telah terurut berikut: $6, 7, 7, 8, 8, 8, 9, 11$ ($n = 8$).
+1. **Mean ($\bar{x}$):** Jumlah seluruh nilai dibagi banyak data:
+   $$\bar{x} = \frac{6 + 7 + 7 + 8 + 8 + 8 + 9 + 11}{8} = \frac{64}{8} = 8$$
+2. **Median ($Me$):** Karena jumlah data genap ($n = 8$), median adalah rata-rata data ke-$4$ dan ke-$5$ setelah diurutkan, yaitu $\frac{8 + 8}{2} = 8$.
+3. **Modus ($Mo$):** Nilai yang memiliki frekuensi kemunculan tertinggi adalah $8$ (muncul $3$ kali).
+4. **Jangkauan ($R$):** Selisih data terbesar dan terkecil bernilai $11 - 6 = 5$.
+5. **Varians ($\sigma^2$) dan Simpangan Baku ($\sigma$):** Hitung kuadrat deviasi tiap data terhadap $\bar{x} = 8$:
+   $$\sigma^2 = \frac{(6-8)^2 + 2(7-8)^2 + 3(8-8)^2 + (9-8)^2 + (11-8)^2}{8} = \frac{4 + 2 + 0 + 1 + 9}{8} = \frac{16}{8} = 2$$
 
-### Ringkasan Evaluasi Mandiri: Statistika
+Simpangan bakunya adalah $\sigma = \sqrt{2} \approx 1{,}41$. Semakin kecil nilai simpangan baku, semakin homogen atau rapat kumpulan data tersebut terhadap rata-ratanya.
 
-Untuk menguji pemahaman mengenai **Statistika**, cobalah merangkum ulang gagasan inti (*Statistika terbagi menjadi statistika deskriptif (meringkas karakteristik data sampel seperti rata-rata dan simpangan baku) dan statistika inferensial (membuat generalisasi atau estimasi populasi berdasarkan sampel).*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+## Apa Kesalahan Umum Saat Menginterpretasikan Ukuran Statistika?
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Statistika** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Statistika**.
+Statistika sering disalahpahami ketika seseorang memilih ukuran pemusatan yang tidak sesuai dengan distribusi data atau lupa melakukan pengurutan awal. Kesalahan teknis paling sederhana adalah langsung mengambil angka di posisi tengah untuk menentukan **median** sebelum mengurutkan data dari nilai terkecil hingga terbesar. Pada himpunan acak $12, 4, 15, 7, 9$, angka tengah urutan awal adalah $15$, padahal setelah diurutkan menjadi $4, 7, 9, 12, 15$, median sebenarnya adalah $9$.
 
-### Pendalaman Aplikasi Statistika di Kelas
+Kesalahan interpretasi kedua berkaitan dengan ketergantungan berlebih pada nilai **mean** saat data mengandung nilai ekstrem atau pencilan (*outlier*). Misalnya, gaji $4$ karyawan masing-masing $\text{Rp}4\text{ juta}$ dan gaji $1$ direktur $\text{Rp}34\text{ juta}$. Rata-rata gaji di kantor tersebut mencapai $\frac{16 + 34}{5} = \text{Rp}10\text{ juta}$, yang memberi gambaran menyesatkan mengenai kesejahteraan karyawan pada umumnya. Pada distribusi miring seperti itu, **median** ($\text{Rp}4\text{ juta}$) jauh lebih akurat menggambarkan kondisi mayoritas.
 
-Penguasaan konsep **Statistika** tidak cukup hanya dengan menghafal definisi singkat (*Ilmu yang mempelajari metode pengumpulan, pengorganisasian, analisis, interpretasi, dan penyajian data numerik.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Statistika** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Statistika**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Statistika** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+Selain itu, dalam perhitungan statistik lanjutan, pelajar perlu membedakan pembagi varians populasi ($n$) dengan varians sampel ($n - 1$ atau koreksi Bessel) yang dipakai untuk mengestimasi keragaman populasi dari data cuplikan.

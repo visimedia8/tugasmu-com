@@ -10,23 +10,28 @@ $$A \cdot A^{-1} = A^{-1} \cdot A = I$$
 
 Matriks yang memiliki invers disebut matriks nonsingular (determinan $\neq 0$), sedangkan matriks yang determinannya bernilai 0 disebut matriks singular dan tidak memiliki invers.
 
-## Analisis Hubungan Antarvariabel pada Invers Matriks
+## Bagaimana Rumus dan Langkah Menghitung Invers Matriks Ordo $2 \times 2$?
 
-Dalam konteks pembelajaran matematika, **Invers Matriks** menuntut ketelitian terhadap definisi simbol, satuan, serta syarat batas nilai yang berlaku. Kebalikan dari suatu matriks persegi yang jika dikalikan dengan matriks asalnya menghasilkan matriks identitas. Saat mengerjakan soal uraian maupun pilihan ganda, siswa disarankan menuliskan langkah aljabar secara berurutan agar setiap transformasi rumus dapat ditelusuri ulang.
+Invers matriks berordo $2 \times 2$ dihitung dengan membagi matriks adjoin oleh nilai determinannya. Jika diberikan matriks $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$, maka nilai determinannya adalah $\det(A) = ad - bc$. Selama $\det(A) \neq 0$, rumus invers matriks $A$ dinyatakan sebagai:
 
-- **Fokus Pemodelan (Invers Matriks):** Ubah soal cerita menjadi bentuk simbolik sebelum memasukkan angka.
-- **Validasi Hasil (Invers Matriks):** Uji kembali nilai akhir ke persamaan awal untuk memastikan tidak ada kesalahan tanda atau domain.
-- **Konteks Lanjutan:** Invers matriks adalah kebalikan dari suatu matriks persegi berordo $n \times n$.
+$$A^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$
 
-### Ringkasan Evaluasi Mandiri: Invers Matriks
+Perhatikan langkah perhitungannya pada matriks $A = \begin{pmatrix} 5 & 2 \\ 7 & 3 \end{pmatrix}$. Langkah pertama adalah mencari determinan: $\det(A) = (5 \times 3) - (2 \times 7) = 15 - 14 = 1$. Langkah kedua adalah menukar posisi elemen diagonal utama ($5$ dan $3$) serta mengalikan elemen diagonal sekunder ($2$ dan $7$) dengan $-1$ untuk membentuk adjoin $\begin{pmatrix} 3 & -2 \\ -7 & 5 \end{pmatrix}$. Maka diperoleh inversnya:
 
-Untuk menguji pemahaman mengenai **Invers Matriks**, cobalah merangkum ulang gagasan inti (*Jika matriks persegi $A$ memiliki invers (disimbolkan dengan $A^{-1}$), maka perkalian antara matriks tersebut dengan inversnya akan menghasilkan matriks identitas:
-$$A \cdot A^{-1} = A^{-1} \cdot A = I$$
+$$A^{-1} = \frac{1}{1} \begin{pmatrix} 3 & -2 \\ -7 & 5 \end{pmatrix} = \begin{pmatrix} 3 & -2 \\ -7 & 5 \end{pmatrix}$$
 
-Matriks yang memiliki invers disebut matriks nonsingular (determinan $\neq 0$), sedangkan matriks yang determinannya bernilai 0 disebut matriks singular dan tidak memiliki invers.*) menggunakan kalimat sendiri tanpa melihat catatan, lalu bandingkan ketepatannya dengan definisi baku.
+Hasil ini dapat diverifikasi melalui perkalian matriks:
 
-Dalam praktik ujian maupun tugas sekolah, ketepatan menerapkan konsep **Invers Matriks** terlihat ketika peserta didik mampu menguraikan alasan logis di balik jawaban yang dipilih serta menghindari kekeliruan penafsiran pada kata kunci **Invers Matriks**.
+$$A \cdot A^{-1} = \begin{pmatrix} 5(3)+2(-7) & 5(-2)+2(5) \\ 7(3)+3(-7) & 7(-2)+3(5) \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I$$
 
-### Pendalaman Aplikasi Invers Matriks di Kelas
+Sebaliknya, apabila matriks $B = \begin{pmatrix} 4 & 6 \\ 2 & 3 \end{pmatrix}$ diuji, determinannya bernilai $(4 \times 3) - (6 \times 2) = 12 - 12 = 0$. Pembagian dengan nol tidak terdefinisi, sehingga $B$ tergolong matriks singular dan tidak mempunyai invers.
 
-Penguasaan konsep **Invers Matriks** tidak cukup hanya dengan menghafal definisi singkat (*Kebalikan dari suatu matriks persegi yang jika dikalikan dengan matriks asalnya menghasilkan matriks identitas.*), melainkan harus dilatih melalui pemecahan studi kasus bertahap. Dalam evaluasi Kurikulum Merdeka, soal berbasis **Invers Matriks** sering menuntut siswa menghubungkan teori dasar dengan situasi kontekstual sehari-hari. Pastikan Anda mencatat poin pembeda utama dari **Invers Matriks**, memeriksa kembali kesesuaian istilah pada buku teks rujukan, serta membandingkan contoh penerapan **Invers Matriks** pada tingkat dasar hingga lanjutan agar tidak terjadi miskonsepsi saat menghadapi ujian sekolah maupun asesmen nasional.
+## Mengapa Urutan Perkalian Invers Matriks Tidak Boleh Dibalik dalam Persamaan?
+
+Invers matriks tunduk pada sifat non-komutatif perkalian matriks, sehingga letak perkalian di ruas kiri atau kanan sangat menentukan kebenaran penyelesaian persamaan matriks. Dalam aljabar bilangan real, pembagian $ax = b$ selalu menghasilkan $x = b/a$. Namun dalam persamaan matriks, penyelesaian untuk $A \cdot X = B$ berbeda dengan $X \cdot A = B$.
+
+Pada persamaan $A \cdot X = B$, matriks $A$ berada di sebelah kiri $X$, sehingga kedua ruas wajib dikalikan $A^{-1}$ dari sebelah kiri:
+
+$$A^{-1} \cdot A \cdot X = A^{-1} \cdot B \implies I \cdot X = A^{-1} \cdot B \implies X = A^{-1} \cdot B$$
+
+Sebaliknya, pada persamaan $X \cdot A = B$, matriks $A$ berada di sebelah kanan $X$, sehingga kedua ruas harus dikalikan $A^{-1}$ dari sebelah kanan menjadi $X = B \cdot A^{-1}$. Mengalikan dari sisi yang salah membuat $A$ dan $A^{-1}$ tidak saling berdekatan sehingga gagal membentuk matriks identitas $I$. Selain itu, sifat invers dari hasil kali dua matriks berlaku dengan urutan terbalik, yaitu $(A \cdot B)^{-1} = B^{-1} \cdot A^{-1}$, bukan $A^{-1} \cdot B^{-1}$.

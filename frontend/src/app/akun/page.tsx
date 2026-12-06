@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import { Button } from '@/components/ui/button'
+import { toast } from 'sonner'
 
 export default function AkunPage() {
   const { data: session, status } = useSession()
@@ -41,13 +42,13 @@ export default function AkunPage() {
       })
       
       if(res.ok) {
-        alert("Akun berhasil dihapus.");
+        toast.success("Akun berhasil dihapus.");
         signOut({ callbackUrl: "/" });
       } else {
-        alert("Gagal menghapus akun.");
+        toast.error("Gagal menghapus akun.");
       }
     } catch {
-      alert("Terjadi kesalahan.");
+      toast.error("Terjadi kesalahan.");
     } finally {
       setDeletingAccount(false)
     }
@@ -55,7 +56,7 @@ export default function AkunPage() {
 
 
   useEffect(() => {
-    if (status === 'unauthenticated') { alert('Sesi kamu telah berakhir. Mengalihkan ke halaman masuk...'); router.push('/masuk'); }
+    if (status === 'unauthenticated') { toast.info('Sesi kamu telah berakhir. Mengalihkan ke halaman masuk...'); router.push('/masuk'); }
   }, [status, router])
 
   useEffect(() => {
@@ -109,9 +110,9 @@ export default function AkunPage() {
       })
       const data = await res.json()
       if (data.paymentUrl) window.location.href = data.paymentUrl
-      else alert('Gagal: ' + (data.message ?? 'Error'))
+      else toast.error('Gagal: ' + (data.message ?? 'Error'))
     } catch { 
-      alert('Terjadi kesalahan sistem') 
+      toast.error('Terjadi kesalahan sistem') 
     } finally { 
       setBuyingBundle(null) 
     }
@@ -156,7 +157,7 @@ export default function AkunPage() {
   
   
   return (
-    <div className="min-h-screen bg-slate-50 py-12">
+    <div className="min-h-[100dvh] bg-slate-50 py-8 sm:py-12">
       <div className="max-w-4xl mx-auto px-4">
         
         {/* Header Title */}
@@ -175,7 +176,7 @@ export default function AkunPage() {
           </div>
 
           <TabsContent value="profil" className="mt-0 outline-none">
-            <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-200">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 shadow-sm border border-slate-200">
               <div className="flex items-center gap-6 mb-8">
                 <img src={session?.user?.image ?? 'https://www.gravatar.com/avatar/0?d=mp'} alt="" className="w-20 h-20 rounded-full border-4 border-slate-100" />
                 <div>
@@ -224,7 +225,7 @@ export default function AkunPage() {
           </TabsContent>
 
           <TabsContent value="tagihan" className="mt-0 outline-none">
-            <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-200 flex flex-col gap-8">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 shadow-sm border border-slate-200 flex flex-col gap-6 sm:gap-8">
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* Kuota Bulanan/Harian */}

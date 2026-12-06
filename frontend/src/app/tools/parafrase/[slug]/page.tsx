@@ -34,6 +34,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: data.title,
     description: data.description,
     alternates: { canonical: `/tools/parafrase/${data.slug}` },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `/tools/parafrase/${data.slug}`,
+      type: 'website',
+    },
   };
 }
 
@@ -68,6 +74,7 @@ export default function ParafrasePseoPage({ params }: PageProps) {
         title={data.title}
         initialPrompt={data.initialPrompt}
         solution={data.solution}
+        precomputedOutput={data.precomputedOutput}
       />
 
       {/* Teks Unik untuk mencegah Thin Content (SEO) */}

@@ -12,6 +12,10 @@ export const metadata = {
   title: 'Kamus Penjelas Kata Sulit untuk Anak SD - TugasMu',
   description: 'Kamus pintar yang menjelaskan kata-kata sulit dari buku pelajaran SD menggunakan perumpamaan sehari-hari yang mudah dipahami anak.',
   alternates: { canonical: '/tools/kamus-anak' },
+  openGraph: {
+    url: '/tools/kamus-anak',
+    type: 'website',
+  },
 };
 
 export default function KamusAnakPage() {
@@ -47,15 +51,15 @@ export default function KamusAnakPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
       <KamusAnakClient />
 
-      <SiblingSpokes toolId="kamus-anak" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+<RelatedTools toolIds={["cerita-pendek","pantun-puisi","pidato"]} />
 
-      <RelatedTools toolIds={["cerita-pendek","pantun-puisi","pidato"]} />
+      <SiblingSpokes toolId="kamus-anak" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
       <RelatedBlogArticles kategori="bahasa-indonesia" categoryLabel="Kosakata Bahasa Indonesia" />
 
 

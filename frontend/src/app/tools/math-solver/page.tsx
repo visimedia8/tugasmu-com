@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
 import { CheckCircle, Zap, ShieldCheck, Users } from 'lucide-react';
 import MathSolverClient from './MathSolverClient';
@@ -11,6 +12,10 @@ export const metadata = {
   title: 'Penjelas Soal Matematika Step-by-Step — Cara Mengerjakan Soal Cerita',
   description: 'Pahami cara mengerjakan soal matematika SD, SMP, SMA secara bertahap. AI menjelaskan setiap langkah dengan rumus, alasan, dan tips agar tidak salah lagi.',
   alternates: { canonical: '/tools/math-solver' },
+  openGraph: {
+    url: '/tools/math-solver',
+    type: 'website',
+  },
 };
 
 export default function MathSolverPage() {
@@ -39,7 +44,7 @@ export default function MathSolverPage() {
             <ShieldCheck className="w-4 h-4 text-slate-700" /> Privasi Aman
           </span>
           <span className="flex items-center gap-1.5 px-3 py-1.5 bg-white rounded-full border border-slate-200 shadow-sm">
-            <Users className="w-4 h-4 text-sky-600" /> Dipakai 10.000+ Pelajar
+            <Users className="w-4 h-4 text-sky-600" /> Sesuai Kurikulum Merdeka
           </span>
         </div>
 
@@ -114,7 +119,7 @@ export default function MathSolverPage() {
         </div>
       </section>
 
-      <SiblingSpokes toolId="math-solver" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" />
+      <SiblingSpokes toolId="math-solver" title="Panduan Materi & Contoh Tugas Populer" description="Pahami konsep, rumus, dan template tugas terkait melalui panduan praktis berikut:" showKamus={false} />
 
       <RelatedBlogArticles kategori="matematika" categoryLabel="Matematika & Rumus" />
 

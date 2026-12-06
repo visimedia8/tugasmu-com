@@ -8,6 +8,10 @@ export const metadata = {
   title: 'Peta Situs (HTML Sitemap) — Navigasi Lengkap Seluruh Materi & Tools',
   description: 'Peta situs lengkap TugasMu: direktori 29 tools belajar AI, 290 panduan solusi & template praktis, 229 materi pelajaran SD/SMP/SMA/SMK, dan 70 glosarium istilah edukasi.',
   alternates: { canonical: '/peta-situs' },
+  openGraph: {
+    url: '/peta-situs',
+    type: 'website',
+  },
 };
 
 export default function PetaSitusPage() {

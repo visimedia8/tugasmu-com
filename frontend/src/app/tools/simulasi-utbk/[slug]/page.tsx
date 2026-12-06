@@ -33,6 +33,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: data.title,
     description: data.description,
     alternates: { canonical: `/tools/simulasi-utbk/${data.slug}` },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: `/tools/simulasi-utbk/${data.slug}`,
+      type: 'website',
+    },
   };
 }
 
@@ -67,6 +73,7 @@ export default function SimulasiUtbkPseoPage({ params }: PageProps) {
         title={data.title}
         initialPrompt={data.initialPrompt}
         solution={data.solution}
+        precomputedOutput={data.precomputedOutput}
       />
 
       <div 
