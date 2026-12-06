@@ -6,12 +6,14 @@ import { useRouter } from 'next/navigation';
 interface QueryRouterButtonProps {
   href: string;
   className?: string;
+  onBeforeNavigate?: () => void;
   children: React.ReactNode;
 }
 
 export default function QueryRouterButton({
   href,
   className = '',
+  onBeforeNavigate,
   children,
 }: QueryRouterButtonProps) {
   const router = useRouter();
@@ -19,7 +21,10 @@ export default function QueryRouterButton({
   return (
     <button
       type="button"
-      onClick={() => router.push(href)}
+      onClick={() => {
+        onBeforeNavigate?.();
+        router.push(href);
+      }}
       className={className}
     >
       {children}

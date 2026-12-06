@@ -69,6 +69,7 @@ export default function RootLayout({
   return (
     <html lang="id">
       <head>
+        <link rel="alternate" type="application/rss+xml" title="Blog Edukasi TugasMu RSS Feed" href="https://tugasmu.com/feed.xml" />
         {/* Preconnect & DNS-Prefetch for Speed */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

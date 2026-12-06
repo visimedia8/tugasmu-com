@@ -350,13 +350,23 @@ export function Navbar() {
                       </div>
 
                       {/* Dropdown Footer CTA */}
-                      <Link
-                        href={category.allHref}
-                        className="mt-1.5 pt-2 border-t border-brand-navy/5 px-3 py-1.5 rounded-xl text-xs font-bold text-brand-navy/80 hover:text-brand-navy hover:bg-brand-navy/5 flex items-center justify-between transition-colors"
-                      >
-                        <span>{category.allLabel}</span>
-                        <ChevronRight className="w-3.5 h-3.5" />
-                      </Link>
+                      {category.allHref.includes('?') ? (
+                        <QueryRouterButton
+                          href={category.allHref}
+                          className="w-full text-left mt-1.5 pt-2 border-t border-brand-navy/5 px-3 py-1.5 rounded-xl text-xs font-bold text-brand-navy/80 hover:text-brand-navy hover:bg-brand-navy/5 flex items-center justify-between transition-colors"
+                        >
+                          <span>{category.allLabel}</span>
+                          <ChevronRight className="w-3.5 h-3.5" />
+                        </QueryRouterButton>
+                      ) : (
+                        <Link
+                          href={category.allHref}
+                          className="mt-1.5 pt-2 border-t border-brand-navy/5 px-3 py-1.5 rounded-xl text-xs font-bold text-brand-navy/80 hover:text-brand-navy hover:bg-brand-navy/5 flex items-center justify-between transition-colors"
+                        >
+                          <span>{category.allLabel}</span>
+                          <ChevronRight className="w-3.5 h-3.5" />
+                        </Link>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -665,13 +675,23 @@ export function Navbar() {
                                   )}
                                 </Link>
                               ))}
-                              <Link
-                                href={category.allHref}
-                                onClick={() => setIsMobileMenuOpen(false)}
-                                className="block px-3 py-1.5 text-[11px] font-bold text-brand-navy/70 hover:text-brand-navy text-right"
-                              >
-                                {category.allLabel} →
-                              </Link>
+                              {category.allHref.includes('?') ? (
+                                <QueryRouterButton
+                                  href={category.allHref}
+                                  onBeforeNavigate={() => setIsMobileMenuOpen(false)}
+                                  className="block w-full px-3 py-1.5 text-[11px] font-bold text-brand-navy/70 hover:text-brand-navy text-right"
+                                >
+                                  {category.allLabel} →
+                                </QueryRouterButton>
+                              ) : (
+                                <Link
+                                  href={category.allHref}
+                                  onClick={() => setIsMobileMenuOpen(false)}
+                                  className="block px-3 py-1.5 text-[11px] font-bold text-brand-navy/70 hover:text-brand-navy text-right"
+                                >
+                                  {category.allLabel} →
+                                </Link>
+                              )}
                             </div>
                           )}
                         </div>
