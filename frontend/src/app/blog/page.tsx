@@ -1,4 +1,4 @@
-import { getAllPosts } from '@/lib/mdx';
+import { getAllPostsMeta } from '@/lib/mdx-meta';
 import BlogHubClient from './BlogHubClient';
 
 export const metadata = {
@@ -22,7 +22,7 @@ export const metadata = {
 };
 
 export default function BlogIndex() {
-  const posts = getAllPosts();
+  const posts = getAllPostsMeta();
   
   // Sort posts by date, newest first and strip full content/html to keep SSR payload ultra-light (<60KB vs 5MB)
   const sortedPosts = posts

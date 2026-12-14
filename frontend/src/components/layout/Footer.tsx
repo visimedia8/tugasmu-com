@@ -74,6 +74,7 @@ export function Footer() {
               <span className="font-semibold text-slate-900 text-xs tracking-wider uppercase font-heading">Layanan</span>
               <Link href="/" className="hover:text-slate-900 transition-colors">Beranda</Link>
               <Link href="/tools" className="hover:text-slate-900 transition-colors">Direktori Tools</Link>
+              <Link href="/guru" className="hover:text-slate-900 transition-colors">Workspace Guru</Link>
               <Link href="/kamus" className="hover:text-slate-900 transition-colors">Kamus Edukasi</Link>
               <Link href="/harga" className="hover:text-slate-900 transition-colors">Paket Premium</Link>
               <Link href="/blog" className="hover:text-slate-900 transition-colors">Blog &amp; Panduan</Link>

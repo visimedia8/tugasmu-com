@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { getAllPosts, getAllCategories } from '@/lib/mdx';
-import { getAllKamus } from '@/lib/kamus';
+import { getAllPostsMeta, getAllCategories } from '@/lib/mdx-meta';
+import { getAllKamusMeta } from '@/lib/kamus-meta';
 import { TOOLS } from '@/data/tools';
-import { PSEO_DATA } from '@/lib/seo/pseo-data';
+import { PSEO_SLUGS } from '@/lib/seo/pseo-slugs';
 
 export const metadata = {
   title: 'Peta Situs (HTML Sitemap) — Navigasi Lengkap Seluruh Materi & Tools',
@@ -15,9 +15,9 @@ export const metadata = {
 };
 
 export default function PetaSitusPage() {
-  const posts = getAllPosts();
+  const posts = getAllPostsMeta();
   const categories = getAllCategories();
-  const kamusList = getAllKamus();
+  const kamusList = getAllKamusMeta();
 
   // Group posts by category
   const postsByCategory: Record<string, typeof posts> = {};
@@ -115,11 +115,11 @@ export default function PetaSitusPage() {
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-2xl font-heading font-bold text-slate-900 flex items-center gap-2">
             <span className="w-2.5 h-6 bg-amber-500 rounded-full inline-block"></span>
-            Panduan Solusi & Template Praktis ({PSEO_DATA.length} Halaman)
+            Panduan Solusi & Template Praktis ({PSEO_SLUGS.length} Halaman)
           </h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
-          {PSEO_DATA.map((item) => (
+          {PSEO_SLUGS.map((item) => (
             <Link
               key={item.slug}
               href={`/tools/${item.toolId}/${item.slug}`}

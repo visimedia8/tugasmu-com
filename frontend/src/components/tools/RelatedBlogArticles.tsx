@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { getPostsByCategory } from '@/lib/mdx';
+import { getPostsMetaByCategory } from '@/lib/mdx-meta';
 
 interface RelatedBlogArticlesProps {
   kategori: string;
@@ -17,7 +17,7 @@ export default function RelatedBlogArticles({
   description = 'Pelajari teori dasar, aturan tata bahasa, atau rumus lengkap materi ini:',
   limit = 3,
 }: RelatedBlogArticlesProps) {
-  const posts = getPostsByCategory(kategori, limit);
+  const posts = getPostsMetaByCategory(kategori, limit);
 
   if (posts.length === 0) return null;
 

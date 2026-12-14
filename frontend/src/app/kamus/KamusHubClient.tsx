@@ -640,6 +640,27 @@ export default function KamusHubClient({ entries }: KamusHubClientProps) {
         </div>
       </section>
 
+      {/* SSR Complete Crawl Directory (All Terms Reachable in 1 Click) */}
+      <nav
+        aria-label="Indeks Lengkap Glosarium A-Z"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-slate-200/80"
+      >
+        <h2 className="font-heading text-lg font-bold text-slate-900 mb-3">
+          Indeks Lengkap Glosarium ({entries.length} Istilah)
+        </h2>
+        <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-slate-600">
+          {entries.map((entry) => (
+            <Link
+              key={entry.slug}
+              href={`/kamus/${entry.slug}`}
+              className="hover:text-sky-700 hover:underline transition-colors"
+            >
+              {entry.title}
+            </Link>
+          ))}
+        </div>
+      </nav>
+
       {/* Back to Top Floating Button */}
       {showBackToTop && (
         <button

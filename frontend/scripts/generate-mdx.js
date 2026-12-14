@@ -134,6 +134,7 @@ function compileMarkdownToHtml(rawMarkdown) {
 
 const contentDir = path.join(__dirname, '../src/content/blog');
 const outputFile = path.join(__dirname, '../src/lib/generated-posts.json');
+const metaOutputFile = path.join(__dirname, '../src/lib/generated-posts-meta.json');
 
 const categories = fs.readdirSync(contentDir).filter(f => fs.statSync(path.join(contentDir, f)).isDirectory());
 const allPosts = [];
@@ -159,11 +160,21 @@ categories.forEach(kategori => {
 });
 
 fs.writeFileSync(outputFile, JSON.stringify(allPosts, null, 2));
-console.log(`Generated ${allPosts.length} posts into ${outputFile}`);
+const allPostsMeta = allPosts.map(({ slug, kategori, title, description, date, draft }) => ({
+  slug,
+  kategori,
+  title,
+  description,
+  date,
+  draft,
+}));
+fs.writeFileSync(metaOutputFile, JSON.stringify(allPostsMeta));
+console.log(`Generated ${allPosts.length} posts into ${outputFile} and meta into ${metaOutputFile}`);
 
 // Kamus generation
 const kamusDir = path.join(__dirname, '../src/content/kamus');
 const kamusOutputFile = path.join(__dirname, '../src/lib/generated-kamus.json');
+const kamusMetaOutputFile = path.join(__dirname, '../src/lib/generated-kamus-meta.json');
 
 if (fs.existsSync(kamusDir)) {
   const kamusFiles = fs.readdirSync(kamusDir).filter(f => f.endsWith('.mdx'));
@@ -179,7 +190,7 @@ if (fs.existsSync(kamusDir)) {
       title: parsed.data.title || '',
       description: parsed.data.description || parsed.data.excerpt || '',
       kategori: parsed.data.kategori || 'Glosarium',
-      date: parsed.data.date || new Date().toISOString(),
+      date: parsed.data.date || '2026-11-01T00:00:00.000Z',
       content: parsed.content,
       html: compileMarkdownToHtml(parsed.content)
     });
@@ -187,7 +198,15 @@ if (fs.existsSync(kamusDir)) {
 
   allKamus.sort((a, b) => a.title.localeCompare(b.title));
   fs.writeFileSync(kamusOutputFile, JSON.stringify(allKamus, null, 2));
-  console.log(`Generated ${allKamus.length} kamus terms into ${kamusOutputFile}`);
+  const allKamusMeta = allKamus.map(({ slug, title, description, kategori, date }) => ({
+    slug,
+    title,
+    description,
+    kategori,
+    date,
+  }));
+  fs.writeFileSync(kamusMetaOutputFile, JSON.stringify(allKamusMeta));
+  console.log(`Generated ${allKamus.length} kamus terms into ${kamusOutputFile} and meta into ${kamusMetaOutputFile}`);
 }
 
 // Ensure .next pre-requisites exist on Windows for App Router

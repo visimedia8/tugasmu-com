@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { getAllPosts } from '@/lib/mdx';
+import { getAllPostsMeta } from '@/lib/mdx-meta';
 
 export default function BlogPreview() {
-  const recentPosts = getAllPosts().slice(0, 3);
+  const recentPosts = getAllPostsMeta().slice(0, 3);
 
   return (
     <section className="py-16 bg-slate-50">

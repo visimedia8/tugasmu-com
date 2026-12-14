@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getAllCategories, getPostSlugs, getPostBySlug } from '@/lib/mdx';
+import { getAllCategories, getAllPostsMeta } from '@/lib/mdx-meta';
 
 type Props = {
   params: { kategori: string } | Promise<{ kategori: string }>;
@@ -142,17 +142,8 @@ export default async function BlogCategory({ params }: Props) {
     notFound();
   }
 
-  const slugs = getPostSlugs(resolvedParams.kategori);
-  const posts = slugs.map(slug => getPostBySlug(resolvedParams.kategori, slug)).filter(Boolean) as import('@/lib/mdx').BlogPost[];
-
-  // Filter drafts in production
-  const visiblePosts = posts.filter((post) => {
-    if (process.env.NODE_ENV === 'production') {
-      if (post.draft) return false;
-      if (new Date(post.date) > new Date()) return false;
-    }
-    return true;
-  }).sort((post1, post2) => (post1.date > post2.date ? -1 : 1));
+  const visiblePosts = getAllPostsMeta()
+    .filter((post) => post.kategori === resolvedParams.kategori);
 
   const info = CATEGORY_META_INFO[resolvedParams.kategori] || {
     title: `Materi Pelajaran: ${resolvedParams.kategori.replace('-', ' ')}`,

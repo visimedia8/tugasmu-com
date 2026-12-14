@@ -1,15 +1,15 @@
 import { MetadataRoute } from 'next';
-import { getAllPosts, getAllCategories } from '@/lib/mdx';
-import { getAllKamus } from '@/lib/kamus';
-import { PSEO_DATA } from '@/lib/seo/pseo-data';
+import { getAllPostsMeta, getAllCategories } from '@/lib/mdx-meta';
+import { getAllKamusMeta } from '@/lib/kamus-meta';
+import { PSEO_SLUGS } from '@/lib/seo/pseo-slugs';
 import { TOOLS } from '@/data/tools';
 
-export const revalidate = 86400;
+export const dynamic = 'force-static';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://tugasmu.com';
-  const CORE_UPDATE_DATE = new Date('2026-11-02T00:00:00.000Z');
-  const SPOKE_UPDATE_DATE = new Date('2026-11-01T00:00:00.000Z');
+  const CORE_UPDATE_DATE = new Date('2026-12-14T00:00:00.000Z');
+  const SPOKE_UPDATE_DATE = new Date('2026-12-14T00:00:00.000Z');
 
   // 1. Core Pages
   const coreRoutes: MetadataRoute.Sitemap = [
@@ -53,10 +53,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 4. Kamus Entries
   let kamusRoutes: MetadataRoute.Sitemap = [];
   try {
-    const kamusEntries = getAllKamus();
+    const kamusEntries = getAllKamusMeta();
     kamusRoutes = kamusEntries.map((entry) => ({
       url: `${baseUrl}/kamus/${entry.slug}`,
-      lastModified: new Date(entry.date),
+      lastModified: new Date(entry.date || '2026-11-01T00:00:00.000Z'),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     }));
@@ -67,10 +67,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 5. Blog Articles
   let blogRoutes: MetadataRoute.Sitemap = [];
   try {
-    const posts = getAllPosts();
+    const posts = getAllPostsMeta();
     blogRoutes = posts.map((post) => ({
       url: `${baseUrl}/blog/${post.kategori}/${post.slug}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.date || '2026-11-01T00:00:00.000Z'),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     }));
@@ -79,7 +79,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   // 6. PSEO Spokes
-  const spokeRoutes: MetadataRoute.Sitemap = PSEO_DATA.map((item) => ({
+  const spokeRoutes: MetadataRoute.Sitemap = PSEO_SLUGS.map((item) => ({
     url: `${baseUrl}/tools/${item.toolId}/${item.slug}`,
     lastModified: SPOKE_UPDATE_DATE,
     changeFrequency: 'weekly' as const,

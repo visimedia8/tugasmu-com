@@ -47,7 +47,7 @@ export default function ToolsHubClient() {
   };
   const [filterPopular, setFilterPopular] = useState(false);
   const [filterMerdeka, setFilterMerdeka] = useState(false);
-  const [visibleCount, setVisibleCount] = useState(12);
+  const [visibleCount, setVisibleCount] = useState(TOOLS.length);
 
   const filteredTools = TOOLS.filter(tool => {
     const query = searchQuery.toLowerCase();
@@ -60,7 +60,7 @@ export default function ToolsHubClient() {
   });
 
   // Reset visible count when filters change
-  useEffect(() => { setVisibleCount(12); }, [searchQuery, currentCategory, filterPopular, filterMerdeka]);
+  useEffect(() => { setVisibleCount(TOOLS.length); }, [searchQuery, currentCategory, filterPopular, filterMerdeka]);
 
   const handleReset = () => {
     setSearchQuery('');

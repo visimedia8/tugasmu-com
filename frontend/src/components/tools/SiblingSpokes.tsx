@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { PSEO_DATA } from '@/lib/seo/pseo-data';
+import { PSEO_SLUGS } from '@/lib/seo/pseo-slugs';
 import RelatedKamusTerms from './RelatedKamusTerms';
 
 interface SiblingSpokesProps {
@@ -19,7 +19,7 @@ export default function SiblingSpokes({
   showKamus = true,
 }: SiblingSpokesProps) {
   // Normalize alias tool IDs if applicable
-  const siblings = PSEO_DATA.filter((item) => {
+  const siblings = PSEO_SLUGS.filter((item) => {
     const isMatchingTool = item.toolId === toolId ||
       (toolId === 'grammar-bahasa-inggris' && item.toolId === 'grammar-checker') ||
       (toolId === 'grammar-checker' && item.toolId === 'grammar-bahasa-inggris') ||
@@ -43,7 +43,7 @@ export default function SiblingSpokes({
   const topSiblings = siblings.slice(0, 3);
   const moreSiblings = siblings.slice(3);
 
-  const renderCard = (spoke: typeof PSEO_DATA[0]) => (
+  const renderCard = (spoke: typeof PSEO_SLUGS[0]) => (
     <Link
       key={spoke.slug}
       href={`/tools/${spoke.toolId}/${spoke.slug}`}

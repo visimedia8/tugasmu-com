@@ -1,4 +1,4 @@
-import { getAllKamus, type KamusEntry } from '@/lib/kamus';
+import { getAllKamusMeta, type KamusMetaEntry } from '@/lib/kamus-meta';
 import KamusHubClient, { type EnrichedKamusEntry } from './KamusHubClient';
 
 export const metadata = {
@@ -24,7 +24,7 @@ export const metadata = {
   },
 };
 
-function classifySubject(entry: KamusEntry): string {
+function classifySubject(entry: KamusMetaEntry): string {
   const txt = `${entry.slug} ${entry.title} ${entry.description}`.toLowerCase();
 
   if (
@@ -59,7 +59,7 @@ function classifySubject(entry: KamusEntry): string {
 }
 
 export default function KamusIndexPage() {
-  const rawEntries = getAllKamus();
+  const rawEntries = getAllKamusMeta();
   const enrichedEntries: EnrichedKamusEntry[] = rawEntries.map((entry) => ({
     slug: entry.slug,
     title: entry.title,

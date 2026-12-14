@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
-import { getPostBySlug, getPostSlugs, getAllCategories, getAllPosts } from '@/lib/mdx';
+import { getPostBySlug, getPostSlugs } from '@/lib/mdx';
+import { getAllCategories, getAllPostsMeta } from '@/lib/mdx-meta';
 import { processArticleContent } from '@/lib/toc';
 import Link from 'next/link';
 import RelatedKamusTerms from '@/components/tools/RelatedKamusTerms';
@@ -189,7 +190,7 @@ export default async function BlogPost({ params }: Props) {
   const ogImageUrl = `https://tugasmu.com/api/og?title=${encodeURIComponent(post.title)}&category=${encodeURIComponent(resolvedParams.kategori)}`;
 
   // Get related posts (same category, exclude current)
-  const allPosts = getAllPosts();
+  const allPosts = getAllPostsMeta();
   const relatedPosts = allPosts
     .filter(p => p.kategori === resolvedParams.kategori && p.slug !== resolvedParams.slug)
     .slice(0, 3);
