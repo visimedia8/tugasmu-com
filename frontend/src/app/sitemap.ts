@@ -3,6 +3,7 @@ import { getAllPostsMeta, getAllCategories } from '@/lib/mdx-meta';
 import { getAllKamusMeta } from '@/lib/kamus-meta';
 import { PSEO_SLUGS } from '@/lib/seo/pseo-slugs';
 import { TOOLS } from '@/data/tools';
+import { BANK_SOAL_JENJANG, BANK_SOAL_PACKS } from '@/data/bank-soal';
 
 export const dynamic = 'force-static';
 
@@ -26,7 +27,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/privasi`, lastModified: CORE_UPDATE_DATE, changeFrequency: 'monthly', priority: 0.3 },
     { url: `${baseUrl}/syarat`, lastModified: CORE_UPDATE_DATE, changeFrequency: 'monthly', priority: 0.3 },
     { url: `${baseUrl}/guru`, lastModified: CORE_UPDATE_DATE, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/latihan-soal`, lastModified: new Date('2026-12-23T00:00:00.000Z'), changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/latihan-soal/buat`, lastModified: new Date('2026-12-23T00:00:00.000Z'), changeFrequency: 'weekly', priority: 0.9 },
   ];
+
+  // 1b. Bank Soal Jenjang Hubs & Curated Spokes
+  const bankSoalJenjangRoutes: MetadataRoute.Sitemap = BANK_SOAL_JENJANG.map((j) => ({
+    url: `${baseUrl}/latihan-soal/${j.slug}`,
+    lastModified: new Date('2026-12-23T00:00:00.000Z'),
+    changeFrequency: 'weekly' as const,
+    priority: 0.85,
+  }));
+
+  const bankSoalPackRoutes: MetadataRoute.Sitemap = BANK_SOAL_PACKS.map((p) => ({
+    url: `${baseUrl}/latihan-soal/${p.jenjang}/${p.slug}`,
+    lastModified: new Date(p.updatedAt),
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
 
   // 2. Tool Hub Pages
   const toolRoutes: MetadataRoute.Sitemap = TOOLS.map((tool) => ({
@@ -88,6 +106,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...coreRoutes,
+    ...bankSoalJenjangRoutes,
+    ...bankSoalPackRoutes,
     ...toolRoutes,
     ...categoryRoutes,
     ...kamusRoutes,

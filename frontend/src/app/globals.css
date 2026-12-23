@@ -255,3 +255,28 @@
     padding-block: 0.25rem;
   }
 }
+
+/* LKS / Worksheet Print Styles */
+.print-lks-only {
+  display: none;
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  .print-lks-only {
+    display: block !important;
+  }
+  .lks-answer-break {
+    page-break-before: always;
+    break-before: page;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

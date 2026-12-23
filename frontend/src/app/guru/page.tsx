@@ -16,6 +16,12 @@ export const metadata = {
 export default function GuruHubPage() {
   const guruTools = [
     {
+      title: 'Studio Buat Soal & Kuis Live (Rekap Nilai)',
+      desc: 'Edit soal per nomor, simpan ke akun, bagikan link kuis WhatsApp tanpa login murid, cetak LKS rapi, dan lihat analisis soal tersulit.',
+      href: '/latihan-soal/buat',
+      badge: 'Baru · Favorit Guru',
+    },
+    {
       title: 'Soal Generator & Kisi-Kisi (Mode Guru)',
       desc: 'Susun 5–20 soal Pilihan Ganda (A–E) atau Essay dari topik maupun teks modul ajar, lengkap dengan kisi-kisi Bloom C1–C6 dan export Word (.doc).',
       href: '/tools/generator-soal?mode=guru',

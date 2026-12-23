@@ -105,6 +105,18 @@ const NAV_CATEGORIES: NavCategory[] = [
         badge: 'Step-by-Step',
       },
       {
+        name: 'Bank Soal Latihan',
+        href: '/latihan-soal',
+        desc: 'Kumpulan soal latihan SD, SMP, SMA, SMK & Madrasah siap kerja',
+        badge: 'Baru',
+      },
+      {
+        name: 'Buat Soal & Kuis Live',
+        href: '/latihan-soal/buat',
+        desc: 'Susun, edit, cetak LKS & bagikan link kuis WA + rekap nilai',
+        badge: 'Studio',
+      },
+      {
         name: 'Generator Soal & Kuis',
         href: '/tools/generator-soal',
         desc: 'Paket latihan soal lengkap kunci jawaban & pembahasan',

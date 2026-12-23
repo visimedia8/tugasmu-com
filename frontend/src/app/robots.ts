@@ -6,12 +6,12 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: ['Googlebot', 'Bingbot', 'Mediapartners-Google'],
         allow: ['/', '/api/og'],
-        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/*?*'],
+        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/k/', '/latihan-soal/rekap/', '/*?*'],
       },
       {
         userAgent: '*',
         allow: ['/', '/api/og'],
-        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/*?*'],
+        disallow: ['/api/', '/admin/', '/akun/', '/s/', '/k/', '/latihan-soal/rekap/', '/*?*'],
       },
       {
         userAgent: [

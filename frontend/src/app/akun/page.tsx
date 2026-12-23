@@ -3,6 +3,7 @@
 import { useSession, signOut } from 'next-auth/react'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
+import Link from 'next/link'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import { Button } from '@/components/ui/button'
@@ -18,6 +19,18 @@ export default function AkunPage() {
   
   const [referralData, setReferralData] = useState<{ code: string; link: string; bonusPerDay: number; successfulReferrals: number } | null>(null)
   const [isCopied, setIsCopied] = useState(false)
+  const [savedQuizzes, setSavedQuizzes] = useState<Array<{
+    id: string
+    short_code: string
+    title: string
+    jenjang: string
+    kelas: string | null
+    mata_pelajaran: string | null
+    attempt_count: number
+    play_count: number
+    created_at: string
+  }>>([])
+  const [quizLimit, setQuizLimit] = useState<number>(5)
 
   // Profile Form States
   const [name, setName] = useState('')
@@ -91,6 +104,16 @@ export default function AkunPage() {
                   .then(res => {
                     if (res.success) setReferralData(res.data)
                   })
+
+                // Get Saved Quiz Sets
+                fetch(`${apiBase}/api/quizzes/mine`, { headers })
+                  .then(r => r.json())
+                  .then(res => {
+                    if (res.success && res.data) {
+                      setSavedQuizzes(res.data.quizzes || [])
+                      setQuizLimit(res.data.limit ?? 5)
+                    }
+                  })
             }
         })
     }
@@ -152,6 +175,35 @@ export default function AkunPage() {
     }
   }
 
+  const handleDeleteQuiz = async (id: string) => {
+    if (!confirm('Hapus paket soal ini beserta seluruh rekap nilainya?')) return
+    try {
+      const tokenRes = await fetch('/api/auth/token')
+      const tokenData = await tokenRes.json()
+      const res = await fetch(`${apiBase}/api/quizzes/${id}`, {
+        method: 'DELETE',
+        headers: { Authorization: `Bearer ${tokenData.token}` },
+      })
+      if (res.ok) {
+        setSavedQuizzes((prev) => prev.filter((q) => q.id !== id))
+        toast.success('Paket soal dihapus.')
+      } else {
+        toast.error('Gagal menghapus paket soal.')
+      }
+    } catch {
+      toast.error('Terjadi kesalahan saat menghapus.')
+    }
+  }
+
+  const handleEditQuiz = (id: string) => {
+    try {
+      sessionStorage.setItem('tugasmu_quiz_edit_id', id)
+      router.push('/latihan-soal/buat')
+    } catch {
+      router.push('/latihan-soal/buat')
+    }
+  }
+
   if (status === 'loading') return <div className="flex justify-center py-20">Memuat...</div>
   if (!session) return null
   
@@ -170,6 +222,7 @@ export default function AkunPage() {
           <div className="flex overflow-x-auto pb-4 md:pb-0 mb-6">
             <TabsList className="bg-white border border-slate-200 p-1 rounded-xl h-auto shrink-0 shadow-sm">
               <TabsTrigger value="profil" className="rounded-lg px-6 py-2.5 data-[state=active]:bg-sky-50 data-[state=active]:text-sky-700 data-[state=active]:shadow-none font-medium">Profil & Preferensi</TabsTrigger>
+              <TabsTrigger value="soal" className="rounded-lg px-6 py-2.5 data-[state=active]:bg-sky-50 data-[state=active]:text-sky-700 data-[state=active]:shadow-none font-medium">Paket Soal Saya</TabsTrigger>
               <TabsTrigger value="tagihan" className="rounded-lg px-6 py-2.5 data-[state=active]:bg-sky-50 data-[state=active]:text-sky-700 data-[state=active]:shadow-none font-medium">Paket & Kredit</TabsTrigger>
               <TabsTrigger value="keamanan" className="rounded-lg px-6 py-2.5 data-[state=active]:bg-red-50 data-[state=active]:text-red-700 data-[state=active]:shadow-none font-medium">Keamanan</TabsTrigger>
             </TabsList>
@@ -221,6 +274,79 @@ export default function AkunPage() {
                   {profileMessage && <span className="text-sm text-green-600 font-medium">{profileMessage}</span>}
                 </div>
               </div>
+            </div>
+          </TabsContent>
+
+          <TabsContent value="soal" className="mt-0 outline-none">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 shadow-sm border border-slate-200 space-y-6">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 className="text-xl font-bold text-slate-900">Paket Soal &amp; Kuis Saya</h2>
+                  <p className="text-sm text-slate-500">
+                    Tersimpan: <strong>{savedQuizzes.length}</strong> / {quizLimit} paket
+                  </p>
+                </div>
+                <Link
+                  href="/latihan-soal/buat"
+                  className="px-4 py-2.5 rounded-xl bg-brand-navy hover:bg-slate-800 text-white text-sm font-semibold"
+                >
+                  + Buat Paket Soal Baru
+                </Link>
+              </div>
+
+              {savedQuizzes.length === 0 ? (
+                <div className="text-center py-10 bg-slate-50 rounded-2xl border border-dashed border-slate-300 space-y-3">
+                  <p className="text-sm text-slate-600">Kamu belum punya paket soal tersimpan.</p>
+                  <Link href="/latihan-soal/buat" className="inline-block text-sm font-semibold text-sky-700 hover:underline">
+                    Buka Studio Buat Soal →
+                  </Link>
+                </div>
+              ) : (
+                <div className="space-y-3">
+                  {savedQuizzes.map((q) => (
+                    <div key={q.id} className="p-4 rounded-2xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div>
+                        <p className="font-bold text-slate-900">{q.title}</p>
+                        <p className="text-xs text-slate-500 mt-0.5">
+                          Kode: <strong className="font-mono text-slate-700">{q.short_code}</strong> · {q.jenjang} {q.kelas ? `Kelas ${q.kelas}` : ''} · {q.mata_pelajaran || 'Umum'} · <strong>{q.attempt_count || 0}</strong> peserta
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap gap-2 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() => handleEditQuiz(q.id)}
+                          className="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold hover:bg-slate-50"
+                        >
+                          Edit
+                        </button>
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            await navigator.clipboard.writeText(`https://tugasmu.com/k/${q.short_code}`)
+                            toast.success('Link kuis disalin!')
+                          }}
+                          className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold hover:bg-emerald-100"
+                        >
+                          Salin Link WA
+                        </button>
+                        <Link
+                          href={`/latihan-soal/rekap/${q.id}`}
+                          className="px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 text-sky-800 text-xs font-semibold hover:bg-sky-100"
+                        >
+                          Rekap ({q.attempt_count || 0})
+                        </Link>
+                        <button
+                          type="button"
+                          onClick={() => handleDeleteQuiz(q.id)}
+                          className="px-3 py-1.5 rounded-lg border border-red-200 text-red-600 text-xs font-semibold hover:bg-red-50"
+                        >
+                          Hapus
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </TabsContent>
 

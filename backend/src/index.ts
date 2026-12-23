@@ -39,6 +39,7 @@ import { share } from './routes/share'
 import { admin } from './routes/admin'
 import { auth } from './routes/auth'
 import { publicForms } from './routes/public-forms'
+import { quizzes } from './routes/quizzes'
 
 
 export type Bindings = {
@@ -55,7 +56,7 @@ const app = new Hono<{ Bindings: Bindings }>()
 
 app.use('*', cors({
   origin: '*',
-  allowMethods: ['POST', 'GET', 'OPTIONS'],
+  allowMethods: ['GET', 'POST', 'PATCH', 'PUT', 'DELETE', 'OPTIONS'],
 }))
 
 app.get('/', (c) => {
@@ -103,6 +104,7 @@ app.route('/api/user', user)
 app.route('/api/credits', credits)
 app.route('/api/referral', referral)
 app.route('/api/share', share)
+app.route('/api/quizzes', quizzes)
 app.route('/api/admin', admin)
 app.route('/api/auth', auth)
 app.route('/api/public', publicForms)

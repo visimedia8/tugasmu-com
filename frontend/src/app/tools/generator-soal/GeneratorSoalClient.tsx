@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import FilterUniversal, { FilterState } from '@/components/tools/FilterUniversal';
 import HasilOutput from '@/components/tools/HasilOutput';
 import UsageLimitModal from '@/components/shared/UsageLimitModal';
@@ -31,6 +32,7 @@ interface StructuredSoal {
 
 export default function GeneratorSoalClient() {
   const { data: session } = useSession();
+  const router = useRouter();
   const [pov, setPov] = useState<'siswa' | 'guru'>('siswa');
   const [filter, setFilter] = useState<FilterState>({
     jenjang: '',
@@ -189,6 +191,27 @@ export default function GeneratorSoalClient() {
       await navigator.clipboard.writeText(text);
       setCopiedAction(label);
       setTimeout(() => setCopiedAction(''), 2000);
+    } catch (err) {
+      console.error(err);
+    }
+  };
+
+  const handleOpenInStudio = () => {
+    if (!structured) return;
+    try {
+      sessionStorage.setItem(
+        'tugasmu_quiz_draft',
+        JSON.stringify({
+          title:
+            modeInput === 'topik' && topik.trim()
+              ? `Latihan ${filter.mata_pelajaran} ${filter.jenjang}: ${topik.trim().slice(0, 60)}`
+              : `Latihan ${filter.mata_pelajaran} ${filter.jenjang}`,
+          filter,
+          pov,
+          structured,
+        })
+      );
+      router.push('/latihan-soal/buat');
     } catch (err) {
       console.error(err);
     }
@@ -490,6 +513,13 @@ export default function GeneratorSoalClient() {
                   🔗 Teks Lengkap &amp; Bagikan
                 </button>
               </div>
+              <button
+                type="button"
+                onClick={handleOpenInStudio}
+                className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition-all"
+              >
+                💾 Simpan, Edit &amp; Bagikan Link Kuis →
+              </button>
             </div>
 
             {activeTab === 'kuis' && (

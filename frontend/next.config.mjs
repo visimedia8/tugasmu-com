@@ -224,7 +224,7 @@ const nextConfig = {
     return [
       // 1. PUBLIC SEO & DIRECTORY CONTENT (Edge Cached 4 Hours at Cloudflare Edge PoP)
       {
-        source: '/:path(blog|kamus|tools|harga|tentang|kontak|kebijakan-editorial|redaksi|privasi|syarat|peta-situs)/:subpath*',
+        source: '/:path(blog|kamus|tools|latihan-soal|harga|tentang|kontak|kebijakan-editorial|redaksi|privasi|syarat|peta-situs)/:subpath*',
         headers: [
           {
             key: 'Cloudflare-CDN-Cache-Control',
@@ -237,7 +237,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/:path(blog|kamus|tools|harga|tentang|kontak|kebijakan-editorial|redaksi|privasi|syarat|peta-situs)',
+        source: '/:path(blog|kamus|tools|latihan-soal|harga|tentang|kontak|kebijakan-editorial|redaksi|privasi|syarat|peta-situs)',
         headers: [
           {
             key: 'Cloudflare-CDN-Cache-Control',
@@ -319,6 +319,57 @@ const nextConfig = {
         ],
       },
       // 2. AUTH, USER PORTAL & API (Strict No-Store Bypass to protect dynamic user session)
+      {
+        source: '/latihan-soal/buat',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'no-store, no-cache, must-revalidate, proxy-revalidate',
+          },
+          {
+            key: 'Cloudflare-CDN-Cache-Control',
+            value: 'no-store',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'no-store',
+          },
+        ],
+      },
+      {
+        source: '/latihan-soal/rekap/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'no-store, no-cache, must-revalidate, proxy-revalidate',
+          },
+          {
+            key: 'Cloudflare-CDN-Cache-Control',
+            value: 'no-store',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'no-store',
+          },
+        ],
+      },
+      {
+        source: '/k/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'no-store, no-cache, must-revalidate, proxy-revalidate',
+          },
+          {
+            key: 'Cloudflare-CDN-Cache-Control',
+            value: 'no-store',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'no-store',
+          },
+        ],
+      },
       {
         source: '/:path(admin|akun|guru|api|masuk|daftar)/:subpath*',
         headers: [

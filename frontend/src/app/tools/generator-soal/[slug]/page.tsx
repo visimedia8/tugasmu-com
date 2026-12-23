@@ -85,7 +85,7 @@ export default function GeneratorSoalPseoPage({ params }: PageProps) {
       <div className="max-w-4xl mt-14">
         <SiblingSpokes toolId={data.toolId} currentSlug={data.slug} />
         <RelatedTools toolIds={["simulasi-utbk", "rangkuman", "math-solver"]} />
-        <RelatedBlogArticles kategori="persiapan-ujian" categoryLabel="Latihan Soal & Ujian" />
+        <RelatedBlogArticles kategori="ujian" categoryLabel="Latihan Soal & Ujian" />
 
 
         <FAQAccordion

@@ -6,9 +6,11 @@ interface UsageLimitModalProps {
   isOpen: boolean;
   onClose: () => void;
   userTier?: string | null;
+  customTitle?: string;
+  customMessage?: string;
 }
 
-export default function UsageLimitModal({ isOpen, onClose, userTier }: UsageLimitModalProps) {
+export default function UsageLimitModal({ isOpen, onClose, userTier, customTitle, customMessage }: UsageLimitModalProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -44,10 +46,10 @@ export default function UsageLimitModal({ isOpen, onClose, userTier }: UsageLimi
               rocket_launch
             </span>
             <h2 className="text-xl font-bold leading-tight">
-              Kuota Harian Kamu Habis 🎯
+              {customTitle || 'Kuota Harian Kamu Habis 🎯'}
             </h2>
             <p className="text-sm text-white/80 mt-1">
-              Kamu sudah memakai 3 tools gratis hari ini.
+              {customMessage || 'Kamu sudah memakai 3 tools gratis hari ini.'}
             </p>
           </div>
         </div>
