@@ -1,0 +1,31 @@
+# TugasMu
+
+> Platform AI edukasi gratis untuk siswa SD, SMP, SMA, SMK, Madrasah, orang tua, dan guru di Indonesia. Membantu memahami konsep pelajaran langkah demi langkah sesuai Kurikulum Merdeka.
+
+## Produk Utama
+- [Beranda TugasMu](https://tugasmu.com): Portal alat belajar AI, bank soal interaktif, kamus edukasi, dan artikel panduan.
+- [Bank Soal Latihan Online](https://tugasmu.com/latihan-soal): Kumpulan 20+ paket soal latihan pilihan ganda interaktif lengkap kunci jawaban dan pembahasan untuk SD, SMP, SMA, SMK, dan Madrasah.
+- [Studio Buat Soal Latihan & Kuis Online](https://tugasmu.com/latihan-soal/buat): Aplikasi pembuat kuis online gratis untuk guru, orang tua, dan siswa dengan fitur edit per nomor, cetak LKS PDF, export Word (.doc), tautan kuis WhatsApp tanpa login peserta, dan rekap nilai otomatis.
+- [Generator Soal AI](https://tugasmu.com/tools/generator-soal): Generator soal pilihan ganda (A–E), essay, dan kisi-kisi HOTS (C1–C6) berbasis topik atau teks materi.
+- [Workspace Guru & Pendidik](https://tugasmu.com/guru): Kumpulan alat bantu mengajar dan penyusunan asesmen Kurikulum Merdeka.
+- [Direktori 29+ Tools Belajar AI](https://tugasmu.com/tools): Parafrase, Math Solver, Grammar Bahasa Indonesia/Inggris, Rangkuman Materi, Laporan PKL, Simulasi UTBK, Kitab Kuning, Nahwu Shorof, Tajwid, dan lainnya.
+
+## Bank Soal per Jenjang
+- [Bank Soal SD (Kelas 4–6)](https://tugasmu.com/latihan-soal/sd): Pecahan, bangun datar, ekosistem, ide pokok paragraf, operasi hitung campuran, dan sifat cahaya & bunyi.
+- [Bank Soal SMP (Kelas 7–9)](https://tugasmu.com/latihan-soal/smp): Aljabar dasar, sistem pencernaan, teks eksposisi, teorema Pythagoras, dan Simple Present Tense.
+- [Bank Soal SMA (Kelas 10–12)](https://tugasmu.com/latihan-soal/sma): Persamaan kuadrat, ikatan kimia, turunan fungsi aljabar, Passive Voice, dan barisan & deret aritmatika.
+- [Bank Soal SMK (Kelas 10–12)](https://tugasmu.com/latihan-soal/smk): Jurnal umum akuntansi dan jaringan dasar TKJ.
+- [Bank Soal Madrasah & Pesantren](https://tugasmu.com/latihan-soal/madrasah): Ilmu tajwid (nun mati & tanwin) dan nahwu (mubtada & khobar).
+
+## Referensi & Edukasi
+- [Blog & Panduan Belajar](https://tugasmu.com/blog): 235 artikel edukasi mendalam lintas 13 kategori mata pelajaran dan kurikulum.
+- [Kamus Istilah Edukasi](https://tugasmu.com/kamus): 99 entri glosarium akademik, sains, matematika, bahasa, dan asesmen sekolah.
+- [Harga & Paket](https://tugasmu.com/harga): Paket Gratis selamanya, Pro Pelajar/Ortu (Rp29.000/bln), dan Pro Guru (Rp99.000/bln).
+
+## Kebijakan & Teknis
+- [Sitemap XML](https://tugasmu.com/sitemap.xml)
+- [RSS Feed Blog](https://tugasmu.com/feed.xml)
+- [Kebijakan Editorial](https://tugasmu.com/kebijakan-editorial)
+- [Privasi](https://tugasmu.com/privasi)
+- [Syarat & Ketentuan](https://tugasmu.com/syarat)
+- Kontak: halo@tugasmu.com

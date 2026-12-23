@@ -21,15 +21,25 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const pack = getPackBySlug(params.jenjang, params.slug);
   if (!pack) return {};
 
+  const cleanTitle = pack.title.replace(/\s*\|\s*TugasMu$/i, '');
+  const ogUrl = `/api/og?title=${encodeURIComponent(pack.h1)}&category=${encodeURIComponent(`${pack.jenjangLabel} · ${pack.mapel}`)}`;
+
   return {
-    title: pack.title,
+    title: cleanTitle,
     description: pack.description,
     alternates: { canonical: `/latihan-soal/${pack.jenjang}/${pack.slug}` },
     openGraph: {
-      title: pack.title,
+      title: cleanTitle,
       description: pack.description,
       url: `/latihan-soal/${pack.jenjang}/${pack.slug}`,
       type: 'article',
+      images: [{ url: ogUrl, width: 1200, height: 630, alt: pack.h1 }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: cleanTitle,
+      description: pack.description,
+      images: [ogUrl],
     },
   };
 }

@@ -17,15 +17,25 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const info = getJenjangInfo(params.jenjang);
   if (!info) return {};
 
+  const cleanTitle = info.seoTitle.replace(/\s*\|\s*TugasMu$/i, '');
+  const ogUrl = `/api/og?title=${encodeURIComponent(`Bank Soal ${info.label} (${info.kelasRange})`)}&category=Latihan%20Soal`;
+
   return {
-    title: info.seoTitle,
+    title: cleanTitle,
     description: info.seoDescription,
     alternates: { canonical: `/latihan-soal/${info.slug}` },
     openGraph: {
-      title: info.seoTitle,
+      title: cleanTitle,
       description: info.seoDescription,
       url: `/latihan-soal/${info.slug}`,
       type: 'website',
+      images: [{ url: ogUrl, width: 1200, height: 630, alt: cleanTitle }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: cleanTitle,
+      description: info.seoDescription,
+      images: [ogUrl],
     },
   };
 }

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import RekapClient from './RekapClient';
 
 export const metadata: Metadata = {
-  title: 'Rekap Nilai Kuis | TugasMu',
+  title: 'Rekap Nilai Kuis',
   description: 'Ringkasan nilai peserta dan analisis kesulitan soal.',
   robots: { index: false, follow: false },
 };

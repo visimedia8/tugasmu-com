@@ -9,11 +9,26 @@ export const metadata = {
     'Studio buat soal latihan online gratis untuk guru, orang tua, dan siswa. Generate soal AI, edit tiap nomor, bagikan link kuis WhatsApp tanpa login peserta, cetak LKS rapi, dan rekap nilai otomatis.',
   alternates: { canonical: '/latihan-soal/buat' },
   openGraph: {
-    title: 'Buat Soal Latihan & Kuis Online Gratis | TugasMu',
+    title: 'Buat Soal Latihan & Kuis Online Gratis',
     description:
       'Susun paket soal pilihan ganda dan essay, bagikan lewat link kuis WhatsApp, dan pantau rekap nilai otomatis.',
     url: '/latihan-soal/buat',
     type: 'website',
+    images: [
+      {
+        url: '/api/og?title=Buat%20Soal%20Latihan%20%26%20Kuis%20Online&category=Studio%20AI',
+        width: 1200,
+        height: 630,
+        alt: 'Studio Buat Soal Latihan TugasMu',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Buat Soal Latihan & Kuis Online Gratis',
+    description:
+      'Susun paket soal pilihan ganda dan essay, bagikan lewat link kuis WhatsApp, dan pantau rekap nilai otomatis.',
+    images: ['/api/og?title=Buat%20Soal%20Latihan%20%26%20Kuis%20Online&category=Studio%20AI'],
   },
 };
 

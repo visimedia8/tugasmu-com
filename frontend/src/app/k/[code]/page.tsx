@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import QuizPlayerClient from './QuizPlayerClient';
 
 export const metadata: Metadata = {
-  title: 'Kerjakan Kuis Latihan | TugasMu',
+  title: 'Kerjakan Kuis Latihan',
   description: 'Halaman pengerjaan kuis latihan interaktif TugasMu.',
   robots: { index: false, follow: false },
 };

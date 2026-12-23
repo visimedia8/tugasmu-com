@@ -9,11 +9,26 @@ export const metadata = {
     'Kumpulan soal latihan online interaktif lengkap kunci jawaban dan pembahasan untuk SD, SMP, SMA, SMK, dan Madrasah. Kerjakan langsung atau buat soal sendiri dengan AI.',
   alternates: { canonical: '/latihan-soal' },
   openGraph: {
-    title: 'Bank Soal Latihan Online SD, SMP, SMA, SMK & Madrasah | TugasMu',
+    title: 'Bank Soal Latihan Online SD, SMP, SMA, SMK & Madrasah',
     description:
       'Latihan soal interaktif Kurikulum Merdeka lengkap pembahasan langkah demi langkah. Gratis untuk siswa, orang tua, dan guru.',
     url: '/latihan-soal',
     type: 'website',
+    images: [
+      {
+        url: '/api/og?title=Bank%20Soal%20Latihan%20Online&category=Latihan%20Soal',
+        width: 1200,
+        height: 630,
+        alt: 'Bank Soal Latihan Online TugasMu',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Bank Soal Latihan Online SD, SMP, SMA, SMK & Madrasah',
+    description:
+      'Latihan soal interaktif Kurikulum Merdeka lengkap pembahasan langkah demi langkah.',
+    images: ['/api/og?title=Bank%20Soal%20Latihan%20Online&category=Latihan%20Soal'],
   },
 };
 
